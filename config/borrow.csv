@@ -1,0 +1,7 @@
+named,plain,size,note
+0x00570CA8,0x0056B8D8,50,p_PuzzleBobble_: another text; nothing uses it in this release. Between pAnd and pFan
+0x00571CC8,0x0056C900,40,pZoneZ4: a shorter text. Between pZoneZ3 and pZone_0
+0x00557938,0,620,romList_mcardrom: 31 pictures in place of 35 (the count is in RF_mcardrom)
+0x00572708,0,952,edRoll: 119 lines in place of 65. It ends with a line without a text
+0x0056ECE8,0,116,dispMesTbl: 29 messages in place of 33
+0x0056ED70,0,116,dispMesFile: 29 messages in place of 33

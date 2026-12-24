@@ -1,0 +1,9 @@
+name,value,note
+Rom_sndcom_taitos_vb,16,the banks of sndcom.c stand in another order here: taitos before base16. The sizes of the files show it
+Rom_sndcom_base16_vb,17,
+Rom_sndcom_game21_vb,18,
+Rom_sndcom_game22_vb,19,
+Rom_sndcom_taitos_vh,36,
+Rom_sndcom_base16_vh,37,
+Rom_sndcom_game21_vh,38,
+Rom_sndcom_game22_vh,39,

@@ -1,0 +1,1374 @@
+The untagged enums of the debug info: the recorded names of the game's numbers. (2026-12-24)
+For each: in how many files it is, some of them, then name = value. __..._type_class belongs to the compiler.
+
+36 files: ascii.c attract.c bg.c bubble.c ...
+    LO_RESO = 0, HI_RESO = 1
+
+36 files: ascii.c attract.c bg.c bubble.c ...
+    SEMI_CROSS = 0, SEMI_ADD = 1, SEMI_SUB = 2, SEMI_HALF = 3
+
+35 files: act.c ascii.c attract.c bg.c ...
+    TGROUP_SYS = 1, TGROUP_MOTHER = 2, TGROUP = 3, TGROUP_GAMEDISP = 3, TGROUP_SEQUENCE = 4, TGROUP_PAUSEMENU = 35
+
+35 files: act.c ascii.c attract.c bg.c ...
+    TPRIO_PAUSE = 1, TPRIO_MOTHER = 2, TPRIO = 3, TPRIO_GAMEDISP = 3, TPRIO_SEQUENCE = 4, TPRIO_SYS = 35, TPRIO_PAUSE2 = 254,
+    TPRIO_PAUSEAFTER = 255
+
+34 files: ascii.c attract.c bg.c bubble.c ...
+    COL_WHITE = 1, COL_GREEN = 2, COL_RED = 3, COL_BLUE = 4, COL_YELLOW = 5, COL_LBLUE = 6, COL_PURPLE = 7, COL_OCHAR = 8
+
+31 files: ascii.c attract.c bubble.c cpu.c ...
+    SERVEPAD_NOREQUEST = 0, SERVEPAD_NORMAL = 1, SERVEPAD_STORE = 2, SERVEPAD_LOAD = 3
+
+31 files: ascii.c attract.c bubble.c cpu.c ...
+    CCS_CONNECT = 0, CCS_DISCONNECT = 1, CCS_CONNECTING = 2
+
+11 files: ../../../../../src/newlib/libc/stdio/fflush.c ../../../../../src/newlib/libc/stdio/findfp.c ../../../../../src/newlib/libc/stdio/fvwrite.c ../../../../../src/newlib/libc/stdio/fwalk.c ...
+    __no_type_class = -1, __void_type_class = 0, __integer_type_class = 1, __char_type_class = 2, __enumeral_type_class = 3,
+    __boolean_type_class = 4, __pointer_type_class = 5, __reference_type_class = 6, __offset_type_class = 7, __real_type_class = 8,
+    __complex_type_class = 9, __function_type_class = 10, __method_type_class = 11, __record_type_class = 12, __union_type_class = 13,
+    __array_type_class = 14, __string_type_class = 15, __set_type_class = 16, __file_type_class = 17, __lang_type_class = 18
+
+189 files: ascii.c atrrom.c attract.c ballrom.c ...
+    O_RAC_OK = 0, O_RAC_ERROR_DONOT_OPEN = 1, O_RAC_ERROR_DONOT_READ = 2, O_RAC_ERROR_MALLOC = 3, O_RAC_ERROR_ETC = 4, O_RAC_READING = 5
+
+31 files: ascii.c attract.c bg.c bubble.c ...
+    GL_EASY = 0, GL_NORMAL = 1, GL_HARD = 2, GL_VERYHARD = 3
+
+31 files: ascii.c attract.c bg.c bubble.c ...
+    PBDS_STAT_NA = 0, PBDS_STAT_DISCONNECT = 1, PBDS_STAT_CONNECT = 2
+
+32 files: ascii.c attract.c bg.c bubble.c ...
+    UM_NORMAL = 0, UM_ANOTHER = 1
+
+32 files: ascii.c attract.c bg.c bubble.c ...
+    HITORI_DE_PUZZLE = 0, CPU_TAISEN = 1, FUTARI_DE_TAISEN = 2
+
+32 files: ascii.c attract.c bg.c bubble.c ...
+    SM_TRAINING = 0, SM_NORMAL = 1, SM_CLASSIC = 2, SM_EXPERT = 3
+
+32 files: ascii.c attract.c bg.c bubble.c ...
+    BGM_BEST = 0, BGM_CLEAR = 1, BGM_CONTINUE = 2, BGM_GAME1 = 3, BGM_GAME4 = 4, BGM_OVER = 5, BGM_SELECT = 6, BGM_SELECT2 = 7,
+    BGM_TAISEN2 = 8, BGM_TAISEN3 = 9, BGM_GAME2 = 10, BGM_ENDING = 11, BGM_DEMO = 12, BGM_NAME = 13, BGM_CPU = 14, BGM_Q = 15
+
+32 files: ascii.c attract.c bg.c bubble.c ...
+    GS_CONT_YES = 1, GS_CONT_NO = 2, GS_CONT_NEXTROUND = 3
+
+33 files: ascii.c attract.c bg.c bubble.c ...
+    SWT_END = 0, SWT_R = 1, SWT_L = 2, SWT_D = 3, SWT_U = 4, SWT_DS = 5, SWT_US = 6, SWT_RM = 7, SWT_LM = 8, SWT_DM = 9, SWT_UM = 10
+
+33 files: ascii.c attract.c bg.c bubble.c ...
+    BT_BLACK = 0, BT_BLUE = 1, BT_GREEN = 2, BT_ORANGE = 3, BT_RED = 4, BT_WHITE = 5, BT_YELLOW = 6, BT_PURPLE = 7, BT_SBLACK = 8,
+    BT_SBLUE = 9, BT_SGREEN = 10, BT_SORANGE = 11, BT_SRED = 12, BT_SWHITE = 13, BT_SYELLOW = 14, BT_SPURPLE = 15, BT_LBLACK = 16,
+    BT_LBLUE = 17, BT_LGREEN = 18, BT_LORANGE = 19, BT_LRED = 20, BT_LWHITE = 21, BT_LYELLOW = 22, BT_LPURPLE = 23, BT_EBLACK = 24,
+    BT_EBLUE = 25, BT_EGREEN = 26, BT_EORANGE = 27, BT_ERED = 28, BT_EWHITE = 29, BT_EYELLOW = 30, BT_EPURPLE = 31, BT_STAR = 32,
+    BT_SHADE = 33, BT_RAINBOW = 34, BT_LASER = 35, BT_REFLECT = 36, BT_SITEN = 37, BT_OJAMA = 38, BT_DPR = 39, BT_DPL = 40, BT_Q = 41,
+    BT_NONE = 42, BT_CLOSE = 43, BT_RANDOM = 44
+
+33 files: ascii.c attract.c bg.c bubble.c ...
+    BS_NONE = 0, BS_STABLE = 1, BS_2WALL = 2, BS_2BUBBLE = 3
+
+33 files: ascii.c attract.c bg.c bubble.c ...
+    MBS_NONE = 0, MBS_GO = 1, MBS_FALL = 2, MBS_EXPL = 3, MBS_ATTACK = 4, MBS_RERASE = 5, MBS_CDEATH = 6, MBS_CHAIN = 7, MBS_MIRAGE = 8
+
+33 files: ascii.c attract.c bg.c bubble.c ...
+    HT_BOUND = 0, HT_STICK_WALL = 1, HT_STICK_BUBBLE = 2
+
+33 files: ascii.c attract.c bg.c bubble.c ...
+    FT_WIDE = 0, FT_MIDDLE = 1, FT_NORMAL = 2
+
+33 files: ascii.c attract.c bg.c bubble.c ...
+    NBC_AVAIL = 0, NBC_WAIT = 1, NBC_SLEEP = 2, NBC_LOCK = 3
+
+31 files: ascii.c attract.c bubble.c cpu.c ...
+    NX_RANDOM = 0, NX_SEQUENCE = 1, NX_SMLRANDOM = 2, NX_END = 3, NX_FIX = 4
+
+31 files: ascii.c attract.c bubble.c cpu.c ...
+    PL_CHAR = 0, PL_BUB = 1, PL_DISPQ = 2
+
+31 files: ascii.c attract.c bubble.c cpu.c ...
+    PLK_KATZE = 0, PLK_MR_A = 1, PLK_CATCH_KUN = 2, PLK_MOG = 3, PLK_PUKADON = 4, PLK_MISST = 5, PLK_PINKY = 6, PLK_WOLO = 7,
+    PLK_TOMYUM = 8, PLK_FUNGILA = 9
+
+32 files: ascii.c attract.c bg.c bubble.c ...
+    PRIO_BG_UNDER = 0, PRIO_BG = 1, PRIO_FRAMEE_DENKI = 10, PRIO_HFIELD_PRE = 11, PRIO_HFIELD = 12, PRIO_HFIELD2 = 13,
+    PRIO_HFIELD_MASK = 14, PRIO_FRAMEEM3 = 15, PRIO_FRAMEEM2 = 16, PRIO_FRAMEE = 17, PRIO_FRAMEE2 = 18, PRIO_FRAMEE3 = 19,
+    PRIO_FRAMEE4 = 20, PRIO_FRAMEE5 = 21, PRIO_FRAMEE_ROLL = 22, PRIO_FRAMEE_ROLL2 = 23, PRIO_FIELDSHADE_PRE = 24, PRIO_FIELDSHADE = 25,
+    PRIO_FIELDSHADE_MASK = 26, PRIO_BG2 = 27, PRIO_PLSTAGE = 28, PRIO_PLDAMAGE = 29, PRIO_ROLLER3 = 30, PRIO_FIELDBUBBLE_PRE = 31,
+    PRIO_FIELDBUBBLE = 32, PRIO_FIELDBUBBLE_COVER = 33, PRIO_DUMPER_SHAKER = 34, PRIO_DUMPER_BASE = 35, PRIO_DUMPER_DIR = 36,
+    PRIO_BIGBUBBLE_BASE = 37, PRIO_BIGBUBBLE = 38, PRIO_BIGBUBBLE_CAP = 39, PRIO_FIELDBUBBLE_MASK = 40, PRIO_SOLID = 41,
+    PRIO_PLAYER_BEHIND_THE_BODY = 42, PRIO_POINTER = 43, PRIO_BUB = 44, PRIO_CUP_S = 45, PRIO_NEXTBUBBLE_S = 46, PRIO_BODY = 47,
+    PRIO_ROLLER2 = 48, PRIO_ROLLER1 = 49, PRIO_DEADLINE = 50, PRIO_PLAYER_M1 = 51, PRIO_PLAYER = 52, PRIO_PLAYER2 = 53,
+    PRIO_HURRYUP_BASE = 54, PRIO_HURRYUP = 55, PRIO_GUNBASE = 56, PRIO_GUN = 57, PRIO_NOWAVAIL = 58, PRIO_NOWBUBBLE = 59,
+    PRIO_NOWBUBBLE_COVER = 60, PRIO_DIR = 61, PRIO_CUP = 62, PRIO_NEXTBUBBLE = 63, PRIO_NEXTBUBBLE_COVER = 64, PRIO_CUP2 = 65,
+    PRIO_MBUBBLE_WINDMILL = 66, PRIO_MBUBBLE_MIRAGE = 67, PRIO_MBUBBLE = 99, PRIO_MBUBBLE_COVER = 100, PRIO_GD_VSBOARD = 101,
+    PRIO_GD_VSBOARD_NUM = 102, PRIO_GD_VSCOUNT = 103, PRIO_GD_VSCOUNT_NUM = 104, PRIO_GD_VSCOUNT_KIRA = 105, PRIO_PLAYER_M1_AFTER = 106,
+    PRIO_PLAYER_AFTER = 107, PRIO_PLAYER2_AFTER = 108, PRIO_FIELDBUBBLE_PRE2 = 109, PRIO_FIELDBUBBLE2 = 110, PRIO_FIELDBUBBLE_COVER2 = 111,
+    PRIO_BIGBUBBLE2_BASE = 112, PRIO_BIGBUBBLE2 = 113, PRIO_BIGBUBBLE2_CAP = 114, PRIO_FIELDBUBBLE_MASK2 = 115, PRIO_CDEATH = 116,
+    PRIO_EFFECT = 117, PRIO_INFO = 118, PRIO_PLAYER_LATTACKm1 = 119, PRIO_PLAYER_LATTACK = 120, PRIO_PLAYER_LATTACK2m1 = 121,
+    PRIO_PLAYER_LATTACK2 = 122, PRIO_READYGO = 123, PRIO_WONLOST = 124, PRIO_SMALLTITLE = 125, PRIO_CONTINUESHADE = 126,
+    PRIO_CONTINUEPL_M1 = 127, PRIO_CONTINUEPL = 128, PRIO_CONTINUEPL2 = 129, PRIO_CONTINUEFONT = 130, PRIO_CONTINUESHADE2 = 131,
+    PRIO_REFUGE = 132, PRIO_ZONEMAP = 133, PRIO_ZONEROAD = 134, PRIO_ZONELIGHT0 = 135, PRIO_ZONEHOUSE = 136, PRIO_ZONELIGHT1 = 137,
+    PRIO_ZONENAME = 138, PRIO_ZONEROCKET = 139, PRIO_ZONECHAR = 140, PRIO_CL_BG = 141, PRIO_CL_FRAME = 161, PRIO_CL_RESULT = 181,
+    PRIO_CL_BEADS = 201, PRIO_CL_MASK = 221, PRIO_ZN_MAP0 = 241, PRIO_ZN_MAP1 = 242, PRIO_ZN_MAP2 = 243, PRIO_ZN_MAP3 = 244,
+    PRIO_ZN_MAP4 = 245, PRIO_ZN_MAP5 = 246, PRIO_ZN_MAP6 = 247, PRIO_ZN_MAP7 = 248, PRIO_ZN_MAP8 = 249, PRIO_ZN_TEXALL = 250,
+    PRIO_ZN_ROAD = 450, PRIO_ZN_LIGHT0 = 452, PRIO_ZN_HOUSE = 454, PRIO_ZN_LIGHT1 = 456, PRIO_ZN_NAME = 458, PRIO_ZN_ROCKET = 460,
+    PRIO_ZN_CHAR = 462, PRIO_NX_BG = 463, PRIO_NX_TITLE = 483, PRIO_NX_BG2 = 493, PRIO_NX_CIRCLE = 503, PRIO_NX_CHAR = 523,
+    PRIO_NX_DIV0 = 533, PRIO_NX_DIV1 = 534, PRIO_NX_DIV2 = 535, PRIO_NX_DIV3 = 536, PRIO_NX_DIV4 = 537, PRIO_NX_DIV5 = 538,
+    PRIO_NX_DIV6 = 539
+
+32 files: ascii.c attract.c bg.c bubble.c ...
+    PRIO_PAUSE_SUBY = 65280, PRIO_NOWLOADING = 65281, PRIO_PAUSE_FADE = 65282, PRIO_PAUSE_MENU = 65283, PRIO_PAUSE_MENU_LETTER = 65284,
+    PRIO_PROC_METER = 65285, PRIO_DEBUGFONT = 65286
+
+26 files: ascii.c bubble.c cpu.c demokey.c ...
+    Rtype_nothing = -1, RType_tim = 0, RType_tm2 = 1, RType_db = 2, RType_seq = 3, RType_vh = 4, RType_vb = 5, RType_ico = 6
+
+26 files: ascii.c bubble.c cpu.c demokey.c ...
+    GDS_NOP = 0, GDS_UNINITIALIZED = 1, GDS_RUNNING = 2, GDS_EXITTING = 3
+
+26 files: ascii.c bubble.c cpu.c demokey.c ...
+    GDS_GO = 0, GDS_EXIT = 1
+
+26 files: ascii.c bubble.c cpu.c demokey.c ...
+    GD_VSBOARD = 0, GD_VSCOUNT = 1, GAMEDISP_STAT_Q = 2
+
+27 files: act.c ascii.c bubble.c cpu.c ...
+    ACTE_FULL = -100, ACTE_PERROR = -99
+
+27 files: act.c ascii.c bubble.c cpu.c ...
+    WCS_EMPTY = 0, WCS_UNINITIALIZED = 1, WCS_WAIT_TIME = 2, WCS_WAIT_IN = 3, WCS_SC = 4
+
+27 files: act.c ascii.c bubble.c cpu.c ...
+    ACD_VAL = 0, ACD_VAL0 = 1, ACD_SC = 2, ACD_WAIT_TIME = 3, ACD_WAIT_IN = 4, ACD_OUT = 5, ACD_EXIT = 6, ACD_HALT = 7
+
+27 files: act.c ascii.c bubble.c cpu.c ...
+    AD_FALL = 0, AD_MISS = 1, AD_SHAKE = 2, AD_BIGSHAKE = 3, AD_DAMAGE = 4, AD_ROLL = 5, AD_TEST = 6, AD_Q = 7
+
+16 files: attract.c bubble.c ending.c field.c ...
+    VAB_BASE00 = 0, VAB_BASE01 = 1, VAB_BASE02 = 2, VAB_BASE03 = 3, VAB_BASE04 = 4, VAB_BASE05 = 5, VAB_BASE06 = 6, VAB_BASE07 = 7,
+    VAB_BASE08 = 8, VAB_BASE09 = 9, VAB_BASE10 = 10, VAB_BASE11 = 11, VAB_BASE12 = 12, VAB_BASE13 = 13, VAB_BASE14 = 14, VAB_BASE15 = 15,
+    VAB_BASE16 = 16, VAB_GAME21 = 17, VAB_GAME22 = 18, VAB_TAITOS = 19, VAB_CHAR = 20, VAB_CHAR2 = 21, VAB_CHAR3 = 22, VAB_CHAR4 = 23,
+    VAB_CHAR5 = 24, VAB_CHAR6 = 25, VAB_BGM = 26, VAB_Q = 27
+
+16 files: attract.c bubble.c ending.c field.c ...
+    SEQ_BEST = 0, SEQ_CLEAR = 1, SEQ_CONTINUE = 2, SEQ_GAME1 = 3, SEQ_GAME4 = 4, SEQ_OVER = 5, SEQ_SELECT = 6, SEQ_SELECT2 = 7,
+    SEQ_TAISEN2 = 8, SEQ_TAISEN3 = 9, SEQ_GAME2 = 10, SEQ_ENDING = 11, SEQ_DEMO = 12, SEQ_NAME = 13, SEQ_CPU = 14, SEQ_Q = 15
+
+16 files: attract.c bubble.c ending.c field.c ...
+    SE_NOP = 0, SE_SHOT_1P = 1, SE_SHOT_2P = 2, SE_TOUCH_BUBBLE_BUBBLE = 3, SE_TOUCH_BUBBLE_CEILING = 4, SE_TOUCH_GAMEOVER = 5,
+    SE_DISPOSE_BUBBLE = 6, SE_DISPOSE_BUBBLE_MORE = 7, SE_FALL_1 = 8, SE_FALL_2 = 9, SE_OJAMA = 10, SE_BUBBLE_SHAKE = 11,
+    SE_BUBBLE_REFLECT_WALL = 12, SE_BUBBLE_REFLECT_CEILING = 13, SE_GUN = 14, SE_METAL = 15, SE_BUBBLE_MOVE = 16, SE_STAR_BUBBLE = 17,
+    SE_CHALLANGE = 18, SE_COIN = 19, SE_POINT1 = 20, SE_POINT2 = 21, SE_POINT3 = 22, SE_POINT4 = 23, SE_ENERGY1 = 24, SE_ENERGY2 = 25,
+    SE_ENERGY3 = 26, SE_GAME_OVER = 27, SE_THANK_YOU = 28, SE_SUPERPUZZLEBOBBLE = 29, SE_HYU_HYU = 30, SE_DON_HYU = 31,
+    SE_SBUBBLE_SHOT = 32, SE_SBUBBLE_MOVE = 33, SE_SBUBBLE_REFLECT = 34, SE_SBUBBLE_TOUCH1 = 35, SE_SBUBBLE_TOUCH2 = 36,
+    SE_SBUBBLE_TOUCH3 = 37, SE_OMEN1 = 38, SE_OMEN2 = 39, SE_RAINBOW_CHANGE = 40, SE_CURSOR = 41, SE_DETERMINE = 42, SE_CANCEL = 43,
+    SE_PAUSE = 44, SE_REFLECT_BLOCK = 45, SE_DUMPER_REFLECT = 46, SE_BASE_MOVE = 47, SE_STARBUBBLE2 = 48, SE_DUMPER_SYNPATHY = 49,
+    SE_DUMPER_BROKE = 50, SE_LBUBBLE_DISPOSE = 51, SE_LBUBBLE_CEILING = 52, SE_READY = 53, SE_GO = 54, SE_OUT = 55, SE_CLEAR = 56,
+    SE_CONVEYOR_REFLECT = 57, SE_CONVEYOR_MOVE = 58, SE_CHAIN_KIRAKIRA = 59, SE_CPU_VS_DISP = 60, SE_CPU_DOOR_CLOSE = 61, SE_EV1_MOG = 62,
+    SE_EV1_PINKY = 63, SE_EV1_MR_A = 64, SE_EV1_PUKADON = 65, SE_EV1_TOM = 66, SE_EV1_YUM = 67, SE_EV1_CATCH_KUN = 68, SE_EV1_WOLO = 69,
+    SE_EV1_MISST = 70, SE_EV1_FUNGILA = 71, SE_EV1_KATZE = 72, SE_EV2_MOG = 73, SE_EV2_PINKY = 74, SE_EV2_MR_A = 75, SE_EV2_PUKADON = 76,
+    SE_EV2_TOMYUM = 77, SE_EV2_CATCH_KUN = 78, SE_EV2_WOLO = 79, SE_EV2_MISST = 80, SE_EV2_FUNGILA = 81, SE_EV2_KATZE = 82,
+    SE_CATCH_THE_HEART = 83, SE_Q = 84, SE_VOICE = 84, CV_MOG_NAME = 84, CV_MOG_APPEAR = 85, CV_MOG_ATTACK = 86, CV_MOG_ATTACK_2 = 87,
+    CV_MOG_LATTACK = 88, CV_MOG_LATTACK_2 = 89, CV_MOG_DAMAGE = 90, CV_MOG_WIN = 91, CV_MOG_URESII = 92, CV_MOG_KANDO = 93,
+    CV_MOG_YARU = 94, CV_PINKY_NAME = 95, CV_PINKY_APPEAR = 96, CV_PINKY_ATTACK = 97, CV_PINKY_ATTACK_2 = 98, CV_PINKY_LATTACK = 99,
+    CV_PINKY_DAMAGE = 100, CV_PINKY_WIN = 101, CV_PINKY_KANGEKI = 102, CV_PINKY_IKUWAYO = 103, CV_PINKY_NAMIDA = 104, CV_MR_A_NAME = 105,
+    CV_MR_A_APPEAR = 106, CV_MR_A_ATTACK = 107, CV_MR_A_ATTACK_2 = 108, CV_MR_A_LATTACK = 109, CV_MR_A_DAMAGE = 110, CV_MR_A_WIN = 111,
+    CV_MR_A_YOSHI = 112, CV_MR_A_HAKASE = 113, CV_MR_A_URESII = 114, CV_MR_A_YARUZO = 115, CV_PUKADON_NAME = 116, CV_PUKADON_ATTACK = 117,
+    CV_PUKADON_ATTACK_2 = 118, CV_PUKADON_LATTACK = 119, CV_PUKADON_FUNGUN = 120, CV_PUKADON_GEROCHO = 121, CV_PUKADON_GIEE = 122,
+    CV_PUKADON_ITAINDANA = 123, CV_PUKADON_UGIEE = 124, CV_PUKADON_UGU = 125, CV_PUKADON_WIN = 126, CV_PUKADON_NANDANA = 127,
+    CV_PUKADON_SHIAWASE = 128, CV_PUKADON_YARUDO = 129, CV_TOM_NAME = 130, CV_TOM_APPEAR = 131, CV_TOM_APPEAR_2 = 132, CV_TOM_ATTACK = 133,
+    CV_TOM_ATTACK_2 = 134, CV_TOM_DAMAGE = 135, CV_TOM_WIN = 136, CV_TOM_YODER = 137, CV_TOM_IKUZO = 138, CV_CATCH_KUN_NAME = 139,
+    CV_CATCH_KUN_APPEAR = 140, CV_CATCH_KUN_ATTACK = 141, CV_CATCH_KUN_ATTACK_2 = 142, CV_CATCH_KUN_LATTACK = 143,
+    CV_CATCH_KUN_DAMAGE = 144, CV_CATCH_KUN_WIN = 145, CV_CATCH_KUN_WIN_2 = 146, CV_CATCH_KUN_ISHONI = 147, CV_CATCH_KUN_SHIAWASE = 148,
+    CV_CATCH_KUN_IKUZO = 149, CV_WOLO_NAME = 150, CV_WOLO_APPEAR = 151, CV_WOLO_ATTACK = 152, CV_WOLO_ATTACK_2 = 153, CV_WOLO_LATTACK = 154,
+    CV_WOLO_DAMAGE = 155, CV_WOLO_WIN = 156, CV_WOLO_KEKEKE = 157, CV_WOLO_TANOSHII = 158, CV_WOLO_YARUZO = 159, CV_MISST_NAME = 160,
+    CV_MISST_CHU = 161, CV_MISST_ATTACK = 162, CV_MISST_ATTACK_2 = 163, CV_MISST_LATTACK = 164, CV_MISST_DAMAGE = 165,
+    CV_MISST_DAMAGE_2 = 166, CV_MISST_WIN = 167, CV_MISST_SHIAWASE = 168, CV_MISST_IIWA = 169, CV_FUNGILA_NAME = 170,
+    CV_FUNGILA_APPEAR = 171, CV_FUNGILA_ATTACK = 172, CV_FUNGILA_ATTACK_2 = 173, CV_FUNGILA_LATTACK = 174, CV_FUNGILA_DAMAGE = 175,
+    CV_FUNGILA_WIN = 176, CV_FUNGILA_NAKINAGARA = 177, CV_FUNGILA_TASOGARE = 178, CV_FUNGILA_URESHII = 179, CV_KATZE_NAME = 180,
+    CV_KATZE_KOSHAKUNA = 181, CV_KATZE_MADAMADA = 182, CV_KATZE_WIN = 183, CV_KATZE_OROKA = 184, CV_KATZE_BEAUTIFUL = 185,
+    CV_KATZE_YARE = 186, CV_YUM_APPEAR = 187, CV_YUM_NAKAYOSHI = 188, CV_YUM_LATTACK = 189, CV_YUM_DAMAGE = 190, CV_YUM_WIN = 191,
+    CV_YUM_YUM = 192, CV_YUM_YAZURO = 193, SE_VOICE_END = 194, SE_MOG_APPEAR = 194, SE_MOG_ATTACK = 195, SE_MOG_LATTACK = 196,
+    SE_PINKY_APPEAR = 197, SE_PINKY_ATTACK = 198, SE_PINKY_LATTACK = 199, SE_PINKY_DAMAGE = 200, SE_PINKY_WIN = 201, SE_MR_A_APPEAR = 202,
+    SE_MR_A_ATTACK = 203, SE_MR_A_LATTACK = 204, SE_MR_A_DAMAGE = 205, SE_MR_A_WIN = 206, SE_MR_A_LOSE = 207, SE_PUKADON_APPEAR = 208,
+    SE_PUKADON_ATTACK = 209, SE_PUKADON_LATTACK = 210, SE_PUKADON_DAMAGE = 211, SE_PUKADON_LOSE = 212, SE_TOM_APPEAR = 213,
+    SE_TOM_ATTACK = 214, SE_TOM_LATTACK = 215, SE_TOM_DAMAGE = 216, SE_TOM_WIN = 217, SE_TOM_LOSE = 218, SE_CATCH_KUN_APPEAR = 219,
+    SE_CATCH_KUN_ATTACK = 220, SE_CATCH_KUN_LATTACK = 221, SE_CATCH_KUN_DAMAGE = 222, SE_CATCH_KUN_LOSE = 223, SE_WOLO_ATTACK = 224,
+    SE_WOLO_LATTACK = 225, SE_WOLO_DAMAGE = 226, SE_WOLO_WIN = 227, SE_MISST_ATTACK = 228, SE_MISST_LATTACK = 229, SE_MISST_DAMAGE = 230,
+    SE_MISST_WIN = 231, SE_MISST_LOSE = 232, SE_FUNGILA_ATTACK = 233, SE_FUNGILA_LATTACK = 234, SE_FUNGILA_DAMAGE = 235,
+    SE_FUNGILA_WIN = 236, SE_KATZE_APPEAR = 237, SE_KATZE_ATTACK = 238, SE_KATZE_LATTACK = 239, SE_KATZE_LATTACK_2 = 240,
+    SE_KATZE_DAMAGE = 241, SE_KATZE_DAMAGE_2 = 242, SE_KATZE_LOSE = 243
+
+7 files: game.c mother.c option.c play.c ...
+    Rom_rxrom_tim_titleb00_tm2 = 0, Rom_rxrom_tim_ascii3_tm2 = 1, Rom_rxrom_tim_font_tm2 = 2, Rom_rxrom_tim_light_tm2 = 3,
+    Rom_rxrom_tim_loading0_tm2 = 4, Rom_rxrom_tim_loading1_tm2 = 5, Rom_rxrom_tim_loadbar0_tm2 = 6, Rom_rxrom_tim_pausepn0_tm2 = 7,
+    Rom_rxrom_tim_acclaim_tm2 = 8, Rom_rxrom_tim_regal_tm2 = 9, Rom_rxrom_tim_dummy_tm2 = 10
+
+3 files: mother.c sndcom.c sound.c
+    Rom_sndcom_base00_vb = 0, Rom_sndcom_base01_vb = 1, Rom_sndcom_base02_vb = 2, Rom_sndcom_base03_vb = 3, Rom_sndcom_base04_vb = 4,
+    Rom_sndcom_base05_vb = 5, Rom_sndcom_base06_vb = 6, Rom_sndcom_base07_vb = 7, Rom_sndcom_base08_vb = 8, Rom_sndcom_base09_vb = 9,
+    Rom_sndcom_base10_vb = 10, Rom_sndcom_base11_vb = 11, Rom_sndcom_base12_vb = 12, Rom_sndcom_base13_vb = 13, Rom_sndcom_base14_vb = 14,
+    Rom_sndcom_base15_vb = 15, Rom_sndcom_base16_vb = 16, Rom_sndcom_game21_vb = 17, Rom_sndcom_game22_vb = 18, Rom_sndcom_taitos_vb = 19,
+    Rom_sndcom_base00_vh = 20, Rom_sndcom_base01_vh = 21, Rom_sndcom_base02_vh = 22, Rom_sndcom_base03_vh = 23, Rom_sndcom_base04_vh = 24,
+    Rom_sndcom_base05_vh = 25, Rom_sndcom_base06_vh = 26, Rom_sndcom_base07_vh = 27, Rom_sndcom_base08_vh = 28, Rom_sndcom_base09_vh = 29,
+    Rom_sndcom_base10_vh = 30, Rom_sndcom_base11_vh = 31, Rom_sndcom_base12_vh = 32, Rom_sndcom_base13_vh = 33, Rom_sndcom_base14_vh = 34,
+    Rom_sndcom_base15_vh = 35, Rom_sndcom_base16_vh = 36, Rom_sndcom_game21_vh = 37, Rom_sndcom_game22_vh = 38, Rom_sndcom_taitos_vh = 39
+
+1 file: mother.c
+    PAUSE_BY_TRIGGER = 0, PAUSE_BY_DISCON = 1
+
+6 files: game.c option.c play.c pmenu.c ...
+    PRIO_TITLE_BG = 0, PRIO_TITLE = 1, PRIO_TITLE_BG2 = 2, PRIO_TITLE_LOGO = 3, PRIO_TITLE_BR = 4, PRIO_TITLE_PANEL1S = 5,
+    PRIO_TITLE_PANEL1 = 6, PRIO_TITLE_PANEL2S = 7, PRIO_TITLE_PANEL2 = 8, PRIO_TITLE_SEL = 9, PRIO_TITLE_SEL2 = 10, PRIO_OPTION_PANEL = 11,
+    PRIO_OPTION_LETTER = 12, PRIO_OPTION_LETTER2 = 13, PRIO_OPTION_LETTER3 = 14, PRIO_OPTION_TUTORIAL = 15, PRIO_OPTION_BUB0 = 16,
+    PRIO_OPTION_RING0 = 17, PRIO_OPTION_RING1 = 18, PRIO_OPTION_RING2 = 19, PRIO_OPTION_RING3 = 20, PRIO_OPTION_RING4 = 21,
+    PRIO_OPTION_RING5 = 22, PRIO_OPTION_BUB1 = 23, PRIO_OPTION_ADJUST = 24
+
+3 files: ballrom.c bubble.c play.c
+    Rom_ballrom_tim_bcbyel00_tm2 = 0, Rom_ballrom_tim_bcbblu00_tm2 = 1, Rom_ballrom_tim_bcbgre00_tm2 = 2, Rom_ballrom_tim_bcbora00_tm2 = 3,
+    Rom_ballrom_tim_bcbpur00_tm2 = 4, Rom_ballrom_tim_bcbred00_tm2 = 5, Rom_ballrom_tim_bcbwhi00_tm2 = 6, Rom_ballrom_tim_bcbbla00_tm2 = 7,
+    Rom_ballrom_tim_b_toumei_tm2 = 8, Rom_ballrom_tim_oj_danr_tm2 = 9, Rom_ballrom_tim_oj_danb_tm2 = 10, Rom_ballrom_tim_bdyel000_tm2 = 11,
+    Rom_ballrom_tim_bdblu000_tm2 = 12, Rom_ballrom_tim_bdgre000_tm2 = 13, Rom_ballrom_tim_bdora000_tm2 = 14,
+    Rom_ballrom_tim_bdpua000_tm2 = 15, Rom_ballrom_tim_bdred000_tm2 = 16, Rom_ballrom_tim_bdwhi000_tm2 = 17,
+    Rom_ballrom_tim_bdbla000_tm2 = 18, Rom_ballrom_tim_bstara00_tm2 = 19, Rom_ballrom_tim_braina00_tm2 = 20,
+    Rom_ballrom_tim_brainb00_tm2 = 21, Rom_ballrom_tim_oblock01_tm2 = 22, Rom_ballrom_tim_bmonoc00_tm2 = 23,
+    Rom_ballrom_tim_bdekaa00_tm2 = 24, Rom_ballrom_tim_bdekaa01_tm2 = 25, Rom_ballrom_tim_bdekab00_tm2 = 26,
+    Rom_ballrom_tim_sblock00_tm2 = 27, Rom_ballrom_tim_sblock01_tm2 = 28, Rom_ballrom_tim_bkant00_tm2 = 29,
+    Rom_ballrom_tim_bkant01_tm2 = 30, Rom_ballrom_tim_hblock00_tm2 = 31, Rom_ballrom_tim_hblock01_tm2 = 32,
+    Rom_ballrom_tim_danpaa00_tm2 = 33, Rom_ballrom_tim_danpab00_tm2 = 34, Rom_ballrom_tim_bdekab01_tm2 = 35,
+    Rom_ballrom_tim_sblockb0_tm2 = 36, Rom_ballrom_tim_sblockb1_tm2 = 37, Rom_ballrom_tim_bkogekj0_tm2 = 38
+
+3 files: disprom.c gamedisp.c play.c
+    Rom_disprom_tim_totalvs_tm2 = 0, Rom_disprom_tim_gmfontx0_tm2 = 1, Rom_disprom_tim_gmfontx1_tm2 = 2, Rom_disprom_tim_gmfontx2_tm2 = 3,
+    Rom_disprom_tim_gmfontx3_tm2 = 4, Rom_disprom_tim_vmark000_tm2 = 5, Rom_disprom_tim_vmark001_tm2 = 6, Rom_disprom_tim_vmark002_tm2 = 7,
+    Rom_disprom_tim_dummy_tm2 = 8
+
+1 file: play.c
+    SB_NONE = 0, SB_GAMEOVER = 1, SB_ALLCLEAR = 2
+
+1 file: bubble.c
+    Rom_c_tim_bmonoc00_tm2 = 0, Rom_c_tim_bdekaa00_tm2 = 1, Rom_c_tim_bdekaa01_tm2 = 2, Rom_c_tim_bdekab00_tm2 = 3,
+    Rom_c_tim_bdekab01_tm2 = 4, Rom_c_tim_sblock00_tm2 = 5, Rom_c_tim_sblock01_tm2 = 6, Rom_c_tim_sblockb0_tm2 = 7,
+    Rom_c_tim_sblockb1_tm2 = 8, Rom_c_tim_bkant00_tm2 = 9, Rom_c_tim_bkant01_tm2 = 10, Rom_c_tim_hblock00_tm2 = 11,
+    Rom_c_tim_hblock01_tm2 = 12, Rom_c_tim_danpaa00_tm2 = 13, Rom_c_tim_danpab00_tm2 = 14, Rom_c_tim_bkogekj0_tm2 = 15, Rom_c = 16
+
+1 file: bubble.c
+    Rom_0_tim_bdbla000_tm2 = 16, Rom_0_tim_bdblu000_tm2 = 17, Rom_0_tim_bdgre000_tm2 = 18, Rom_0_tim_bdora000_tm2 = 19,
+    Rom_0_tim_bdred000_tm2 = 20, Rom_0_tim_bdwhi000_tm2 = 21, Rom_0_tim_bdyel000_tm2 = 22, Rom_0_tim_bdpua000_tm2 = 23,
+    Rom_0_tim_bcbbla00_tm2 = 24, Rom_0_tim_bcbblu00_tm2 = 25, Rom_0_tim_bcbgre00_tm2 = 26, Rom_0_tim_bcbora00_tm2 = 27,
+    Rom_0_tim_bcbred00_tm2 = 28, Rom_0_tim_bcbwhi00_tm2 = 29, Rom_0_tim_bcbyel00_tm2 = 30, Rom_0_tim_bcbpur00_tm2 = 31,
+    Rom_0_tim_bstara00_tm2 = 32, Rom_0_tim_b_toumei_tm2 = 33, Rom_0_tim_braina00_tm2 = 34, Rom_0_tim_brainb00_tm2 = 35,
+    Rom_0_tim_oblock01_tm2 = 36, Rom_0_tim_oj_danb_tm2 = 37, Rom_0_tim_oj_danr_tm2 = 38
+
+2 files: p0rom.c player.c
+    Rom_p0rom_tim_ch0a00_tm2 = 0, Rom_p0rom_tim_ch0ea05_tm2 = 1, Rom_p0rom_tim_ch0d02_tm2 = 2, Rom_p0rom_tim_ch0d01_tm2 = 3,
+    Rom_p0rom_tim_ch0d00_tm2 = 4, Rom_p0rom_tim_ch0d03_tm2 = 5, Rom_p0rom_tim_ch0d04_tm2 = 6, Rom_p0rom_tim_ch0d05_tm2 = 7,
+    Rom_p0rom_tim_ch0d06_tm2 = 8, Rom_p0rom_tim_ch0d07_tm2 = 9, Rom_p0rom_tim_ch0ea06_tm2 = 10, Rom_p0rom_tim_ch0a01_tm2 = 11,
+    Rom_p0rom_tim_ch0a02_tm2 = 12, Rom_p0rom_tim_ch0a03_tm2 = 13, Rom_p0rom_tim_ch0a04_tm2 = 14, Rom_p0rom_tim_ch0g00_tm2 = 15,
+    Rom_p0rom_tim_ch0h00_tm2 = 16, Rom_p0rom_tim_ch0h01_tm2 = 17, Rom_p0rom_tim_ch0h02_tm2 = 18, Rom_p0rom_tim_ch0h03_tm2 = 19,
+    Rom_p0rom_tim_ch0c00_tm2 = 20, Rom_p0rom_tim_ch0h05_tm2 = 21, Rom_p0rom_tim_ch0h06_tm2 = 22, Rom_p0rom_tim_ch0j03_tm2 = 23,
+    Rom_p0rom_tim_ch0j04_tm2 = 24, Rom_p0rom_tim_ch0j05_tm2 = 25, Rom_p0rom_tim_ch0j06_tm2 = 26, Rom_p0rom_tim_ch0j07_tm2 = 27,
+    Rom_p0rom_tim_ch0h04_tm2 = 28, Rom_p0rom_tim_ch0c01_tm2 = 29, Rom_p0rom_tim_ch0c02_tm2 = 30, Rom_p0rom_tim_ch0i09_tm2 = 31,
+    Rom_p0rom_tim_ch0i10_tm2 = 32, Rom_p0rom_tim_ch0i11_tm2 = 33, Rom_p0rom_tim_ch0i12_tm2 = 34, Rom_p0rom_tim_ch0i13_tm2 = 35,
+    Rom_p0rom_tim_ch0i14_tm2 = 36, Rom_p0rom_tim_ch0j00_tm2 = 37, Rom_p0rom_tim_ch0j01_tm2 = 38, Rom_p0rom_tim_ch0i01_tm2 = 39,
+    Rom_p0rom_tim_ch0i02_tm2 = 40, Rom_p0rom_tim_ch0i03_tm2 = 41, Rom_p0rom_tim_ch0i04_tm2 = 42, Rom_p0rom_tim_ch0i05_tm2 = 43,
+    Rom_p0rom_tim_ch0i06_tm2 = 44, Rom_p0rom_tim_ch0i07_tm2 = 45, Rom_p0rom_tim_ch0i08_tm2 = 46, Rom_p0rom_tim_ch0ea01_tm2 = 47,
+    Rom_p0rom_tim_ch0ea00_tm2 = 48, Rom_p0rom_tim_ch0ea02_tm2 = 49, Rom_p0rom_tim_ch0ea03_tm2 = 50, Rom_p0rom_tim_ch0ea04_tm2 = 51,
+    Rom_p0rom_tim_ch0a05_tm2 = 52, Rom_p0rom_tim_ch0a06_tm2 = 53, Rom_p0rom_tim_ch0eb00_tm2 = 54, Rom_p0rom_tim_ch0f02_tm2 = 55,
+    Rom_p0rom_tim_ch0f03_tm2 = 56, Rom_p0rom_tim_ch0f04_tm2 = 57, Rom_p0rom_tim_ch0f05_tm2 = 58, Rom_p0rom_tim_ch0f06_tm2 = 59,
+    Rom_p0rom_tim_ch0f07_tm2 = 60, Rom_p0rom_tim_ch0f08_tm2 = 61, Rom_p0rom_tim_ch0j02_tm2 = 62, Rom_p0rom_tim_ch0b05_tm2 = 63,
+    Rom_p0rom_tim_ch0b06_tm2 = 64, Rom_p0rom_tim_ch0b07_tm2 = 65, Rom_p0rom_tim_ch0b08_tm2 = 66, Rom_p0rom_tim_ch0f01_tm2 = 67,
+    Rom_p0rom_tim_ch0b01_tm2 = 68, Rom_p0rom_tim_ch0b02_tm2 = 69, Rom_p0rom_tim_ch0b03_tm2 = 70, Rom_p0rom_tim_ch0f09_tm2 = 71,
+    Rom_p0rom_tim_ch0k00_tm2 = 72, Rom_p0rom_tim_ch0a07_tm2 = 73, Rom_p0rom_tim_ch0k01_tm2 = 74, Rom_p0rom_tim_ch0k02_tm2 = 75,
+    Rom_p0rom_tim_ch0k03_tm2 = 76, Rom_p0rom_tim_ch0f00_tm2 = 77, Rom_p0rom_tim_ch0b04_tm2 = 78
+
+2 files: player.c plrom.c
+    Rom_plrom_tim_h_dai000_tm2 = 0, Rom_plrom_tim_h_dai001_tm2 = 1, Rom_plrom_tim_h_dai002_tm2 = 2, Rom_plrom_tim_h_sin000_tm2 = 3,
+    Rom_plrom_tim_h_sin001_tm2 = 4, Rom_plrom_tim_h_sinb00_tm2 = 5, Rom_plrom_tim_h_sinb01_tm2 = 6, Rom_plrom_tim_h_ring00_tm2 = 7,
+    Rom_plrom_tim_bnext000_tm2 = 8, Rom_plrom_tim_h_hyou00_tm2 = 9, Rom_plrom_tim_h_smoke0_tm2 = 10, Rom_plrom_tim_chbuba00_tm2 = 11,
+    Rom_plrom_tim_daiza01_tm2 = 12, Rom_plrom_tim_bkogeki0_tm2 = 13, Rom_plrom_tim_bkogeki1_tm2 = 14, Rom_plrom_tim_bkogekj0_tm2 = 15,
+    Rom_plrom_tim_hurry000_tm2 = 16, Rom_plrom_tim_hurry001_tm2 = 17, Rom_plrom_tim_hurry002_tm2 = 18, Rom_plrom_tim_bnextkr0_tm2 = 19,
+    Rom_plrom_tim_dummy_tm2 = 20
+
+2 files: p1rom.c player.c
+    Rom_p1rom_tim_ch1a00_tm2 = 0, Rom_p1rom_tim_ch1a01_tm2 = 1, Rom_p1rom_tim_ch1a02_tm2 = 2, Rom_p1rom_tim_ch1a03_tm2 = 3,
+    Rom_p1rom_tim_ch1a04_tm2 = 4, Rom_p1rom_tim_ch1a05_tm2 = 5, Rom_p1rom_tim_ch1a06_tm2 = 6, Rom_p1rom_tim_ch1a07_tm2 = 7,
+    Rom_p1rom_tim_ch1b00_tm2 = 8, Rom_p1rom_tim_ch1b01_tm2 = 9, Rom_p1rom_tim_ch1c00_tm2 = 10, Rom_p1rom_tim_ch1c01_tm2 = 11,
+    Rom_p1rom_tim_ch1c02_tm2 = 12, Rom_p1rom_tim_ch1d00_tm2 = 13, Rom_p1rom_tim_ch1d01_tm2 = 14, Rom_p1rom_tim_ch1d02_tm2 = 15,
+    Rom_p1rom_tim_ch1d03_tm2 = 16, Rom_p1rom_tim_ch1d04_tm2 = 17, Rom_p1rom_tim_ch1d05_tm2 = 18, Rom_p1rom_tim_ch1d06_tm2 = 19,
+    Rom_p1rom_tim_ch1d07_tm2 = 20, Rom_p1rom_tim_ch1d08_tm2 = 21, Rom_p1rom_tim_ch1e00_tm2 = 22, Rom_p1rom_tim_ch1e01_tm2 = 23,
+    Rom_p1rom_tim_ch1f00_tm2 = 24, Rom_p1rom_tim_ch1f01_tm2 = 25, Rom_p1rom_tim_ch1f02_tm2 = 26, Rom_p1rom_tim_ch1f03_tm2 = 27,
+    Rom_p1rom_tim_ch1g00_tm2 = 28, Rom_p1rom_tim_ch1g01_tm2 = 29, Rom_p1rom_tim_ch1g02_tm2 = 30, Rom_p1rom_tim_ch1g03_tm2 = 31,
+    Rom_p1rom_tim_ch1g04_tm2 = 32, Rom_p1rom_tim_ch1g05_tm2 = 33, Rom_p1rom_tim_ch1g06_tm2 = 34, Rom_p1rom_tim_ch1h00_tm2 = 35,
+    Rom_p1rom_tim_ch1h01_tm2 = 36, Rom_p1rom_tim_ch1h02_tm2 = 37, Rom_p1rom_tim_ch1h03_tm2 = 38, Rom_p1rom_tim_ch1h04_tm2 = 39,
+    Rom_p1rom_tim_ch1h05_tm2 = 40, Rom_p1rom_tim_ch1h06_tm2 = 41, Rom_p1rom_tim_ch1h07_tm2 = 42, Rom_p1rom_tim_ch1hd0_tm2 = 43,
+    Rom_p1rom_tim_ch1hd1_tm2 = 44, Rom_p1rom_tim_ch1i00_tm2 = 45, Rom_p1rom_tim_ch1i01_tm2 = 46, Rom_p1rom_tim_ch1i02_tm2 = 47,
+    Rom_p1rom_tim_ch1id0_tm2 = 48, Rom_p1rom_tim_ch1id1_tm2 = 49, Rom_p1rom_tim_ch1id2_tm2 = 50, Rom_p1rom_tim_ch1id3_tm2 = 51,
+    Rom_p1rom_tim_ch1id4_tm2 = 52, Rom_p1rom_tim_ch1id5_tm2 = 53, Rom_p1rom_tim_ch1id6_tm2 = 54, Rom_p1rom_tim_ch1id7_tm2 = 55,
+    Rom_p1rom_tim_ch1iu0_tm2 = 56, Rom_p1rom_tim_ch1iu1_tm2 = 57, Rom_p1rom_tim_ch1iu2_tm2 = 58, Rom_p1rom_tim_ch1iu3_tm2 = 59,
+    Rom_p1rom_tim_ch1iu4_tm2 = 60, Rom_p1rom_tim_ch1iu5_tm2 = 61, Rom_p1rom_tim_ch1iu6_tm2 = 62, Rom_p1rom_tim_ch1iu7_tm2 = 63,
+    Rom_p1rom_tim_ch1j00_tm2 = 64, Rom_p1rom_tim_ch1j01_tm2 = 65, Rom_p1rom_tim_ch1j02_tm2 = 66, Rom_p1rom_tim_ch1j03_tm2 = 67,
+    Rom_p1rom_tim_ch1j04_tm2 = 68, Rom_p1rom_tim_ch1j05_tm2 = 69, Rom_p1rom_tim_ch1jb0_tm2 = 70, Rom_p1rom_tim_ch1jb1_tm2 = 71,
+    Rom_p1rom_tim_ch1jb2_tm2 = 72, Rom_p1rom_tim_ch1jb3_tm2 = 73, Rom_p1rom_tim_ch1jb4_tm2 = 74, Rom_p1rom_tim_ch1k00_tm2 = 75,
+    Rom_p1rom_tim_ch1k01_tm2 = 76, Rom_p1rom_tim_ch1k02_tm2 = 77, Rom_p1rom_tim_ch1k03_tm2 = 78, Rom_p1rom_tim_ch1k04_tm2 = 79,
+    Rom_p1rom_tim_ch1kb0_tm2 = 80, Rom_p1rom_tim_ch1kb1_tm2 = 81, Rom_p1rom_tim_ch1kb2_tm2 = 82, Rom_p1rom_tim_ch1kb3_tm2 = 83,
+    Rom_p1rom_tim_ch1k05_tm2 = 84, Rom_p1rom_tim_ch1b02_tm2 = 85, Rom_p1rom_tim_ch1b03_tm2 = 86, Rom_p1rom_tim_ch1e02_tm2 = 87
+
+2 files: p2rom.c player.c
+    Rom_p2rom_tim_catchpal_tm2 = 0, Rom_p2rom_tim_ch2e01_tm2 = 1, Rom_p2rom_tim_ch2e02_tm2 = 2, Rom_p2rom_tim_ch2e03_tm2 = 3,
+    Rom_p2rom_tim_ch2e04_tm2 = 4, Rom_p2rom_tim_ch2e05_tm2 = 5, Rom_p2rom_tim_ch2e06_tm2 = 6, Rom_p2rom_tim_ch2e07_tm2 = 7,
+    Rom_p2rom_tim_ch2e08_tm2 = 8, Rom_p2rom_tim_ch2e09_tm2 = 9, Rom_p2rom_tim_ch2e10_tm2 = 10, Rom_p2rom_tim_ch2e11_tm2 = 11,
+    Rom_p2rom_tim_ch2e12_tm2 = 12, Rom_p2rom_tim_ch2e13_tm2 = 13, Rom_p2rom_tim_ch2e14_tm2 = 14, Rom_p2rom_tim_ch2e15_tm2 = 15,
+    Rom_p2rom_tim_ch2e16_tm2 = 16, Rom_p2rom_tim_ch2e17_tm2 = 17, Rom_p2rom_tim_ch2e18_tm2 = 18, Rom_p2rom_tim_ch2e19_tm2 = 19,
+    Rom_p2rom_tim_ch2e20_tm2 = 20, Rom_p2rom_tim_ch2f00_tm2 = 21, Rom_p2rom_tim_ch2f01_tm2 = 22, Rom_p2rom_tim_ch2f02_tm2 = 23,
+    Rom_p2rom_tim_ch2f03_tm2 = 24, Rom_p2rom_tim_ch2f04_tm2 = 25, Rom_p2rom_tim_ch2f05_tm2 = 26, Rom_p2rom_tim_ch2f06_tm2 = 27,
+    Rom_p2rom_tim_ch2f07_tm2 = 28, Rom_p2rom_tim_ch2f08_tm2 = 29, Rom_p2rom_tim_ch2f09_tm2 = 30, Rom_p2rom_tim_ch2f10_tm2 = 31,
+    Rom_p2rom_tim_ch2g00_tm2 = 32, Rom_p2rom_tim_ch2g01_tm2 = 33, Rom_p2rom_tim_ch2g02_tm2 = 34, Rom_p2rom_tim_ch2g03_tm2 = 35,
+    Rom_p2rom_tim_ch2g04_tm2 = 36, Rom_p2rom_tim_ch2g05_tm2 = 37, Rom_p2rom_tim_ch2g06_tm2 = 38, Rom_p2rom_tim_ch2g07_tm2 = 39,
+    Rom_p2rom_tim_ch2h01_tm2 = 40, Rom_p2rom_tim_ch2h02_tm2 = 41, Rom_p2rom_tim_ch2h03_tm2 = 42, Rom_p2rom_tim_ch2h04_tm2 = 43,
+    Rom_p2rom_tim_ch2h05_tm2 = 44, Rom_p2rom_tim_ch2h06_tm2 = 45, Rom_p2rom_tim_ch2h07_tm2 = 46, Rom_p2rom_tim_ch2h08_tm2 = 47,
+    Rom_p2rom_tim_ch2i00_tm2 = 48, Rom_p2rom_tim_ch2i01_tm2 = 49, Rom_p2rom_tim_ch2i02_tm2 = 50, Rom_p2rom_tim_ch2j00_tm2 = 51,
+    Rom_p2rom_tim_ch2j01_tm2 = 52, Rom_p2rom_tim_ch2j02_tm2 = 53, Rom_p2rom_tim_ch2j03_tm2 = 54, Rom_p2rom_tim_ch2j04_tm2 = 55,
+    Rom_p2rom_tim_ch2j05_tm2 = 56, Rom_p2rom_tim_ch2j06_tm2 = 57, Rom_p2rom_tim_ch2j07_tm2 = 58, Rom_p2rom_tim_ch2j08_tm2 = 59,
+    Rom_p2rom_tim_ch2j10_tm2 = 60, Rom_p2rom_tim_ch2j11_tm2 = 61, Rom_p2rom_tim_ch2j12_tm2 = 62, Rom_p2rom_tim_ch2j13_tm2 = 63,
+    Rom_p2rom_tim_ch2j14_tm2 = 64, Rom_p2rom_tim_ch2j15_tm2 = 65, Rom_p2rom_tim_ch2j16_tm2 = 66, Rom_p2rom_tim_ch2j17_tm2 = 67,
+    Rom_p2rom_tim_ch2j18_tm2 = 68, Rom_p2rom_tim_ch2j19_tm2 = 69, Rom_p2rom_tim_ch2k00_tm2 = 70, Rom_p2rom_tim_ch2k01_tm2 = 71,
+    Rom_p2rom_tim_ch2k02_tm2 = 72, Rom_p2rom_tim_ch2k03_tm2 = 73, Rom_p2rom_tim_ch2k04_tm2 = 74, Rom_p2rom_tim_ch2k05_tm2 = 75,
+    Rom_p2rom_tim_ch2k06_tm2 = 76, Rom_p2rom_tim_ch2k07_tm2 = 77, Rom_p2rom_tim_ch2k08_tm2 = 78, Rom_p2rom_tim_ch2k09_tm2 = 79,
+    Rom_p2rom_tim_ch2k10_tm2 = 80, Rom_p2rom_tim_ch2a00_tm2 = 81, Rom_p2rom_tim_ch2a01_tm2 = 82, Rom_p2rom_tim_ch2a02_tm2 = 83,
+    Rom_p2rom_tim_ch2a03_tm2 = 84, Rom_p2rom_tim_ch2a04_tm2 = 85, Rom_p2rom_tim_ch2a05_tm2 = 86, Rom_p2rom_tim_ch2a06_tm2 = 87,
+    Rom_p2rom_tim_ch2a07_tm2 = 88, Rom_p2rom_tim_ch2a08_tm2 = 89, Rom_p2rom_tim_ch2a09_tm2 = 90, Rom_p2rom_tim_ch2a10_tm2 = 91,
+    Rom_p2rom_tim_ch2a11_tm2 = 92, Rom_p2rom_tim_ch2a12_tm2 = 93, Rom_p2rom_tim_ch2a13_tm2 = 94, Rom_p2rom_tim_ch2a14_tm2 = 95,
+    Rom_p2rom_tim_ch2a15_tm2 = 96, Rom_p2rom_tim_ch2a16_tm2 = 97, Rom_p2rom_tim_ch2a17_tm2 = 98, Rom_p2rom_tim_ch2a18_tm2 = 99,
+    Rom_p2rom_tim_ch2b00_tm2 = 100, Rom_p2rom_tim_ch2b01_tm2 = 101, Rom_p2rom_tim_ch2b02_tm2 = 102, Rom_p2rom_tim_ch2b03_tm2 = 103,
+    Rom_p2rom_tim_ch2b04_tm2 = 104, Rom_p2rom_tim_ch2b05_tm2 = 105, Rom_p2rom_tim_ch2b06_tm2 = 106, Rom_p2rom_tim_ch2b07_tm2 = 107,
+    Rom_p2rom_tim_ch2c00_tm2 = 108, Rom_p2rom_tim_ch2c01_tm2 = 109, Rom_p2rom_tim_ch2c02_tm2 = 110, Rom_p2rom_tim_ch2d00_tm2 = 111,
+    Rom_p2rom_tim_ch2d01_tm2 = 112, Rom_p2rom_tim_ch2d02_tm2 = 113, Rom_p2rom_tim_ch2d03_tm2 = 114, Rom_p2rom_tim_ch2d04_tm2 = 115,
+    Rom_p2rom_tim_ch2d05_tm2 = 116, Rom_p2rom_tim_ch2pal_tm2 = 117
+
+2 files: p3rom.c player.c
+    Rom_p3rom_tim_ch3000_tm2 = 0, Rom_p3rom_tim_ch3a00_tm2 = 1, Rom_p3rom_tim_ch3a01_tm2 = 2, Rom_p3rom_tim_ch3a02_tm2 = 3,
+    Rom_p3rom_tim_ch3a03_tm2 = 4, Rom_p3rom_tim_ch3a04_tm2 = 5, Rom_p3rom_tim_ch3b00_tm2 = 6, Rom_p3rom_tim_ch3b01_tm2 = 7,
+    Rom_p3rom_tim_ch3b02_tm2 = 8, Rom_p3rom_tim_ch3b03_tm2 = 9, Rom_p3rom_tim_ch3b04_tm2 = 10, Rom_p3rom_tim_ch3b05_tm2 = 11,
+    Rom_p3rom_tim_ch3b06_tm2 = 12, Rom_p3rom_tim_ch3b07_tm2 = 13, Rom_p3rom_tim_ch3c00_tm2 = 14, Rom_p3rom_tim_ch3c01_tm2 = 15,
+    Rom_p3rom_tim_ch3c02_tm2 = 16, Rom_p3rom_tim_ch3c03_tm2 = 17, Rom_p3rom_tim_ch3c04_tm2 = 18, Rom_p3rom_tim_ch3c05_tm2 = 19,
+    Rom_p3rom_tim_ch3c06_tm2 = 20, Rom_p3rom_tim_ch3c07_tm2 = 21, Rom_p3rom_tim_ch3d00_tm2 = 22, Rom_p3rom_tim_ch3d01_tm2 = 23,
+    Rom_p3rom_tim_ch3d02_tm2 = 24, Rom_p3rom_tim_ch3d03_tm2 = 25, Rom_p3rom_tim_ch3d04_tm2 = 26, Rom_p3rom_tim_ch3d05_tm2 = 27,
+    Rom_p3rom_tim_ch3d06_tm2 = 28, Rom_p3rom_tim_ch3d07_tm2 = 29, Rom_p3rom_tim_ch3e00_tm2 = 30, Rom_p3rom_tim_ch3e01_tm2 = 31,
+    Rom_p3rom_tim_ch3e02_tm2 = 32, Rom_p3rom_tim_ch3e03_tm2 = 33, Rom_p3rom_tim_ch3e04_tm2 = 34, Rom_p3rom_tim_ch3e05_tm2 = 35,
+    Rom_p3rom_tim_ch3f00_tm2 = 36, Rom_p3rom_tim_ch3f01_tm2 = 37, Rom_p3rom_tim_ch3f02_tm2 = 38, Rom_p3rom_tim_ch3f03_tm2 = 39,
+    Rom_p3rom_tim_ch3f04_tm2 = 40, Rom_p3rom_tim_ch3g00_tm2 = 41, Rom_p3rom_tim_ch3g01_tm2 = 42, Rom_p3rom_tim_ch3g02_tm2 = 43,
+    Rom_p3rom_tim_ch3g03_tm2 = 44, Rom_p3rom_tim_ch3g04_tm2 = 45, Rom_p3rom_tim_ch3g05_tm2 = 46, Rom_p3rom_tim_ch3g06_tm2 = 47,
+    Rom_p3rom_tim_ch3g07_tm2 = 48, Rom_p3rom_tim_ch3g08_tm2 = 49, Rom_p3rom_tim_ch3g09_tm2 = 50, Rom_p3rom_tim_ch3h00_tm2 = 51,
+    Rom_p3rom_tim_ch3h01_tm2 = 52, Rom_p3rom_tim_ch3h02_tm2 = 53, Rom_p3rom_tim_ch3h03_tm2 = 54, Rom_p3rom_tim_ch3h04_tm2 = 55,
+    Rom_p3rom_tim_ch3h05_tm2 = 56, Rom_p3rom_tim_ch3h06_tm2 = 57, Rom_p3rom_tim_ch3h07_tm2 = 58, Rom_p3rom_tim_ch3i00_tm2 = 59,
+    Rom_p3rom_tim_ch3i01_tm2 = 60, Rom_p3rom_tim_ch3i02_tm2 = 61, Rom_p3rom_tim_ch3i03_tm2 = 62, Rom_p3rom_tim_ch3i04_tm2 = 63,
+    Rom_p3rom_tim_ch3i05_tm2 = 64, Rom_p3rom_tim_ch3i06_tm2 = 65, Rom_p3rom_tim_ch3i07_tm2 = 66, Rom_p3rom_tim_ch3i08_tm2 = 67,
+    Rom_p3rom_tim_ch3i09_tm2 = 68, Rom_p3rom_tim_ch3j00_tm2 = 69, Rom_p3rom_tim_ch3j01_tm2 = 70, Rom_p3rom_tim_ch3j02_tm2 = 71,
+    Rom_p3rom_tim_ch3j03_tm2 = 72, Rom_p3rom_tim_ch3j04_tm2 = 73, Rom_p3rom_tim_ch3j05_tm2 = 74, Rom_p3rom_tim_ch3j06_tm2 = 75,
+    Rom_p3rom_tim_ch3j07_tm2 = 76, Rom_p3rom_tim_ch3k00_tm2 = 77, Rom_p3rom_tim_ch3k09_tm2 = 78, Rom_p3rom_tim_ch3k01_tm2 = 79,
+    Rom_p3rom_tim_ch3k02_tm2 = 80, Rom_p3rom_tim_ch3k03_tm2 = 81, Rom_p3rom_tim_ch3k04_tm2 = 82, Rom_p3rom_tim_ch3k05_tm2 = 83,
+    Rom_p3rom_tim_ch3k06_tm2 = 84, Rom_p3rom_tim_ch3k07_tm2 = 85, Rom_p3rom_tim_ch3k08_tm2 = 86, Rom_p3rom_tim_ch3l07_tm2 = 87,
+    Rom_p3rom_tim_ch3l08_tm2 = 88, Rom_p3rom_tim_ch3l09_tm2 = 89, Rom_p3rom_tim_ch3l10_tm2 = 90, Rom_p3rom_tim_ch3l11_tm2 = 91,
+    Rom_p3rom_tim_ch3l00_tm2 = 92, Rom_p3rom_tim_ch3l01_tm2 = 93, Rom_p3rom_tim_ch3l02_tm2 = 94, Rom_p3rom_tim_ch3l03_tm2 = 95,
+    Rom_p3rom_tim_ch3l04_tm2 = 96, Rom_p3rom_tim_ch3l05_tm2 = 97, Rom_p3rom_tim_ch3l06_tm2 = 98
+
+2 files: p4rom.c player.c
+    Rom_p4rom_tim_ch4a00_tm2 = 0, Rom_p4rom_tim_ch4a01_tm2 = 1, Rom_p4rom_tim_ch4a02_tm2 = 2, Rom_p4rom_tim_ch4a03_tm2 = 3,
+    Rom_p4rom_tim_ch4a04_tm2 = 4, Rom_p4rom_tim_ch4a05_tm2 = 5, Rom_p4rom_tim_ch4a06_tm2 = 6, Rom_p4rom_tim_ch4a07_tm2 = 7,
+    Rom_p4rom_tim_ch4b00_tm2 = 8, Rom_p4rom_tim_ch4b01_tm2 = 9, Rom_p4rom_tim_ch4b02_tm2 = 10, Rom_p4rom_tim_ch4b03_tm2 = 11,
+    Rom_p4rom_tim_ch4b04_tm2 = 12, Rom_p4rom_tim_ch4b05_tm2 = 13, Rom_p4rom_tim_ch4b06_tm2 = 14, Rom_p4rom_tim_ch4b10_tm2 = 15,
+    Rom_p4rom_tim_ch4b11_tm2 = 16, Rom_p4rom_tim_ch4b12_tm2 = 17, Rom_p4rom_tim_ch4b13_tm2 = 18, Rom_p4rom_tim_ch4b14_tm2 = 19,
+    Rom_p4rom_tim_ch4b15_tm2 = 20, Rom_p4rom_tim_ch4c00_tm2 = 21, Rom_p4rom_tim_ch4c01_tm2 = 22, Rom_p4rom_tim_ch4c02_tm2 = 23,
+    Rom_p4rom_tim_ch4c03_tm2 = 24, Rom_p4rom_tim_ch4c04_tm2 = 25, Rom_p4rom_tim_ch4c05_tm2 = 26, Rom_p4rom_tim_ch4c06_tm2 = 27,
+    Rom_p4rom_tim_ch4c07_tm2 = 28, Rom_p4rom_tim_ch4c08_tm2 = 29, Rom_p4rom_tim_ch4c09_tm2 = 30, Rom_p4rom_tim_ch4d00_tm2 = 31,
+    Rom_p4rom_tim_ch4d01_tm2 = 32, Rom_p4rom_tim_ch4d02_tm2 = 33, Rom_p4rom_tim_ch4d03_tm2 = 34, Rom_p4rom_tim_ch4d04_tm2 = 35,
+    Rom_p4rom_tim_ch4d05_tm2 = 36, Rom_p4rom_tim_ch4d06_tm2 = 37, Rom_p4rom_tim_ch4d07_tm2 = 38, Rom_p4rom_tim_ch4e00_tm2 = 39,
+    Rom_p4rom_tim_ch4e01_tm2 = 40, Rom_p4rom_tim_ch4e02_tm2 = 41, Rom_p4rom_tim_ch4e03_tm2 = 42, Rom_p4rom_tim_ch4e04_tm2 = 43,
+    Rom_p4rom_tim_ch4f00_tm2 = 44, Rom_p4rom_tim_ch4f01_tm2 = 45, Rom_p4rom_tim_ch4f02_tm2 = 46, Rom_p4rom_tim_ch4f03_tm2 = 47,
+    Rom_p4rom_tim_ch4f04_tm2 = 48, Rom_p4rom_tim_ch4f05_tm2 = 49, Rom_p4rom_tim_ch4f10_tm2 = 50, Rom_p4rom_tim_ch4f11_tm2 = 51,
+    Rom_p4rom_tim_ch4f12_tm2 = 52, Rom_p4rom_tim_ch4f13_tm2 = 53, Rom_p4rom_tim_ch4f14_tm2 = 54, Rom_p4rom_tim_ch4f15_tm2 = 55,
+    Rom_p4rom_tim_ch4f16_tm2 = 56, Rom_p4rom_tim_ch4f17_tm2 = 57, Rom_p4rom_tim_ch4f18_tm2 = 58, Rom_p4rom_tim_ch4g00_tm2 = 59,
+    Rom_p4rom_tim_ch4g01_tm2 = 60, Rom_p4rom_tim_ch4g02_tm2 = 61, Rom_p4rom_tim_ch4g03_tm2 = 62, Rom_p4rom_tim_ch4g04_tm2 = 63,
+    Rom_p4rom_tim_ch4g05_tm2 = 64, Rom_p4rom_tim_ch4g06_tm2 = 65, Rom_p4rom_tim_ch4g07_tm2 = 66, Rom_p4rom_tim_ch4g08_tm2 = 67,
+    Rom_p4rom_tim_ch4g09_tm2 = 68, Rom_p4rom_tim_ch4g0a_tm2 = 69, Rom_p4rom_tim_ch4g0b_tm2 = 70, Rom_p4rom_tim_ch4g0c_tm2 = 71,
+    Rom_p4rom_tim_ch4g0d_tm2 = 72, Rom_p4rom_tim_ch4g0e_tm2 = 73, Rom_p4rom_tim_ch4g0f_tm2 = 74, Rom_p4rom_tim_ch4g10_tm2 = 75,
+    Rom_p4rom_tim_ch4g11_tm2 = 76, Rom_p4rom_tim_ch4h00_tm2 = 77, Rom_p4rom_tim_ch4h01_tm2 = 78, Rom_p4rom_tim_ch4h02_tm2 = 79,
+    Rom_p4rom_tim_ch4h03_tm2 = 80, Rom_p4rom_tim_ch4h04_tm2 = 81, Rom_p4rom_tim_ch4h05_tm2 = 82, Rom_p4rom_tim_ch4hg0_tm2 = 83,
+    Rom_p4rom_tim_ch4hg1_tm2 = 84, Rom_p4rom_tim_ch4hg2_tm2 = 85, Rom_p4rom_tim_ch4hg3_tm2 = 86, Rom_p4rom_tim_ch4hg4_tm2 = 87,
+    Rom_p4rom_tim_ch4hg5_tm2 = 88, Rom_p4rom_tim_ch4hg6_tm2 = 89, Rom_p4rom_tim_ch4hg7_tm2 = 90, Rom_p4rom_tim_ch4hg8_tm2 = 91,
+    Rom_p4rom_tim_ch4i00_tm2 = 92, Rom_p4rom_tim_ch4i01_tm2 = 93, Rom_p4rom_tim_ch4i02_tm2 = 94, Rom_p4rom_tim_ch4i03_tm2 = 95,
+    Rom_p4rom_tim_ch4i04_tm2 = 96, Rom_p4rom_tim_ch4i05_tm2 = 97, Rom_p4rom_tim_ch4i06_tm2 = 98, Rom_p4rom_tim_ch4i07_tm2 = 99,
+    Rom_p4rom_tim_ch4j00_tm2 = 100, Rom_p4rom_tim_ch4j01_tm2 = 101, Rom_p4rom_tim_ch4j02_tm2 = 102, Rom_p4rom_tim_ch4j03_tm2 = 103,
+    Rom_p4rom_tim_ch4j04_tm2 = 104, Rom_p4rom_tim_ch4j05_tm2 = 105, Rom_p4rom_tim_ch4j06_tm2 = 106, Rom_p4rom_tim_ch4j07_tm2 = 107,
+    Rom_p4rom_tim_ch4j08_tm2 = 108, Rom_p4rom_tim_ch4j09_tm2 = 109, Rom_p4rom_tim_ch4j0a_tm2 = 110, Rom_p4rom_tim_ch4j0b_tm2 = 111,
+    Rom_p4rom_tim_ch4k00_tm2 = 112, Rom_p4rom_tim_ch4k01_tm2 = 113, Rom_p4rom_tim_ch4k02_tm2 = 114, Rom_p4rom_tim_ch4k03_tm2 = 115,
+    Rom_p4rom_tim_ch4k04_tm2 = 116, Rom_p4rom_tim_ch4k05_tm2 = 117, Rom_p4rom_tim_ch4k06_tm2 = 118, Rom_p4rom_tim_ch4k07_tm2 = 119,
+    Rom_p4rom_tim_ch4k08_tm2 = 120, Rom_p4rom_tim_ch4k09_tm2 = 121, Rom_p4rom_tim_ch4k0a_tm2 = 122, Rom_p4rom_tim_ch4k0b_tm2 = 123,
+    Rom_p4rom_tim_ch4k0c_tm2 = 124, Rom_p4rom_tim_ch4k0d_tm2 = 125, Rom_p4rom_tim_ch4k0e_tm2 = 126, Rom_p4rom_tim_ch4k0f_tm2 = 127
+
+2 files: p5rom.c player.c
+    Rom_p5rom_tim_ch5a01_tm2 = 0, Rom_p5rom_tim_ch5a02_tm2 = 1, Rom_p5rom_tim_ch5a03_tm2 = 2, Rom_p5rom_tim_ch5a04_tm2 = 3,
+    Rom_p5rom_tim_ch5a05_tm2 = 4, Rom_p5rom_tim_ch5a06_tm2 = 5, Rom_p5rom_tim_ch5a07_tm2 = 6, Rom_p5rom_tim_ch5a08_tm2 = 7,
+    Rom_p5rom_tim_ch5a09_tm2 = 8, Rom_p5rom_tim_ch5a10_tm2 = 9, Rom_p5rom_tim_ch5a11_tm2 = 10, Rom_p5rom_tim_ch5a12_tm2 = 11,
+    Rom_p5rom_tim_ch5a13_tm2 = 12, Rom_p5rom_tim_ch5a14_tm2 = 13, Rom_p5rom_tim_ch5a15_tm2 = 14, Rom_p5rom_tim_ch5a16_tm2 = 15,
+    Rom_p5rom_tim_ch5a17_tm2 = 16, Rom_p5rom_tim_ch5a18_tm2 = 17, Rom_p5rom_tim_ch5a19_tm2 = 18, Rom_p5rom_tim_ch5a20_tm2 = 19,
+    Rom_p5rom_tim_ch5a21_tm2 = 20, Rom_p5rom_tim_ch5a22_tm2 = 21, Rom_p5rom_tim_ch5a23_tm2 = 22, Rom_p5rom_tim_ch5a24_tm2 = 23,
+    Rom_p5rom_tim_ch5a25_tm2 = 24, Rom_p5rom_tim_ch5a26_tm2 = 25, Rom_p5rom_tim_ch5b01_tm2 = 26, Rom_p5rom_tim_ch5b02_tm2 = 27,
+    Rom_p5rom_tim_ch5b03_tm2 = 28, Rom_p5rom_tim_ch5b04_tm2 = 29, Rom_p5rom_tim_ch5b05_tm2 = 30, Rom_p5rom_tim_ch5b06_tm2 = 31,
+    Rom_p5rom_tim_ch5b07_tm2 = 32, Rom_p5rom_tim_ch5b08_tm2 = 33, Rom_p5rom_tim_ch5c00_tm2 = 34, Rom_p5rom_tim_ch5c01_tm2 = 35,
+    Rom_p5rom_tim_ch5c02_tm2 = 36, Rom_p5rom_tim_ch5c03_tm2 = 37, Rom_p5rom_tim_ch5c04_tm2 = 38, Rom_p5rom_tim_ch5c05_tm2 = 39,
+    Rom_p5rom_tim_ch5d01_tm2 = 40, Rom_p5rom_tim_ch5d02_tm2 = 41, Rom_p5rom_tim_ch5d03_tm2 = 42, Rom_p5rom_tim_ch5d04_tm2 = 43,
+    Rom_p5rom_tim_ch5d05_tm2 = 44, Rom_p5rom_tim_ch5d06_tm2 = 45, Rom_p5rom_tim_ch5d07_tm2 = 46, Rom_p5rom_tim_ch5d08_tm2 = 47,
+    Rom_p5rom_tim_ch5d09_tm2 = 48, Rom_p5rom_tim_ch5d10_tm2 = 49, Rom_p5rom_tim_ch5d11_tm2 = 50, Rom_p5rom_tim_ch5d12_tm2 = 51,
+    Rom_p5rom_tim_ch5e00_tm2 = 52, Rom_p5rom_tim_ch5e01_tm2 = 53, Rom_p5rom_tim_ch5e02_tm2 = 54, Rom_p5rom_tim_ch5e03_tm2 = 55,
+    Rom_p5rom_tim_ch5e04_tm2 = 56, Rom_p5rom_tim_ch5e05_tm2 = 57, Rom_p5rom_tim_ch5e06_tm2 = 58, Rom_p5rom_tim_ch5e07_tm2 = 59,
+    Rom_p5rom_tim_ch5e08_tm2 = 60, Rom_p5rom_tim_ch5e09_tm2 = 61, Rom_p5rom_tim_ch5e10_tm2 = 62, Rom_p5rom_tim_ch5e11_tm2 = 63,
+    Rom_p5rom_tim_ch5e12_tm2 = 64, Rom_p5rom_tim_ch5f00_tm2 = 65, Rom_p5rom_tim_ch5f01_tm2 = 66, Rom_p5rom_tim_ch5f02_tm2 = 67,
+    Rom_p5rom_tim_ch5f03_tm2 = 68, Rom_p5rom_tim_ch5f04_tm2 = 69, Rom_p5rom_tim_ch5f05_tm2 = 70, Rom_p5rom_tim_ch5f06_tm2 = 71,
+    Rom_p5rom_tim_ch5f07_tm2 = 72, Rom_p5rom_tim_ch5f08_tm2 = 73, Rom_p5rom_tim_ch5f09_tm2 = 74, Rom_p5rom_tim_ch5f10_tm2 = 75,
+    Rom_p5rom_tim_ch5f11_tm2 = 76, Rom_p5rom_tim_ch5f12_tm2 = 77, Rom_p5rom_tim_ch5f13_tm2 = 78, Rom_p5rom_tim_ch5f14_tm2 = 79,
+    Rom_p5rom_tim_ch5f15_tm2 = 80, Rom_p5rom_tim_ch5g00_tm2 = 81, Rom_p5rom_tim_ch5g01_tm2 = 82, Rom_p5rom_tim_ch5g02_tm2 = 83,
+    Rom_p5rom_tim_ch5g03_tm2 = 84, Rom_p5rom_tim_ch5g04_tm2 = 85, Rom_p5rom_tim_ch5g05_tm2 = 86, Rom_p5rom_tim_ch5g06_tm2 = 87,
+    Rom_p5rom_tim_ch5g07_tm2 = 88, Rom_p5rom_tim_ch5g08_tm2 = 89, Rom_p5rom_tim_ch5g09_tm2 = 90, Rom_p5rom_tim_ch5g0a_tm2 = 91,
+    Rom_p5rom_tim_ch5h00_tm2 = 92, Rom_p5rom_tim_ch5h01_tm2 = 93, Rom_p5rom_tim_ch5h02_tm2 = 94, Rom_p5rom_tim_ch5h03_tm2 = 95,
+    Rom_p5rom_tim_ch5h04_tm2 = 96, Rom_p5rom_tim_ch5h05_tm2 = 97, Rom_p5rom_tim_ch5h06_tm2 = 98, Rom_p5rom_tim_ch5h07_tm2 = 99,
+    Rom_p5rom_tim_ch5h08_tm2 = 100, Rom_p5rom_tim_ch5h09_tm2 = 101, Rom_p5rom_tim_ch5h0a_tm2 = 102, Rom_p5rom_tim_ch5h0b_tm2 = 103,
+    Rom_p5rom_tim_ch5i00_tm2 = 104, Rom_p5rom_tim_ch5i01_tm2 = 105, Rom_p5rom_tim_ch5i02_tm2 = 106, Rom_p5rom_tim_ch5i03_tm2 = 107,
+    Rom_p5rom_tim_ch5i04_tm2 = 108, Rom_p5rom_tim_ch5i05_tm2 = 109, Rom_p5rom_tim_ch5i06_tm2 = 110, Rom_p5rom_tim_ch5i07_tm2 = 111,
+    Rom_p5rom_tim_ch5j00_tm2 = 112, Rom_p5rom_tim_ch5j01_tm2 = 113, Rom_p5rom_tim_ch5j02_tm2 = 114, Rom_p5rom_tim_ch5j03_tm2 = 115,
+    Rom_p5rom_tim_ch5j04_tm2 = 116, Rom_p5rom_tim_ch5j05_tm2 = 117, Rom_p5rom_tim_ch5j06_tm2 = 118, Rom_p5rom_tim_ch5j07_tm2 = 119,
+    Rom_p5rom_tim_ch5j08_tm2 = 120, Rom_p5rom_tim_ch5j09_tm2 = 121, Rom_p5rom_tim_ch5j10_tm2 = 122, Rom_p5rom_tim_ch5j11_tm2 = 123,
+    Rom_p5rom_tim_ch5j12_tm2 = 124, Rom_p5rom_tim_ch5j13_tm2 = 125, Rom_p5rom_tim_ch5j14_tm2 = 126, Rom_p5rom_tim_ch5j15_tm2 = 127,
+    Rom_p5rom_tim_ch5j16_tm2 = 128, Rom_p5rom_tim_ch5k00_tm2 = 129, Rom_p5rom_tim_ch5k01_tm2 = 130, Rom_p5rom_tim_ch5k02_tm2 = 131,
+    Rom_p5rom_tim_ch5k03_tm2 = 132, Rom_p5rom_tim_ch5k04_tm2 = 133, Rom_p5rom_tim_ch5k05_tm2 = 134, Rom_p5rom_tim_ch5k06_tm2 = 135,
+    Rom_p5rom_tim_ch5k07_tm2 = 136, Rom_p5rom_tim_ch5k08_tm2 = 137, Rom_p5rom_tim_ch5k09_tm2 = 138, Rom_p5rom_tim_ch5k10_tm2 = 139,
+    Rom_p5rom_tim_ch5k11_tm2 = 140, Rom_p5rom_tim_ch5k12_tm2 = 141, Rom_p5rom_tim_ch5k13_tm2 = 142, Rom_p5rom_tim_ch5k14_tm2 = 143,
+    Rom_p5rom_tim_ch5k15_tm2 = 144, Rom_p5rom_tim_ch5k16_tm2 = 145, Rom_p5rom_tim_ch5k17_tm2 = 146, Rom_p5rom_tim_ch5c06_tm2 = 147
+
+2 files: p6rom.c player.c
+    Rom_p6rom_tim_ch6a00_tm2 = 0, Rom_p6rom_tim_ch6a01_tm2 = 1, Rom_p6rom_tim_ch6a02_tm2 = 2, Rom_p6rom_tim_ch6a03_tm2 = 3,
+    Rom_p6rom_tim_ch6a04_tm2 = 4, Rom_p6rom_tim_ch6a05_tm2 = 5, Rom_p6rom_tim_ch6a06_tm2 = 6, Rom_p6rom_tim_ch6k06_tm2 = 7,
+    Rom_p6rom_tim_ch6k07_tm2 = 8, Rom_p6rom_tim_ch6l00_tm2 = 9, Rom_p6rom_tim_ch6l01_tm2 = 10, Rom_p6rom_tim_ch6l02_tm2 = 11,
+    Rom_p6rom_tim_ch6l03_tm2 = 12, Rom_p6rom_tim_ch6l04_tm2 = 13, Rom_p6rom_tim_ch6l05_tm2 = 14, Rom_p6rom_tim_ch6g02_tm2 = 15,
+    Rom_p6rom_tim_ch6g03_tm2 = 16, Rom_p6rom_tim_ch6g04_tm2 = 17, Rom_p6rom_tim_ch6g05_tm2 = 18, Rom_p6rom_tim_ch6g06_tm2 = 19,
+    Rom_p6rom_tim_ch6g07_tm2 = 20, Rom_p6rom_tim_ch6h00_tm2 = 21, Rom_p6rom_tim_ch6h01_tm2 = 22, Rom_p6rom_tim_ch6i05_tm2 = 23,
+    Rom_p6rom_tim_ch6i06_tm2 = 24, Rom_p6rom_tim_ch6i07_tm2 = 25, Rom_p6rom_tim_ch6j00_tm2 = 26, Rom_p6rom_tim_ch6j01_tm2 = 27,
+    Rom_p6rom_tim_ch6j02_tm2 = 28, Rom_p6rom_tim_ch6j03_tm2 = 29, Rom_p6rom_tim_ch6j04_tm2 = 30, Rom_p6rom_tim_ch6d00_tm2 = 31,
+    Rom_p6rom_tim_ch6d01_tm2 = 32, Rom_p6rom_tim_ch6d02_tm2 = 33, Rom_p6rom_tim_ch6d03_tm2 = 34, Rom_p6rom_tim_ch6d04_tm2 = 35,
+    Rom_p6rom_tim_ch6d05_tm2 = 36, Rom_p6rom_tim_ch6d06_tm2 = 37, Rom_p6rom_tim_ch6d07_tm2 = 38, Rom_p6rom_tim_ch6j05_tm2 = 39,
+    Rom_p6rom_tim_ch6j06_tm2 = 40, Rom_p6rom_tim_ch6k00_tm2 = 41, Rom_p6rom_tim_ch6k01_tm2 = 42, Rom_p6rom_tim_ch6k02_tm2 = 43,
+    Rom_p6rom_tim_ch6k03_tm2 = 44, Rom_p6rom_tim_ch6k04_tm2 = 45, Rom_p6rom_tim_ch6k05_tm2 = 46, Rom_p6rom_tim_ch6a07_tm2 = 47,
+    Rom_p6rom_tim_ch6b00_tm2 = 48, Rom_p6rom_tim_ch6b01_tm2 = 49, Rom_p6rom_tim_ch6b02_tm2 = 50, Rom_p6rom_tim_ch6b03_tm2 = 51,
+    Rom_p6rom_tim_ch6b04_tm2 = 52, Rom_p6rom_tim_ch6b05_tm2 = 53, Rom_p6rom_tim_ch6b06_tm2 = 54, Rom_p6rom_tim_ch6c12_tm2 = 55,
+    Rom_p6rom_tim_ch6c13_tm2 = 56, Rom_p6rom_tim_ch6c14_tm2 = 57, Rom_p6rom_tim_ch6c20_tm2 = 58, Rom_p6rom_tim_ch6c21_tm2 = 59,
+    Rom_p6rom_tim_ch6c22_tm2 = 60, Rom_p6rom_tim_ch6c23_tm2 = 61, Rom_p6rom_tim_ch6c24_tm2 = 62, Rom_p6rom_tim_ch6b07_tm2 = 63,
+    Rom_p6rom_tim_ch6c00_tm2 = 64, Rom_p6rom_tim_ch6c01_tm2 = 65, Rom_p6rom_tim_ch6c02_tm2 = 66, Rom_p6rom_tim_ch6c03_tm2 = 67,
+    Rom_p6rom_tim_ch6c04_tm2 = 68, Rom_p6rom_tim_ch6c10_tm2 = 69, Rom_p6rom_tim_ch6c11_tm2 = 70, Rom_p6rom_tim_ch6f01_tm2 = 71,
+    Rom_p6rom_tim_ch6f02_tm2 = 72, Rom_p6rom_tim_ch6f03_tm2 = 73, Rom_p6rom_tim_ch6f04_tm2 = 74, Rom_p6rom_tim_ch6f05_tm2 = 75,
+    Rom_p6rom_tim_ch6f06_tm2 = 76, Rom_p6rom_tim_ch6g00_tm2 = 77, Rom_p6rom_tim_ch6g01_tm2 = 78, Rom_p6rom_tim_ch6d08_tm2 = 79,
+    Rom_p6rom_tim_ch6d09_tm2 = 80, Rom_p6rom_tim_ch6d0a_tm2 = 81, Rom_p6rom_tim_ch6e00_tm2 = 82, Rom_p6rom_tim_ch6e01_tm2 = 83,
+    Rom_p6rom_tim_ch6e02_tm2 = 84, Rom_p6rom_tim_ch6e03_tm2 = 85, Rom_p6rom_tim_ch6f00_tm2 = 86, Rom_p6rom_tim_ch6h02_tm2 = 87,
+    Rom_p6rom_tim_ch6h03_tm2 = 88, Rom_p6rom_tim_ch6h04_tm2 = 89, Rom_p6rom_tim_ch6i00_tm2 = 90, Rom_p6rom_tim_ch6i01_tm2 = 91,
+    Rom_p6rom_tim_ch6i02_tm2 = 92, Rom_p6rom_tim_ch6i03_tm2 = 93, Rom_p6rom_tim_ch6i04_tm2 = 94, Rom_p6rom_tim_ch6l06_tm2 = 95,
+    Rom_p6rom_tim_ch6h05_tm2 = 96, Rom_p6rom_tim_ch6h06_tm2 = 97, Rom_p6rom_tim_ch6h07_tm2 = 98, Rom_p6rom_tim_ch6k10_tm2 = 99,
+    Rom_p6rom_tim_ch6k11_tm2 = 100, Rom_p6rom_tim_ch6k09_tm2 = 101
+
+2 files: p7rom.c player.c
+    Rom_p7rom_tim_ch701_tm2 = 0, Rom_p7rom_tim_ch702_tm2 = 1, Rom_p7rom_tim_ch718_tm2 = 2, Rom_p7rom_tim_ch7a01_tm2 = 3,
+    Rom_p7rom_tim_ch7a02_tm2 = 4, Rom_p7rom_tim_ch7a03_tm2 = 5, Rom_p7rom_tim_ch7a04_tm2 = 6, Rom_p7rom_tim_ch7a05_tm2 = 7,
+    Rom_p7rom_tim_ch7a06_tm2 = 8, Rom_p7rom_tim_ch7a07_tm2 = 9, Rom_p7rom_tim_ch7a08_tm2 = 10, Rom_p7rom_tim_ch7b01_tm2 = 11,
+    Rom_p7rom_tim_ch7b02_tm2 = 12, Rom_p7rom_tim_ch7b03_tm2 = 13, Rom_p7rom_tim_ch7b04_tm2 = 14, Rom_p7rom_tim_ch7b05_tm2 = 15,
+    Rom_p7rom_tim_ch7b06_tm2 = 16, Rom_p7rom_tim_ch7b07_tm2 = 17, Rom_p7rom_tim_ch7c01_tm2 = 18, Rom_p7rom_tim_ch7c02_tm2 = 19,
+    Rom_p7rom_tim_ch7c03_tm2 = 20, Rom_p7rom_tim_ch7c04_tm2 = 21, Rom_p7rom_tim_ch7c05_tm2 = 22, Rom_p7rom_tim_ch7c06_tm2 = 23,
+    Rom_p7rom_tim_ch7c07_tm2 = 24, Rom_p7rom_tim_ch7c08_tm2 = 25, Rom_p7rom_tim_ch7c09_tm2 = 26, Rom_p7rom_tim_ch7c10_tm2 = 27,
+    Rom_p7rom_tim_ch7d01_tm2 = 28, Rom_p7rom_tim_ch7d02_tm2 = 29, Rom_p7rom_tim_ch7d03_tm2 = 30, Rom_p7rom_tim_ch7d04_tm2 = 31,
+    Rom_p7rom_tim_ch7d05_tm2 = 32, Rom_p7rom_tim_ch7d06_tm2 = 33, Rom_p7rom_tim_ch7d07_tm2 = 34, Rom_p7rom_tim_ch7d08_tm2 = 35,
+    Rom_p7rom_tim_ch7d09_tm2 = 36, Rom_p7rom_tim_ch7d10_tm2 = 37, Rom_p7rom_tim_ch7d11_tm2 = 38, Rom_p7rom_tim_ch7d12_tm2 = 39,
+    Rom_p7rom_tim_ch7d13_tm2 = 40, Rom_p7rom_tim_ch7d14_tm2 = 41, Rom_p7rom_tim_ch7d15_tm2 = 42, Rom_p7rom_tim_ch7d16_tm2 = 43,
+    Rom_p7rom_tim_ch7e01_tm2 = 44, Rom_p7rom_tim_ch7e02_tm2 = 45, Rom_p7rom_tim_ch7e03_tm2 = 46, Rom_p7rom_tim_ch7e04_tm2 = 47,
+    Rom_p7rom_tim_ch7e05_tm2 = 48, Rom_p7rom_tim_ch7e06_tm2 = 49, Rom_p7rom_tim_ch7e07_tm2 = 50, Rom_p7rom_tim_ch7e08_tm2 = 51,
+    Rom_p7rom_tim_ch7e09_tm2 = 52, Rom_p7rom_tim_ch7e10_tm2 = 53, Rom_p7rom_tim_ch7e11_tm2 = 54, Rom_p7rom_tim_ch7e12_tm2 = 55,
+    Rom_p7rom_tim_ch7e13_tm2 = 56, Rom_p7rom_tim_ch7e14_tm2 = 57, Rom_p7rom_tim_ch7e15_tm2 = 58, Rom_p7rom_tim_ch7e16_tm2 = 59,
+    Rom_p7rom_tim_ch7e17_tm2 = 60, Rom_p7rom_tim_ch7e18_tm2 = 61, Rom_p7rom_tim_ch7e19_tm2 = 62, Rom_p7rom_tim_ch7e20_tm2 = 63,
+    Rom_p7rom_tim_ch7f01_tm2 = 64, Rom_p7rom_tim_ch7f02_tm2 = 65, Rom_p7rom_tim_ch7f03_tm2 = 66, Rom_p7rom_tim_ch7f04_tm2 = 67,
+    Rom_p7rom_tim_ch7f05_tm2 = 68, Rom_p7rom_tim_ch7f06_tm2 = 69, Rom_p7rom_tim_ch7f07_tm2 = 70, Rom_p7rom_tim_ch7f08_tm2 = 71,
+    Rom_p7rom_tim_ch7f09_tm2 = 72, Rom_p7rom_tim_ch7f10_tm2 = 73, Rom_p7rom_tim_ch7g01_tm2 = 74, Rom_p7rom_tim_ch7g02_tm2 = 75,
+    Rom_p7rom_tim_ch7g03_tm2 = 76, Rom_p7rom_tim_ch7g04_tm2 = 77, Rom_p7rom_tim_ch7g05_tm2 = 78, Rom_p7rom_tim_ch7g06_tm2 = 79,
+    Rom_p7rom_tim_ch7g07_tm2 = 80, Rom_p7rom_tim_ch7g08_tm2 = 81, Rom_p7rom_tim_ch7g09_tm2 = 82, Rom_p7rom_tim_ch7g10_tm2 = 83,
+    Rom_p7rom_tim_ch7g11_tm2 = 84, Rom_p7rom_tim_ch7g12_tm2 = 85, Rom_p7rom_tim_ch7h01_tm2 = 86, Rom_p7rom_tim_ch7h02_tm2 = 87,
+    Rom_p7rom_tim_ch7h03_tm2 = 88, Rom_p7rom_tim_ch7h04_tm2 = 89, Rom_p7rom_tim_ch7h05_tm2 = 90, Rom_p7rom_tim_ch7h06_tm2 = 91,
+    Rom_p7rom_tim_ch7h07_tm2 = 92, Rom_p7rom_tim_ch7h08_tm2 = 93, Rom_p7rom_tim_ch7h09_tm2 = 94, Rom_p7rom_tim_ch7h10_tm2 = 95,
+    Rom_p7rom_tim_ch7h11_tm2 = 96, Rom_p7rom_tim_ch7h12_tm2 = 97, Rom_p7rom_tim_ch7h13_tm2 = 98, Rom_p7rom_tim_ch7h14_tm2 = 99,
+    Rom_p7rom_tim_ch7h15_tm2 = 100, Rom_p7rom_tim_ch7i01_tm2 = 101, Rom_p7rom_tim_ch7i03_tm2 = 102, Rom_p7rom_tim_ch7i04_tm2 = 103,
+    Rom_p7rom_tim_ch7i05_tm2 = 104, Rom_p7rom_tim_ch7i06_tm2 = 105, Rom_p7rom_tim_ch7i07_tm2 = 106, Rom_p7rom_tim_ch7i08_tm2 = 107,
+    Rom_p7rom_tim_ch7i09_tm2 = 108, Rom_p7rom_tim_ch7i10_tm2 = 109, Rom_p7rom_tim_ch7i11_tm2 = 110, Rom_p7rom_tim_ch7i12_tm2 = 111,
+    Rom_p7rom_tim_ch7i13_tm2 = 112, Rom_p7rom_tim_ch7i14_tm2 = 113, Rom_p7rom_tim_ch7i15_tm2 = 114, Rom_p7rom_tim_ch7i16_tm2 = 115,
+    Rom_p7rom_tim_ch7i17_tm2 = 116, Rom_p7rom_tim_ch7j02_tm2 = 117, Rom_p7rom_tim_ch7j03_tm2 = 118, Rom_p7rom_tim_ch7j04_tm2 = 119,
+    Rom_p7rom_tim_ch7j05_tm2 = 120, Rom_p7rom_tim_ch7j06_tm2 = 121, Rom_p7rom_tim_ch7j07_tm2 = 122, Rom_p7rom_tim_ch7j08_tm2 = 123,
+    Rom_p7rom_tim_ch7j09_tm2 = 124, Rom_p7rom_tim_ch7j10_tm2 = 125, Rom_p7rom_tim_ch7j11_tm2 = 126, Rom_p7rom_tim_ch7j12_tm2 = 127,
+    Rom_p7rom_tim_ch7j13_tm2 = 128, Rom_p7rom_tim_ch7j14_tm2 = 129, Rom_p7rom_tim_ch7j15_tm2 = 130, Rom_p7rom_tim_ch7k01_tm2 = 131,
+    Rom_p7rom_tim_ch7k02_tm2 = 132, Rom_p7rom_tim_ch7k03_tm2 = 133, Rom_p7rom_tim_ch7k04_tm2 = 134, Rom_p7rom_tim_ch7k05_tm2 = 135,
+    Rom_p7rom_tim_ch7k06_tm2 = 136, Rom_p7rom_tim_ch7l01_tm2 = 137, Rom_p7rom_tim_ch7l02_tm2 = 138, Rom_p7rom_tim_ch7l03_tm2 = 139,
+    Rom_p7rom_tim_ch7l04_tm2 = 140, Rom_p7rom_tim_ch7l05_tm2 = 141, Rom_p7rom_tim_ch7l06_tm2 = 142, Rom_p7rom_tim_ch7l07_tm2 = 143,
+    Rom_p7rom_tim_ch7l08_tm2 = 144, Rom_p7rom_tim_chpal_tm2 = 145, Rom_p7rom_tim_ch7i02_tm2 = 146, Rom_p7rom_tim_ch7j01_tm2 = 147
+
+2 files: p8rom.c player.c
+    Rom_p8rom_tim_ch8i19_tm2 = 0, Rom_p8rom_tim_ch8i20_tm2 = 1, Rom_p8rom_tim_ch8i21_tm2 = 2, Rom_p8rom_tim_ch8i22_tm2 = 3,
+    Rom_p8rom_tim_ch8i23_tm2 = 4, Rom_p8rom_tim_ch8i24_tm2 = 5, Rom_p8rom_tim_ch8i25_tm2 = 6, Rom_p8rom_tim_ch8i26_tm2 = 7,
+    Rom_p8rom_tim_ch8i11_tm2 = 8, Rom_p8rom_tim_ch8i12_tm2 = 9, Rom_p8rom_tim_ch8i13_tm2 = 10, Rom_p8rom_tim_ch8i14_tm2 = 11,
+    Rom_p8rom_tim_ch8i15_tm2 = 12, Rom_p8rom_tim_ch8i16_tm2 = 13, Rom_p8rom_tim_ch8i17_tm2 = 14, Rom_p8rom_tim_ch8i18_tm2 = 15,
+    Rom_p8rom_tim_ch8f02_tm2 = 16, Rom_p8rom_tim_ch8b02_tm2 = 17, Rom_p8rom_tim_ch8b03_tm2 = 18, Rom_p8rom_tim_ch8b04_tm2 = 19,
+    Rom_p8rom_tim_ch8b05_tm2 = 20, Rom_p8rom_tim_ch8b07_tm2 = 21, Rom_p8rom_tim_ch8b06_tm2 = 22, Rom_p8rom_tim_ch8da07_tm2 = 23,
+    Rom_p8rom_tim_ch8b23_tm2 = 24, Rom_p8rom_tim_ch8f08_tm2 = 25, Rom_p8rom_tim_ch8a03_tm2 = 26, Rom_p8rom_tim_ch8b21_tm2 = 27,
+    Rom_p8rom_tim_ch8b22_tm2 = 28, Rom_p8rom_tim_ch8b20_tm2 = 29, Rom_p8rom_tim_ch8b19_tm2 = 30, Rom_p8rom_tim_ch8b18_tm2 = 31,
+    Rom_p8rom_tim_ch8b15_tm2 = 32, Rom_p8rom_tim_ch8b17_tm2 = 33, Rom_p8rom_tim_ch8j06_tm2 = 34, Rom_p8rom_tim_ch8j07_tm2 = 35,
+    Rom_p8rom_tim_ch8jb03_tm2 = 36, Rom_p8rom_tim_ch8ja02_tm2 = 37, Rom_p8rom_tim_ch8ja10_tm2 = 38, Rom_p8rom_tim_ch8i27_tm2 = 39,
+    Rom_p8rom_tim_ch8a01_tm2 = 40, Rom_p8rom_tim_ch8a02_tm2 = 41, Rom_p8rom_tim_ch8a04_tm2 = 42, Rom_p8rom_tim_ch8a05_tm2 = 43,
+    Rom_p8rom_tim_ch8jb02_tm2 = 44, Rom_p8rom_tim_ch8j05_tm2 = 45, Rom_p8rom_tim_ch8ja03_tm2 = 46, Rom_p8rom_tim_ch8jb00_tm2 = 47,
+    Rom_p8rom_tim_ch8ja08_tm2 = 48, Rom_p8rom_tim_ch8ja09_tm2 = 49, Rom_p8rom_tim_ch8ja11_tm2 = 50, Rom_p8rom_tim_ch8da01_tm2 = 51,
+    Rom_p8rom_tim_ch8ka03_tm2 = 52, Rom_p8rom_tim_ch8b16_tm2 = 53, Rom_p8rom_tim_ch8b10_tm2 = 54, Rom_p8rom_tim_ch8b11_tm2 = 55,
+    Rom_p8rom_tim_ch8b12_tm2 = 56, Rom_p8rom_tim_ch8b13_tm2 = 57, Rom_p8rom_tim_ch8b14_tm2 = 58, Rom_p8rom_tim_ch8cc_tm2 = 59,
+    Rom_p8rom_tim_ch8cd_tm2 = 60, Rom_p8rom_tim_ch8ce_tm2 = 61, Rom_p8rom_tim_ch8da02_tm2 = 62, Rom_p8rom_tim_ch8da03_tm2 = 63,
+    Rom_p8rom_tim_ch8da04_tm2 = 64, Rom_p8rom_tim_ch8da05_tm2 = 65, Rom_p8rom_tim_ch8da06_tm2 = 66, Rom_p8rom_tim_ch8c00_tm2 = 67,
+    Rom_p8rom_tim_ch8c02_tm2 = 68, Rom_p8rom_tim_ch8c01_tm2 = 69, Rom_p8rom_tim_ch8c10_tm2 = 70, Rom_p8rom_tim_ch8c08_tm2 = 71,
+    Rom_p8rom_tim_ch8ca_tm2 = 72, Rom_p8rom_tim_ch8cb_tm2 = 73, Rom_p8rom_tim_ch8ci_tm2 = 74, Rom_p8rom_tim_ch8cj_tm2 = 75,
+    Rom_p8rom_tim_ch8ck_tm2 = 76, Rom_p8rom_tim_ch8c09_tm2 = 77, Rom_p8rom_tim_ch8c03_tm2 = 78, Rom_p8rom_tim_ch8c04_tm2 = 79,
+    Rom_p8rom_tim_ch8c05_tm2 = 80, Rom_p8rom_tim_ch8c06_tm2 = 81, Rom_p8rom_tim_ch8c18_tm2 = 82, Rom_p8rom_tim_ch8c19_tm2 = 83,
+    Rom_p8rom_tim_ch8c20_tm2 = 84, Rom_p8rom_tim_ch8c21_tm2 = 85, Rom_p8rom_tim_ch8c22_tm2 = 86, Rom_p8rom_tim_ch8cf_tm2 = 87,
+    Rom_p8rom_tim_ch8cg_tm2 = 88, Rom_p8rom_tim_ch8c11_tm2 = 89, Rom_p8rom_tim_ch8h09_tm2 = 90, Rom_p8rom_tim_ch8h0a_tm2 = 91,
+    Rom_p8rom_tim_ch8h0b_tm2 = 92, Rom_p8rom_tim_ch8ja01_tm2 = 93, Rom_p8rom_tim_ch8ja00_tm2 = 94, Rom_p8rom_tim_ch8da00_tm2 = 95,
+    Rom_p8rom_tim_ch8jb01_tm2 = 96, Rom_p8rom_tim_ch8da08_tm2 = 97, Rom_p8rom_tim_ch8h08_tm2 = 98, Rom_p8rom_tim_ch8da09_tm2 = 99,
+    Rom_p8rom_tim_ch8da10_tm2 = 100, Rom_p8rom_tim_ch8da11_tm2 = 101, Rom_p8rom_tim_ch8da12_tm2 = 102, Rom_p8rom_tim_ch8h10_tm2 = 103,
+    Rom_p8rom_tim_ch8h11_tm2 = 104, Rom_p8rom_tim_ch8h12_tm2 = 105, Rom_p8rom_tim_ch8e00_tm2 = 106, Rom_p8rom_tim_ch8h01_tm2 = 107,
+    Rom_p8rom_tim_ch8h02_tm2 = 108, Rom_p8rom_tim_ch8h03_tm2 = 109, Rom_p8rom_tim_ch8h04_tm2 = 110, Rom_p8rom_tim_ch8h05_tm2 = 111,
+    Rom_p8rom_tim_ch8h06_tm2 = 112, Rom_p8rom_tim_ch8h07_tm2 = 113, Rom_p8rom_tim_ch8g0c_tm2 = 114, Rom_p8rom_tim_ch8g10_tm2 = 115,
+    Rom_p8rom_tim_ch8g11_tm2 = 116, Rom_p8rom_tim_ch8g12_tm2 = 117, Rom_p8rom_tim_ch8g13_tm2 = 118, Rom_p8rom_tim_ch8g14_tm2 = 119,
+    Rom_p8rom_tim_ch8g15_tm2 = 120, Rom_p8rom_tim_ch8g16_tm2 = 121, Rom_p8rom_tim_ch8g04_tm2 = 122, Rom_p8rom_tim_ch8g05_tm2 = 123,
+    Rom_p8rom_tim_ch8g06_tm2 = 124, Rom_p8rom_tim_ch8g07_tm2 = 125, Rom_p8rom_tim_ch8g08_tm2 = 126, Rom_p8rom_tim_ch8g09_tm2 = 127,
+    Rom_p8rom_tim_ch8g0a_tm2 = 128, Rom_p8rom_tim_ch8g0b_tm2 = 129, Rom_p8rom_tim_ch8e0b_tm2 = 130, Rom_p8rom_tim_ch8e0c_tm2 = 131,
+    Rom_p8rom_tim_ch8e0d_tm2 = 132, Rom_p8rom_tim_ch8da13_tm2 = 133, Rom_p8rom_tim_ch8g00_tm2 = 134, Rom_p8rom_tim_ch8g01_tm2 = 135,
+    Rom_p8rom_tim_ch8g02_tm2 = 136, Rom_p8rom_tim_ch8g03_tm2 = 137, Rom_p8rom_tim_ch8db00_tm2 = 138, Rom_p8rom_tim_ch8db01_tm2 = 139,
+    Rom_p8rom_tim_ch8db02_tm2 = 140, Rom_p8rom_tim_ch8db03_tm2 = 141, Rom_p8rom_tim_ch8i01_tm2 = 142, Rom_p8rom_tim_ch8i02_tm2 = 143,
+    Rom_p8rom_tim_ch8e09_tm2 = 144, Rom_p8rom_tim_ch8e0a_tm2 = 145, Rom_p8rom_tim_ch8e07_tm2 = 146, Rom_p8rom_tim_ch8e08_tm2 = 147,
+    Rom_p8rom_tim_ch8i03_tm2 = 148, Rom_p8rom_tim_ch8i04_tm2 = 149, Rom_p8rom_tim_ch8i05_tm2 = 150, Rom_p8rom_tim_ch8i06_tm2 = 151,
+    Rom_p8rom_tim_ch8i07_tm2 = 152, Rom_p8rom_tim_ch8i08_tm2 = 153, Rom_p8rom_tim_ch8i09_tm2 = 154, Rom_p8rom_tim_ch8h00_tm2 = 155,
+    Rom_p8rom_tim_ch8e01_tm2 = 156, Rom_p8rom_tim_ch8e02_tm2 = 157, Rom_p8rom_tim_ch8e03_tm2 = 158, Rom_p8rom_tim_ch8e04_tm2 = 159,
+    Rom_p8rom_tim_ch8e05_tm2 = 160, Rom_p8rom_tim_ch8e06_tm2 = 161, Rom_p8rom_tim_ch8kb03_tm2 = 162, Rom_p8rom_tim_ch8i10_tm2 = 163,
+    Rom_p8rom_tim_ch8a06_tm2 = 164, Rom_p8rom_tim_ch8a07_tm2 = 165, Rom_p8rom_tim_ch8a08_tm2 = 166, Rom_p8rom_tim_ch8a09_tm2 = 167,
+    Rom_p8rom_tim_ch8a10_tm2 = 168, Rom_p8rom_tim_ch8a11_tm2 = 169, Rom_p8rom_tim_ch8ka01_tm2 = 170, Rom_p8rom_tim_ch8ka02_tm2 = 171,
+    Rom_p8rom_tim_ch8ka00_tm2 = 172, Rom_p8rom_tim_ch8ka04_tm2 = 173, Rom_p8rom_tim_ch8ka05_tm2 = 174, Rom_p8rom_tim_ch8kb00_tm2 = 175,
+    Rom_p8rom_tim_ch8kb01_tm2 = 176, Rom_p8rom_tim_ch8kb02_tm2 = 177, Rom_p8rom_tim_ch8ja12_tm2 = 178, Rom_p8rom_tim_ch8j04_tm2 = 179,
+    Rom_p8rom_tim_ch8ch_tm2 = 180, Rom_p8rom_tim_ch8c12_tm2 = 181, Rom_p8rom_tim_ch8jb08_tm2 = 182, Rom_p8rom_tim_ch8jb09_tm2 = 183,
+    Rom_p8rom_tim_ch8jb10_tm2 = 184, Rom_p8rom_tim_ch8jb11_tm2 = 185, Rom_p8rom_tim_ch8jb12_tm2 = 186, Rom_p8rom_tim_ch8jb13_tm2 = 187,
+    Rom_p8rom_tim_ch8jb14_tm2 = 188, Rom_p8rom_tim_ch8b09_tm2 = 189, Rom_p8rom_tim_ch8a12_tm2 = 190, Rom_p8rom_tim_ch8a13_tm2 = 191,
+    Rom_p8rom_tim_ch8a14_tm2 = 192, Rom_p8rom_tim_ch8a15_tm2 = 193, Rom_p8rom_tim_ch8a16_tm2 = 194, Rom_p8rom_tim_ch8a17_tm2 = 195,
+    Rom_p8rom_tim_ch8a18_tm2 = 196, Rom_p8rom_tim_ch8a19_tm2 = 197, Rom_p8rom_tim_ch8a20_tm2 = 198, Rom_p8rom_tim_ch8a21_tm2 = 199,
+    Rom_p8rom_tim_ch8a22_tm2 = 200, Rom_p8rom_tim_ch8b24_tm2 = 201, Rom_p8rom_tim_ch8b01_tm2 = 202, Rom_p8rom_tim_ch8b08_tm2 = 203,
+    Rom_p8rom_tim_ch8f09_tm2 = 204, Rom_p8rom_tim_ch8f16_tm2 = 205, Rom_p8rom_tim_ch8f23_tm2 = 206, Rom_p8rom_tim_ch8c13_tm2 = 207,
+    Rom_p8rom_tim_ch8c14_tm2 = 208, Rom_p8rom_tim_ch8c15_tm2 = 209, Rom_p8rom_tim_ch8c16_tm2 = 210, Rom_p8rom_tim_ch8c17_tm2 = 211,
+    Rom_p8rom_tim_ch8f01_tm2 = 212, Rom_p8rom_tim_ch8f10_tm2 = 213, Rom_p8rom_tim_ch8f11_tm2 = 214, Rom_p8rom_tim_ch8f12_tm2 = 215,
+    Rom_p8rom_tim_ch8f13_tm2 = 216, Rom_p8rom_tim_ch8f14_tm2 = 217, Rom_p8rom_tim_ch8f15_tm2 = 218, Rom_p8rom_tim_ch8f22_tm2 = 219,
+    Rom_p8rom_tim_ch8f17_tm2 = 220, Rom_p8rom_tim_ch8f18_tm2 = 221, Rom_p8rom_tim_ch8f19_tm2 = 222, Rom_p8rom_tim_ch8f20_tm2 = 223,
+    Rom_p8rom_tim_ch8f21_tm2 = 224, Rom_p8rom_tim_ch8f07_tm2 = 225, Rom_p8rom_tim_ch8f06_tm2 = 226, Rom_p8rom_tim_ch8c07_tm2 = 227,
+    Rom_p8rom_tim_ch8f03_tm2 = 228, Rom_p8rom_tim_ch8f04_tm2 = 229, Rom_p8rom_tim_ch8f05_tm2 = 230
+
+2 files: p9rom.c player.c
+    Rom_p9rom_tim_ch9g05_tm2 = 0, Rom_p9rom_tim_ch9g06_tm2 = 1, Rom_p9rom_tim_ch9g07_tm2 = 2, Rom_p9rom_tim_ch9c01_tm2 = 3,
+    Rom_p9rom_tim_ch9c02_tm2 = 4, Rom_p9rom_tim_ch9c05_tm2 = 5, Rom_p9rom_tim_ch9c06_tm2 = 6, Rom_p9rom_tim_ch9k06_tm2 = 7,
+    Rom_p9rom_tim_ch9c07_tm2 = 8, Rom_p9rom_tim_ch9c08_tm2 = 9, Rom_p9rom_tim_ch9c09_tm2 = 10, Rom_p9rom_tim_ch9g00_tm2 = 11,
+    Rom_p9rom_tim_ch9g01_tm2 = 12, Rom_p9rom_tim_ch9g02_tm2 = 13, Rom_p9rom_tim_ch9g03_tm2 = 14, Rom_p9rom_tim_ch9g04_tm2 = 15,
+    Rom_p9rom_tim_ch9e07_tm2 = 16, Rom_p9rom_tim_ch9k02_tm2 = 17, Rom_p9rom_tim_ch9k01_tm2 = 18, Rom_p9rom_tim_ch9k00_tm2 = 19,
+    Rom_p9rom_tim_ch9k03_tm2 = 20, Rom_p9rom_tim_ch9k04_tm2 = 21, Rom_p9rom_tim_ch9k05_tm2 = 22, Rom_p9rom_tim_ch9k07_tm2 = 23,
+    Rom_p9rom_tim_ch9d01_tm2 = 24, Rom_p9rom_tim_ch9d02_tm2 = 25, Rom_p9rom_tim_ch9d03_tm2 = 26, Rom_p9rom_tim_ch9e02_tm2 = 27,
+    Rom_p9rom_tim_ch9e03_tm2 = 28, Rom_p9rom_tim_ch9e04_tm2 = 29, Rom_p9rom_tim_ch9e05_tm2 = 30, Rom_p9rom_tim_ch9e06_tm2 = 31,
+    Rom_p9rom_tim_ch9d04_tm2 = 32, Rom_p9rom_tim_ch9d05_tm2 = 33, Rom_p9rom_tim_ch9c00_tm2 = 34, Rom_p9rom_tim_ch9c03_tm2 = 35,
+    Rom_p9rom_tim_ch9c04_tm2 = 36, Rom_p9rom_tim_ch9d06_tm2 = 37, Rom_p9rom_tim_ch9d07_tm2 = 38, Rom_p9rom_tim_ch9h08_tm2 = 39,
+    Rom_p9rom_tim_ch9h09_tm2 = 40, Rom_p9rom_tim_ch9h10_tm2 = 41, Rom_p9rom_tim_ch9h11_tm2 = 42, Rom_p9rom_tim_ch9h12_tm2 = 43,
+    Rom_p9rom_tim_ch9h13_tm2 = 44, Rom_p9rom_tim_ch9h14_tm2 = 45, Rom_p9rom_tim_ch9h15_tm2 = 46, Rom_p9rom_tim_ch9i07_tm2 = 47,
+    Rom_p9rom_tim_ch9i08_tm2 = 48, Rom_p9rom_tim_ch9h02_tm2 = 49, Rom_p9rom_tim_ch9h03_tm2 = 50, Rom_p9rom_tim_ch9h04_tm2 = 51,
+    Rom_p9rom_tim_ch9h05_tm2 = 52, Rom_p9rom_tim_ch9h06_tm2 = 53, Rom_p9rom_tim_ch9h07_tm2 = 54, Rom_p9rom_tim_ch9a10_tm2 = 55,
+    Rom_p9rom_tim_ch9a11_tm2 = 56, Rom_p9rom_tim_ch9i01_tm2 = 57, Rom_p9rom_tim_ch9i02_tm2 = 58, Rom_p9rom_tim_ch9i03_tm2 = 59,
+    Rom_p9rom_tim_ch9i04_tm2 = 60, Rom_p9rom_tim_ch9i05_tm2 = 61, Rom_p9rom_tim_ch9i06_tm2 = 62, Rom_p9rom_tim_ch9a02_tm2 = 63,
+    Rom_p9rom_tim_ch9a03_tm2 = 64, Rom_p9rom_tim_ch9a04_tm2 = 65, Rom_p9rom_tim_ch9a05_tm2 = 66, Rom_p9rom_tim_ch9a06_tm2 = 67,
+    Rom_p9rom_tim_ch9a07_tm2 = 68, Rom_p9rom_tim_ch9a08_tm2 = 69, Rom_p9rom_tim_ch9a00_tm2 = 70, Rom_p9rom_tim_ch9j04_tm2 = 71,
+    Rom_p9rom_tim_ch9j05_tm2 = 72, Rom_p9rom_tim_ch9j06_tm2 = 73, Rom_p9rom_tim_ch9j07_tm2 = 74, Rom_p9rom_tim_ch9j08_tm2 = 75,
+    Rom_p9rom_tim_ch9j09_tm2 = 76, Rom_p9rom_tim_ch9a09_tm2 = 77, Rom_p9rom_tim_ch9a01_tm2 = 78, Rom_p9rom_tim_ch9f06_tm2 = 79,
+    Rom_p9rom_tim_ch9f07_tm2 = 80, Rom_p9rom_tim_ch9f08_tm2 = 81, Rom_p9rom_tim_ch9f09_tm2 = 82, Rom_p9rom_tim_ch9f10_tm2 = 83,
+    Rom_p9rom_tim_ch9j01_tm2 = 84, Rom_p9rom_tim_ch9j02_tm2 = 85, Rom_p9rom_tim_ch9j03_tm2 = 86, Rom_p9rom_tim_ch9b14_tm2 = 87,
+    Rom_p9rom_tim_ch9b15_tm2 = 88, Rom_p9rom_tim_ch9b16_tm2 = 89, Rom_p9rom_tim_ch9f01_tm2 = 90, Rom_p9rom_tim_ch9f02_tm2 = 91,
+    Rom_p9rom_tim_ch9f03_tm2 = 92, Rom_p9rom_tim_ch9f04_tm2 = 93, Rom_p9rom_tim_ch9f05_tm2 = 94, Rom_p9rom_tim_ch9b06_tm2 = 95,
+    Rom_p9rom_tim_ch9b07_tm2 = 96, Rom_p9rom_tim_ch9b08_tm2 = 97, Rom_p9rom_tim_ch9b09_tm2 = 98, Rom_p9rom_tim_ch9b10_tm2 = 99,
+    Rom_p9rom_tim_ch9b11_tm2 = 100, Rom_p9rom_tim_ch9b12_tm2 = 101, Rom_p9rom_tim_ch9b13_tm2 = 102, Rom_p9rom_tim_ch9d08_tm2 = 103,
+    Rom_p9rom_tim_ch9d09_tm2 = 104, Rom_p9rom_tim_ch9h00_tm2 = 105, Rom_p9rom_tim_ch9d00_tm2 = 106, Rom_p9rom_tim_ch9h01_tm2 = 107,
+    Rom_p9rom_tim_ch9e01_tm2 = 108, Rom_p9rom_tim_ch9b01_tm2 = 109, Rom_p9rom_tim_ch9b02_tm2 = 110, Rom_p9rom_tim_ch9b03_tm2 = 111,
+    Rom_p9rom_tim_ch9b04_tm2 = 112, Rom_p9rom_tim_ch9b05_tm2 = 113
+
+1 file: player.c
+    BUB_STAY = 1, BUB_SHOT = 2, PL_STAY = 3, PL_ROLL = 4, PL_ROLLR = 5, PL_ADVANTAGE = 6, PL_LOSE = 7, PL_DAMAGE = 8, PL_LATTACK = 9,
+    PL_ATTACK = 10, PL_DISADVANTAGE = 11, PL_WIN = 12, PL_LEISURE = 13, PL_ANM_Q = 14
+
+1 file: player.c
+    PL1_LOSE_LP = 14, PL1_LATTACK_BACK = 15, PL1_LATTACK_BIG = 16
+
+1 file: player.c
+    PL3_LOSE_LP = 14, PL3_LATTACK_BACK = 15, PL3_WIN_LP = 16, PL3_LATTACK_BIG = 17
+
+1 file: player.c
+    PL8_LATTACK2 = 14
+
+1 file: player.c
+    Rom_com_tim_h_dai000_tm2 = 0, Rom_com_tim_h_sin000_tm2 = 1, Rom_com_tim_h_sinb00_tm2 = 2, Rom_com_tim_h_dai001_tm2 = 3,
+    Rom_com_tim_h_dai002_tm2 = 4, Rom_com_tim_h_sin001_tm2 = 5, Rom_com_tim_h_sinb01_tm2 = 6, Rom_com_tim_h_ring00_tm2 = 7,
+    Rom_com_tim_bnext000_tm2 = 8, Rom_com_tim_bnextkr0_tm2 = 9, Rom_com_tim_chbuba00_tm2 = 10, Rom_com_tim_daiza01_tm2 = 11,
+    Rom_com_tim_bkogeki0_tm2 = 12, Rom_com_tim_bkogeki1_tm2 = 13, Rom_com_tim_bkogekj0_tm2 = 14, Rom_com_tim_hurry000_tm2 = 15,
+    Rom_com_tim_hurry001_tm2 = 16, Rom_com_tim_hurry002_tm2 = 17, Rom_com_tim_h_hyou00_tm2 = 18
+
+1 file: player.c
+    BD_BODY = 0, BD_GUN = 1, BD_GUNBASE = 2, BD_ROLLER1 = 3, BD_ROLLER2 = 4, BD_ROLLER3 = 5, BD_CUP = 6, BD_CUP2 = 7, BD_NOWAVAIL = 8
+
+1 file: field.c
+    F_HITORI_DE_PUZZLE_WIDE = 0, F_HITORI_DE_PUZZLE_MIDDLE = 1, F_HITORI_DE_PUZZLE_NORMAL = 2, F_CPU_TAISEN_SIDE1 = 3,
+    F_CPU_TAISEN_SIDE2 = 4, F_FUTARI_DE_TAISEN_SIDE1 = 5, F_FUTARI_DE_TAISEN_SIDE2 = 6
+
+2 files: framee.c frz00rom.c
+    Rom_frz00rom_tim_frame002_tm2 = 0, Rom_frz00rom_tim_frame003_tm2 = 1, Rom_frz00rom_tim_frame004_tm2 = 2,
+    Rom_frz00rom_tim_frobj001_tm2 = 3, Rom_frz00rom_tim_linemove_tm2 = 4
+
+2 files: framee.c frz01rom.c
+    Rom_frz01rom_tim_frame100_tm2 = 0, Rom_frz01rom_tim_frame101_tm2 = 1, Rom_frz01rom_tim_frame102_tm2 = 2,
+    Rom_frz01rom_tim_frobj001_tm2 = 3, Rom_frz01rom_tim_linemove_tm2 = 4
+
+2 files: framee.c frz02rom.c
+    Rom_frz02rom_tim_frame200_tm2 = 0, Rom_frz02rom_tim_frame201_tm2 = 1, Rom_frz02rom_tim_frame202_tm2 = 2,
+    Rom_frz02rom_tim_frobj001_tm2 = 3, Rom_frz02rom_tim_linemove_tm2 = 4
+
+2 files: framee.c frz03rom.c
+    Rom_frz03rom_tim_frame300_tm2 = 0, Rom_frz03rom_tim_frame301_tm2 = 1, Rom_frz03rom_tim_frame302_tm2 = 2,
+    Rom_frz03rom_tim_frobj001_tm2 = 3, Rom_frz03rom_tim_linemove_tm2 = 4
+
+2 files: framee.c frz04rom.c
+    Rom_frz04rom_tim_frame400_tm2 = 0, Rom_frz04rom_tim_frame401_tm2 = 1, Rom_frz04rom_tim_frame402_tm2 = 2,
+    Rom_frz04rom_tim_frobj001_tm2 = 3, Rom_frz04rom_tim_linemove_tm2 = 4
+
+2 files: framee.c frz05rom.c
+    Rom_frz05rom_tim_frame500_tm2 = 0, Rom_frz05rom_tim_frame501_tm2 = 1, Rom_frz05rom_tim_frame502_tm2 = 2,
+    Rom_frz05rom_tim_frobj001_tm2 = 3, Rom_frz05rom_tim_linemove_tm2 = 4
+
+2 files: framee.c frz06rom.c
+    Rom_frz06rom_tim_frame600_tm2 = 0, Rom_frz06rom_tim_frame601_tm2 = 1, Rom_frz06rom_tim_frobj001_tm2 = 2,
+    Rom_frz06rom_tim_frame602_tm2 = 3, Rom_frz06rom_tim_linemove_tm2 = 4
+
+2 files: framee.c frz07rom.c
+    Rom_frz07rom_tim_frame700_tm2 = 0, Rom_frz07rom_tim_frame701_tm2 = 1, Rom_frz07rom_tim_frame702_tm2 = 2,
+    Rom_frz07rom_tim_frobj001_tm2 = 3, Rom_frz07rom_tim_linemove_tm2 = 4
+
+2 files: framee.c frz08rom.c
+    Rom_frz08rom_tim_frame800_tm2 = 0, Rom_frz08rom_tim_frame801_tm2 = 1, Rom_frz08rom_tim_frame802_tm2 = 2,
+    Rom_frz08rom_tim_frobj001_tm2 = 3, Rom_frz08rom_tim_frobj8_a_tm2 = 4, Rom_frz08rom_tim_linemove_tm2 = 5
+
+2 files: framee.c frz09rom.c
+    Rom_frz09rom_tim_frame900_tm2 = 0, Rom_frz09rom_tim_frame901_tm2 = 1, Rom_frz09rom_tim_frame902_tm2 = 2,
+    Rom_frz09rom_tim_frobj001_tm2 = 3, Rom_frz09rom_tim_linemove_tm2 = 4
+
+2 files: framee.c frz10rom.c
+    Rom_frz10rom_tim_framea00_tm2 = 0, Rom_frz10rom_tim_framea01_tm2 = 1, Rom_frz10rom_tim_framea02_tm2 = 2,
+    Rom_frz10rom_tim_frobj001_tm2 = 3, Rom_frz10rom_tim_linemove_tm2 = 4
+
+2 files: framee.c frz11rom.c
+    Rom_frz11rom_tim_frameb00_tm2 = 0, Rom_frz11rom_tim_frameb01_tm2 = 1, Rom_frz11rom_tim_frameb02_tm2 = 2,
+    Rom_frz11rom_tim_frobj001_tm2 = 3, Rom_frz11rom_tim_linemove_tm2 = 4
+
+2 files: framee.c frz12rom.c
+    Rom_frz12rom_tim_framec00_tm2 = 0, Rom_frz12rom_tim_framec01_tm2 = 1, Rom_frz12rom_tim_framec02_tm2 = 2,
+    Rom_frz12rom_tim_frobj001_tm2 = 3, Rom_frz12rom_tim_linemove_tm2 = 4, Rom_frz12rom_tim_frobjc_a_tm2 = 5,
+    Rom_frz12rom_tim_frobjc_b_tm2 = 6, Rom_frz12rom_tim_frobjc_c_tm2 = 7, Rom_frz12rom_tim_frobjc_d_tm2 = 8,
+    Rom_frz12rom_tim_frobjc_e_tm2 = 9, Rom_frz12rom_tim_frobjc_f_tm2 = 10, Rom_frz12rom_tim_frobjc_g_tm2 = 11
+
+2 files: framee.c frz13rom.c
+    Rom_frz13rom_tim_framed00_tm2 = 0, Rom_frz13rom_tim_framed01_tm2 = 1, Rom_frz13rom_tim_framed02_tm2 = 2,
+    Rom_frz13rom_tim_frobj001_tm2 = 3, Rom_frz13rom_tim_frobjd_a_tm2 = 4, Rom_frz13rom_tim_frobjd_b_tm2 = 5,
+    Rom_frz13rom_tim_frobjd_c_tm2 = 6, Rom_frz13rom_tim_frobjd_d_tm2 = 7, Rom_frz13rom_tim_linemove_tm2 = 8
+
+2 files: framee.c frz14rom.c
+    Rom_frz14rom_tim_framee00_tm2 = 0, Rom_frz14rom_tim_framee01_tm2 = 1, Rom_frz14rom_tim_framee02_tm2 = 2,
+    Rom_frz14rom_tim_frobj001_tm2 = 3, Rom_frz14rom_tim_linemove_tm2 = 4
+
+2 files: framee.c frz15rom.c
+    Rom_frz15rom_tim_frobjf_a_tm2 = 0, Rom_frz15rom_tim_frobjf_b_tm2 = 1, Rom_frz15rom_tim_frobjf_c_tm2 = 2,
+    Rom_frz15rom_tim_frobj001_tm2 = 3, Rom_frz15rom_tim_linemove_tm2 = 4, Rom_frz15rom_tim_framef00_tm2 = 5,
+    Rom_frz15rom_tim_framef01_tm2 = 6, Rom_frz15rom_tim_framef02_tm2 = 7, Rom_frz15rom_tim_frobjf_d_tm2 = 8
+
+2 files: framee.c frz16rom.c
+    Rom_frz16rom_tim_frobj001_tm2 = 0, Rom_frz16rom_tim_linemove_tm2 = 1, Rom_frz16rom_tim_frameg00_tm2 = 2,
+    Rom_frz16rom_tim_frameg01_tm2 = 3, Rom_frz16rom_tim_frameg02_tm2 = 4
+
+2 files: framee.c frz17rom.c
+    Rom_frz17rom_tim_frobj001_tm2 = 0, Rom_frz17rom_tim_linemove_tm2 = 1, Rom_frz17rom_tim_frameh00_tm2 = 2,
+    Rom_frz17rom_tim_frameh01_tm2 = 3, Rom_frz17rom_tim_frameh02_tm2 = 4
+
+2 files: framee.c frz18rom.c
+    Rom_frz18rom_tim_frobj001_tm2 = 0, Rom_frz18rom_tim_linemove_tm2 = 1, Rom_frz18rom_tim_framei00_tm2 = 2,
+    Rom_frz18rom_tim_framei01_tm2 = 3, Rom_frz18rom_tim_framei02_tm2 = 4
+
+2 files: framee.c frz19rom.c
+    Rom_frz19rom_tim_frobj001_tm2 = 0, Rom_frz19rom_tim_linemove_tm2 = 1, Rom_frz19rom_tim_framej00_tm2 = 2,
+    Rom_frz19rom_tim_framej01_tm2 = 3, Rom_frz19rom_tim_framej02_tm2 = 4
+
+2 files: framee.c frz20rom.c
+    Rom_frz20rom_tim_frobj001_tm2 = 0, Rom_frz20rom_tim_linemove_tm2 = 1, Rom_frz20rom_tim_framek01_tm2 = 2,
+    Rom_frz20rom_tim_framek02_tm2 = 3, Rom_frz20rom_tim_framek00_tm2 = 4
+
+2 files: framee.c frz21rom.c
+    Rom_frz21rom_tim_framel00_tm2 = 0, Rom_frz21rom_tim_framel01_tm2 = 1, Rom_frz21rom_tim_framel02_tm2 = 2,
+    Rom_frz21rom_tim_frobj001_tm2 = 3, Rom_frz21rom_tim_frobjl_a_tm2 = 4, Rom_frz21rom_tim_linemove_tm2 = 5,
+    Rom_frz21rom_tim_frobjl_b_tm2 = 6, Rom_frz21rom_tim_frobjl_c_tm2 = 7, Rom_frz21rom_tim_frobjl_d_tm2 = 8,
+    Rom_frz21rom_tim_frobjl_e_tm2 = 9, Rom_frz21rom_tim_frobjl_f_tm2 = 10
+
+2 files: framee.c frz22rom.c
+    Rom_frz22rom_tim_framem00_tm2 = 0, Rom_frz22rom_tim_framem01_tm2 = 1, Rom_frz22rom_tim_framem02_tm2 = 2,
+    Rom_frz22rom_tim_frobj001_tm2 = 3, Rom_frz22rom_tim_linemove_tm2 = 4
+
+2 files: framee.c frz23rom.c
+    Rom_frz23rom_tim_framen00_tm2 = 0, Rom_frz23rom_tim_framen01_tm2 = 1, Rom_frz23rom_tim_framen02_tm2 = 2,
+    Rom_frz23rom_tim_frobj001_tm2 = 3, Rom_frz23rom_tim_linemove_tm2 = 4
+
+2 files: framee.c frz24rom.c
+    Rom_frz24rom_tim_frameo00_tm2 = 0, Rom_frz24rom_tim_frameo01_tm2 = 1, Rom_frz24rom_tim_frameo02_tm2 = 2,
+    Rom_frz24rom_tim_frobj001_tm2 = 3, Rom_frz24rom_tim_linemove_tm2 = 4
+
+2 files: framee.c frz25rom.c
+    Rom_frz25rom_tim_framep00_tm2 = 0, Rom_frz25rom_tim_framep01_tm2 = 1, Rom_frz25rom_tim_framep02_tm2 = 2,
+    Rom_frz25rom_tim_frobj001_tm2 = 3, Rom_frz25rom_tim_linemove_tm2 = 4
+
+2 files: framee.c frz26rom.c
+    Rom_frz26rom_tim_frameq00_tm2 = 0, Rom_frz26rom_tim_frameq01_tm2 = 1, Rom_frz26rom_tim_frameq02_tm2 = 2,
+    Rom_frz26rom_tim_frobj001_tm2 = 3, Rom_frz26rom_tim_frobjq_a_tm2 = 4, Rom_frz26rom_tim_linemove_tm2 = 5,
+    Rom_frz26rom_tim_frobjq_b_tm2 = 6, Rom_frz26rom_tim_frobjq_c_tm2 = 7, Rom_frz26rom_tim_frobjq_d_tm2 = 8
+
+2 files: framee.c frz27rom.c
+    Rom_frz27rom_tim_framer00_tm2 = 0, Rom_frz27rom_tim_framer01_tm2 = 1, Rom_frz27rom_tim_framer02_tm2 = 2,
+    Rom_frz27rom_tim_frobj001_tm2 = 3, Rom_frz27rom_tim_linemove_tm2 = 4
+
+2 files: framee.c frz28rom.c
+    Rom_frz28rom_tim_frames00_tm2 = 0, Rom_frz28rom_tim_frames01_tm2 = 1, Rom_frz28rom_tim_frames02_tm2 = 2,
+    Rom_frz28rom_tim_linemove_tm2 = 3, Rom_frz28rom_tim_frobj001_tm2 = 4
+
+2 files: framee.c frh00rom.c
+    Rom_frh00rom_tim_frame000_tm2 = 0, Rom_frh00rom_tim_denki00_tm2 = 1, Rom_frh00rom_tim_denki01_tm2 = 2,
+    Rom_frh00rom_tim_linemove_tm2 = 3
+
+2 files: framee.c frh01rom.c
+    Rom_frh01rom_tim_frame001_tm2 = 0, Rom_frh01rom_tim_linemove_tm2 = 1
+
+2 files: framee.c frh02rom.c
+    Rom_frh02rom_tim_frame103_tm2 = 0, Rom_frh02rom_tim_linemove_tm2 = 1
+
+2 files: framee.c frh03rom.c
+    Rom_frh03rom_tim_frame104_tm2 = 0, Rom_frh03rom_tim_linemove_tm2 = 1
+
+2 files: framee.c frh04rom.c
+    Rom_frh04rom_tim_frahe1_1_tm2 = 0, Rom_frh04rom_tim_frahe1_a_tm2 = 1, Rom_frh04rom_tim_frobjh00_tm2 = 2,
+    Rom_frh04rom_tim_frobjh01_tm2 = 3, Rom_frh04rom_tim_linemove_tm2 = 4
+
+2 files: framee.c frh05rom.c
+    Rom_frh05rom_tim_frahe1_2_tm2 = 0, Rom_frh05rom_tim_frahe1_b_tm2 = 1, Rom_frh05rom_tim_frobjh00_tm2 = 2,
+    Rom_frh05rom_tim_frobjh01_tm2 = 3, Rom_frh05rom_tim_linemove_tm2 = 4
+
+2 files: framee.c frh06rom.c
+    Rom_frh06rom_tim_frahe1_3_tm2 = 0, Rom_frh06rom_tim_frahe1_c_tm2 = 1, Rom_frh06rom_tim_frobjh00_tm2 = 2,
+    Rom_frh06rom_tim_frobjh01_tm2 = 3, Rom_frh06rom_tim_linemove_tm2 = 4
+
+2 files: framee.c frh07rom.c
+    Rom_frh07rom_tim_frahe1_4_tm2 = 0, Rom_frh07rom_tim_frahe1_d_tm2 = 1, Rom_frh07rom_tim_frobjh00_tm2 = 2,
+    Rom_frh07rom_tim_frobjh01_tm2 = 3, Rom_frh07rom_tim_linemove_tm2 = 4
+
+2 files: framee.c frh08rom.c
+    Rom_frh08rom_tim_frahe2_1_tm2 = 0, Rom_frh08rom_tim_frahe2_a_tm2 = 1, Rom_frh08rom_tim_frobjh00_tm2 = 2,
+    Rom_frh08rom_tim_frobjh01_tm2 = 3, Rom_frh08rom_tim_linemove_tm2 = 4
+
+2 files: framee.c frh09rom.c
+    Rom_frh09rom_tim_frahe2_2_tm2 = 0, Rom_frh09rom_tim_frahe2_b_tm2 = 1, Rom_frh09rom_tim_frobjh00_tm2 = 2,
+    Rom_frh09rom_tim_frobjh01_tm2 = 3, Rom_frh09rom_tim_linemove_tm2 = 4
+
+2 files: framee.c frh10rom.c
+    Rom_frh10rom_tim_frahe2_3_tm2 = 0, Rom_frh10rom_tim_frahe2_c_tm2 = 1, Rom_frh10rom_tim_frobjh00_tm2 = 2,
+    Rom_frh10rom_tim_frobjh01_tm2 = 3, Rom_frh10rom_tim_linemove_tm2 = 4
+
+2 files: framee.c frh11rom.c
+    Rom_frh11rom_tim_frahe2_4_tm2 = 0, Rom_frh11rom_tim_frahe2_d_tm2 = 1, Rom_frh11rom_tim_frobjh00_tm2 = 2,
+    Rom_frh11rom_tim_frobjh01_tm2 = 3, Rom_frh11rom_tim_linemove_tm2 = 4
+
+2 files: framee.c frh12rom.c
+    Rom_frh12rom_tim_frahe3_1_tm2 = 0, Rom_frh12rom_tim_frahe3_a_tm2 = 1, Rom_frh12rom_tim_frobjh00_tm2 = 2,
+    Rom_frh12rom_tim_frobjh01_tm2 = 3, Rom_frh12rom_tim_linemove_tm2 = 4
+
+2 files: framee.c frh13rom.c
+    Rom_frh13rom_tim_frahe3_2_tm2 = 0, Rom_frh13rom_tim_frahe3_b_tm2 = 1, Rom_frh13rom_tim_frobjh00_tm2 = 2,
+    Rom_frh13rom_tim_frobjh01_tm2 = 3, Rom_frh13rom_tim_linemove_tm2 = 4
+
+2 files: framee.c frh14rom.c
+    Rom_frh14rom_tim_frahe3_3_tm2 = 0, Rom_frh14rom_tim_frahe3_c_tm2 = 1, Rom_frh14rom_tim_frobjh00_tm2 = 2,
+    Rom_frh14rom_tim_frobjh01_tm2 = 3, Rom_frh14rom_tim_linemove_tm2 = 4
+
+2 files: framee.c frh15rom.c
+    Rom_frh15rom_tim_frahe3_4_tm2 = 0, Rom_frh15rom_tim_frahe3_d_tm2 = 1, Rom_frh15rom_tim_frobjh00_tm2 = 2,
+    Rom_frh15rom_tim_frobjh01_tm2 = 3, Rom_frh15rom_tim_linemove_tm2 = 4
+
+2 files: framee.c frv00rom.c
+    Rom_frv00rom_tim_frobj004_tm2 = 0, Rom_frv00rom_tim_linemove_tm2 = 1
+
+1 file: framee.c
+    FSR_LINEMOVE = 0, FSR_COMMON = 1, FSR_DATA = 1, FSR_ROLL = 4, FSR_COMMON2 = 5, FSR_08_FLOWER = 5, FSR_12_STAR = 5, FSR_13_FACE = 5,
+    FSR_13_BASE = 7, FSR_15_FLOWER = 5, FSR_21_FILM = 5, FSR_26_FACE = 5, FSR_26_BASE = 7, FSR_H_DATA = 1, FSR_H_COMMON = 2, FSR_H_MASK = 2,
+    FSR_H_GRID = 3, FSR_H00_RADIO = 2, FSR_V_DATA = 1
+
+2 files: bgm00rom.c sound.c
+    Rom_bgm00rom_bestn_vb = 0, Rom_bgm00rom_bestn_vh = 1, Rom_bgm00rom_best_seq = 2
+
+2 files: bgm01rom.c sound.c
+    Rom_bgm01rom_clear_vb = 0, Rom_bgm01rom_clear_vh = 1, Rom_bgm01rom_clear_seq = 2
+
+2 files: bgm02rom.c sound.c
+    Rom_bgm02rom_conti_vb = 0, Rom_bgm02rom_conti_vh = 1, Rom_bgm02rom_continue_seq = 2
+
+2 files: bgm03rom.c sound.c
+    Rom_bgm03rom_game1_vb = 0, Rom_bgm03rom_game1_vh = 1, Rom_bgm03rom_game1_seq = 2
+
+2 files: bgm04rom.c sound.c
+    Rom_bgm04rom_game4_vb = 0, Rom_bgm04rom_game4_vh = 1, Rom_bgm04rom_game4_seq = 2
+
+2 files: bgm05rom.c sound.c
+    Rom_bgm05rom_over_vb = 0, Rom_bgm05rom_over_vh = 1, Rom_bgm05rom_over_seq = 2
+
+2 files: bgm06rom.c sound.c
+    Rom_bgm06rom_select_vb = 0, Rom_bgm06rom_select_vh = 1, Rom_bgm06rom_select_seq = 2
+
+2 files: bgm07rom.c sound.c
+    Rom_bgm07rom_select2_vb = 0, Rom_bgm07rom_select2_vh = 1, Rom_bgm07rom_select2_seq = 2
+
+2 files: bgm08rom.c sound.c
+    Rom_bgm08rom_taisen2_vb = 0, Rom_bgm08rom_taisen2_vh = 1, Rom_bgm08rom_taisen2_seq = 2
+
+2 files: bgm09rom.c sound.c
+    Rom_bgm09rom_taisen3_vb = 0, Rom_bgm09rom_taisen3_vh = 1, Rom_bgm09rom_taisen3_seq = 2
+
+2 files: bgm10rom.c sound.c
+    Rom_bgm10rom_game2_vb = 0, Rom_bgm10rom_game2_vh = 1, Rom_bgm10rom_game2_seq = 2
+
+2 files: bgm11rom.c sound.c
+    Rom_bgm11rom_ending_vb = 0, Rom_bgm11rom_ending_vh = 1, Rom_bgm11rom_ending_seq = 2
+
+2 files: bgm12rom.c sound.c
+    Rom_bgm12rom_demo_vb = 0, Rom_bgm12rom_demo_vh = 1, Rom_bgm12rom_demo_seq = 2
+
+2 files: bgm13rom.c sound.c
+    Rom_bgm13rom_name_vb = 0, Rom_bgm13rom_name_vh = 1, Rom_bgm13rom_name_seq = 2
+
+2 files: bgm14rom.c sound.c
+    Rom_bgm14rom_cpu_vb = 0, Rom_bgm14rom_cpu_vh = 1, Rom_bgm14rom_cpu_seq = 2
+
+2 files: se00rom.c sound.c
+    Rom_se00rom_game00_vb = 0, Rom_se00rom_game00_vh = 1
+
+2 files: se01rom.c sound.c
+    Rom_se01rom_game01_vb = 0, Rom_se01rom_game01_vh = 1
+
+2 files: se02rom.c sound.c
+    Rom_se02rom_game02_vb = 0, Rom_se02rom_game02_vh = 1
+
+2 files: se03rom.c sound.c
+    Rom_se03rom_game03_vb = 0, Rom_se03rom_game03_vh = 1
+
+2 files: se04rom.c sound.c
+    Rom_se04rom_game04_vb = 0, Rom_se04rom_game04_vh = 1
+
+2 files: se05rom.c sound.c
+    Rom_se05rom_game05_vb = 0, Rom_se05rom_game05_vh = 1
+
+2 files: se06rom.c sound.c
+    Rom_se06rom_game06_vb = 0, Rom_se06rom_game06_vh = 1
+
+2 files: se07rom.c sound.c
+    Rom_se07rom_game07_vb = 0, Rom_se07rom_game07_vh = 1
+
+2 files: se08rom.c sound.c
+    Rom_se08rom_game08_vb = 0, Rom_se08rom_game08_vh = 1
+
+2 files: se09rom.c sound.c
+    Rom_se09rom_game09_vb = 0, Rom_se09rom_game09_vh = 1
+
+2 files: se10rom.c sound.c
+    Rom_se10rom_game10_vb = 0, Rom_se10rom_game10_vh = 1
+
+2 files: se11rom.c sound.c
+    Rom_se11rom_game11_vb = 0, Rom_se11rom_game11_vh = 1
+
+2 files: se12rom.c sound.c
+    Rom_se12rom_game12_vb = 0, Rom_se12rom_game12_vh = 1
+
+2 files: se13rom.c sound.c
+    Rom_se13rom_game13_vb = 0, Rom_se13rom_game13_vh = 1
+
+2 files: se14rom.c sound.c
+    Rom_se14rom_game14_vb = 0, Rom_se14rom_game14_vh = 1
+
+2 files: se15rom.c sound.c
+    Rom_se15rom_game15_vb = 0, Rom_se15rom_game15_vh = 1
+
+2 files: se16rom.c sound.c
+    Rom_se16rom_game16_vb = 0, Rom_se16rom_game16_vh = 1
+
+2 files: se17rom.c sound.c
+    Rom_se17rom_game17_vb = 0, Rom_se17rom_game17_vh = 1
+
+2 files: se18rom.c sound.c
+    Rom_se18rom_game18_vb = 0, Rom_se18rom_game18_vh = 1
+
+2 files: se19rom.c sound.c
+    Rom_se19rom_game19_vb = 0, Rom_se19rom_game19_vh = 1
+
+2 files: se20rom.c sound.c
+    Rom_se20rom_game20_vb = 0, Rom_se20rom_game20_vh = 1
+
+2 files: effect.c effrom.c
+    Rom_effrom_tim_bdeth000_tm2 = 0, Rom_effrom_tim_beawa000_tm2 = 1, Rom_effrom_tim_becross0_tm2 = 2, Rom_effrom_tim_becross1_tm2 = 3,
+    Rom_effrom_tim_bektkr00_tm2 = 4, Rom_effrom_tim_beraina0_tm2 = 5, Rom_effrom_tim_berainb0_tm2 = 6, Rom_effrom_tim_berainb1_tm2 = 7,
+    Rom_effrom_tim_berainb2_tm2 = 8, Rom_effrom_tim_beray01_tm2 = 9, Rom_effrom_tim_beyokok0_tm2 = 10, Rom_effrom_tim_beyokok1_tm2 = 11,
+    Rom_effrom_tim_bkiraa01_tm2 = 12, Rom_effrom_tim_bkiraa02_tm2 = 13, Rom_effrom_tim_bkogekk0_tm2 = 14, Rom_effrom_tim_bwarea_tm2 = 15,
+    Rom_effrom_tim_bwfont00_tm2 = 16, Rom_effrom_tim_bdefx00_tm2 = 17, Rom_effrom_tim_bdefx01_tm2 = 18, Rom_effrom_tim_h_smoke0_tm2 = 19,
+    Rom_effrom_tim_bdekaa00_tm2 = 20, Rom_effrom_tim_beray00_tm2 = 21
+
+4 files: option.c pmenu.c title.c titlerom.c
+    Rom_titlerom_tim_tfont0_tm2 = 0, Rom_titlerom_tim_titlea00_tm2 = 1, Rom_titlerom_tim_tlogo02_tm2 = 2, Rom_titlerom_tim_tpanel_tm2 = 3,
+    Rom_titlerom_tim_gmenubka_tm2 = 4, Rom_titlerom_tim_gmenubkb_tm2 = 5, Rom_titlerom_tim_gmenupn0_tm2 = 6,
+    Rom_titlerom_tim_gmenupn1_tm2 = 7, Rom_titlerom_tim_gmenupn2_tm2 = 8, Rom_titlerom_tim_gmenupn3_tm2 = 9,
+    Rom_titlerom_tim_gmenupn4_tm2 = 10, Rom_titlerom_tim_gamemenu_tm2 = 11, Rom_titlerom_tim_gmenuaw0_tm2 = 12,
+    Rom_titlerom_tim_gmenusc0_tm2 = 13, Rom_titlerom_tim_opajst00_tm2 = 14, Rom_titlerom_tim_opajst01_tm2 = 15,
+    Rom_titlerom_tim_opajst02_tm2 = 16, Rom_titlerom_tim_opajst03_tm2 = 17, Rom_titlerom_tim_opbtres0_tm2 = 18,
+    Rom_titlerom_tim_opsound2_tm2 = 19, Rom_titlerom_tim_optbak00_tm2 = 20, Rom_titlerom_tim_optbubp0_tm2 = 21,
+    Rom_titlerom_tim_optfra00_tm2 = 22, Rom_titlerom_tim_optfra01_tm2 = 23, Rom_titlerom_tim_optfra02_tm2 = 24,
+    Rom_titlerom_tim_optfra03_tm2 = 25, Rom_titlerom_tim_optgru00_tm2 = 26, Rom_titlerom_tim_opcontm0_tm2 = 27,
+    Rom_titlerom_tim_opcontp0_tm2 = 28, Rom_titlerom_tim_opcontw0_tm2 = 29, Rom_titlerom_tim_opcontw1_tm2 = 30,
+    Rom_titlerom_tim_opcontw2_tm2 = 31, Rom_titlerom_tim_opcontw3_tm2 = 32, Rom_titlerom_tim_opsound0_tm2 = 33,
+    Rom_titlerom_tim_opsound1_tm2 = 34, Rom_titlerom_tim_namewk00_tm2 = 35, Rom_titlerom_tim_namewk0c_tm2 = 36,
+    Rom_titlerom_tim_tselectx_tm2 = 37, Rom_titlerom_tim_congra0g_tm2 = 38, Rom_titlerom_tim_tpanelc0_tm2 = 39
+
+2 files: overrom.c title.c
+    Rom_overrom_tim_overa00_tm2 = 0, Rom_overrom_tim_overb00_tm2 = 1, Rom_overrom_tim_overb01_tm2 = 2, Rom_overrom_tim_overb02_tm2 = 3,
+    Rom_overrom_tim_overb03_tm2 = 4, Rom_overrom_tim_overb04_tm2 = 5, Rom_overrom_tim_overb05_tm2 = 6, Rom_overrom_tim_overb06_tm2 = 7,
+    Rom_overrom_tim_overb07_tm2 = 8, Rom_overrom_tim_overs00_tm2 = 9, Rom_overrom_tim_over0_tm2 = 10, Rom_overrom_tim_opcontp0_tm2 = 11
+
+5 files: option.c pmenu.c sel.c selcrom.c ...
+    Rom_selcrom_______next_tim_gmfont10_tm2 = 0, Rom_selcrom_______next_gmfont1c_tm2 = 1, Rom_selcrom____md_tim_mdseluz0_tm2 = 2,
+    Rom_selcrom____md_tim_mdseluz3_tm2 = 3, Rom_selcrom____md_tim_mdsebub0_tm2 = 4, Rom_selcrom____pc_tim_plselr00_tm2 = 5,
+    Rom_selcrom____pc_tim_plselrc0_tm2 = 6, Rom_selcrom_______ball_tim_bdekaa00_tm2 = 7, Rom_selcrom_gmfontc0_tm2 = 8,
+    Rom_selcrom_______disp_tim_gmfontx0_tm2 = 9, Rom_selcrom_______disp_tim_gmfontx1_tm2 = 10, Rom_selcrom_______disp_tim_gmfontx2_tm2 = 11,
+    Rom_selcrom_______disp_tim_gmfontx3_tm2 = 12, Rom_selcrom____md_tim_dummy_tm2 = 13
+
+5 files: ending.c option.c pmenu.c sel.c ...
+    Rom_selmrom_tim_mdselbk0_tm2 = 0, Rom_selmrom_tim_mdselbkc_tm2 = 1, Rom_selmrom_tim_mdsepnl0_tm2 = 2, Rom_selmrom_tim_mdsepnlc_tm2 = 3,
+    Rom_selmrom_tim_tpanel_tm2 = 4, Rom_selmrom_tim_tpanelc0_tm2 = 5, Rom_selmrom_tim_mdmojib0_tm2 = 6, Rom_selmrom_tim_mdmojib1_tm2 = 7,
+    Rom_selmrom_tim_mdmojib2_tm2 = 8, Rom_selmrom_tim_mdmojib3_tm2 = 9, Rom_selmrom_tim_mdmojib4_tm2 = 10,
+    Rom_selmrom_tim_mdsebtn0_tm2 = 11, Rom_selmrom_tim_mdsebtp0_tm2 = 12, Rom_selmrom_tim_mdsebtp1_tm2 = 13,
+    Rom_selmrom_tim_mdsebtp2_tm2 = 14, Rom_selmrom_tim_mdsebtp3_tm2 = 15, Rom_selmrom_tim_mdsebtp4_tm2 = 16,
+    Rom_selmrom_tim_mdsetmi0_tm2 = 17, Rom_selmrom_tim_mdmoji00_tm2 = 18, Rom_selmrom_tim_mdmoji01_tm2 = 19,
+    Rom_selmrom_tim_mdmoji02_tm2 = 20, Rom_selmrom_tim_mdmoji03_tm2 = 21, Rom_selmrom_tim_mdmoji04_tm2 = 22,
+    Rom_selmrom_tim_mdmoji05_tm2 = 23, Rom_selmrom_tim_mdmoji06_tm2 = 24, Rom_selmrom_tim_mdmoji07_tm2 = 25,
+    Rom_selmrom_tim_opmoji00_tm2 = 26, Rom_selmrom_tim_opmoji01_tm2 = 27, Rom_selmrom_tim_opmoji02_tm2 = 28,
+    Rom_selmrom_tim_opmoji03_tm2 = 29, Rom_selmrom_tim_opmoji04_tm2 = 30, Rom_selmrom_tim_opmoji05_tm2 = 31,
+    Rom_selmrom_tim_opmoji06_tm2 = 32, Rom_selmrom_tim_opmoji07_tm2 = 33, Rom_selmrom_tim_opmoji08_tm2 = 34,
+    Rom_selmrom_tim_opmoji09_tm2 = 35, Rom_selmrom_tim_opmoji10_tm2 = 36, Rom_selmrom_tim_opmoji11_tm2 = 37,
+    Rom_selmrom_tim_opmoji12_tm2 = 38, Rom_selmrom_tim_opmoji13_tm2 = 39, Rom_selmrom_tim_opmoji14_tm2 = 40,
+    Rom_selmrom_tim_opmoji15_tm2 = 41, Rom_selmrom_tim_opmoji16_tm2 = 42, Rom_selmrom_tim_opmoji17_tm2 = 43,
+    Rom_selmrom_tim_opmoji18_tm2 = 44, Rom_selmrom_tim_opmoji19_tm2 = 45, Rom_selmrom_tim_opmoji20_tm2 = 46,
+    Rom_selmrom_tim_opmoji21_tm2 = 47, Rom_selmrom_tim_opmoji22_tm2 = 48, Rom_selmrom_tim_opmoji23_tm2 = 49,
+    Rom_selmrom_tim_opmoji24_tm2 = 50, Rom_selmrom_tim_opmoji25_tm2 = 51, Rom_selmrom_tim_opmoji26_tm2 = 52,
+    Rom_selmrom_tim_opmoji27_tm2 = 53, Rom_selmrom_tim_dummy_tm2 = 54
+
+5 files: next.c option.c pmenu.c sel.c ...
+    Rom_selprom_tim_plsebk00_tm2 = 0, Rom_selprom_tim_plseldg0_tm2 = 1, Rom_selprom_tim_plselmg0_tm2 = 2, Rom_selprom_tim_plselpn0_tm2 = 3,
+    Rom_selprom_tim_plseatp0_tm2 = 4, Rom_selprom_tim_plseyaj0_tm2 = 5, Rom_selprom_______ball_tim_bdbla000_tm2 = 6,
+    Rom_selprom_______ball_tim_bdblu000_tm2 = 7, Rom_selprom_______ball_tim_bdgre000_tm2 = 8, Rom_selprom_______ball_tim_bdora000_tm2 = 9,
+    Rom_selprom_______ball_tim_bdred000_tm2 = 10, Rom_selprom_______ball_tim_bdwhi000_tm2 = 11,
+    Rom_selprom_______ball_tim_bdyel000_tm2 = 12, Rom_selprom_______ball_tim_bdpua000_tm2 = 13,
+    Rom_selprom_______ball_tim_oblock01_tm2 = 14, Rom_selprom_______ball_tim_bstara00_tm2 = 15,
+    Rom_selprom_______ball_tim_braina00_tm2 = 16, Rom_selprom_______ball_tim_brainb00_tm2 = 17, Rom_selprom_tim_plselpn1_tm2 = 18,
+    Rom_selprom_tim_plselpn2_tm2 = 19, Rom_selprom_tim_plseleh0_tm2 = 20, Rom_selprom_tim_plses0_tm2 = 21, Rom_selprom_tim_plses1_tm2 = 22,
+    Rom_selprom_tim_plses2_tm2 = 23, Rom_selprom_tim_plses3_tm2 = 24, Rom_selprom_tim_plses4_tm2 = 25, Rom_selprom_tim_plses5_tm2 = 26,
+    Rom_selprom_tim_plses6_tm2 = 27, Rom_selprom_tim_plses7_tm2 = 28, Rom_selprom_tim_plses8_tm2 = 29, Rom_selprom_tim_plses9_tm2 = 30,
+    Rom_selprom_tim_plselw00_tm2 = 31, Rom_selprom_tim_plselw01_tm2 = 32, Rom_selprom_tim_plselwc0_tm2 = 33,
+    Rom_selprom_tim_plseln00_tm2 = 34, Rom_selprom_tim_plseln01_tm2 = 35, Rom_selprom_tim_plse00_tm2 = 36, Rom_selprom_tim_plse01_tm2 = 37,
+    Rom_selprom_tim_plse02_tm2 = 38, Rom_selprom_tim_plse03_tm2 = 39, Rom_selprom_tim_plse04_tm2 = 40, Rom_selprom_tim_plse05_tm2 = 41,
+    Rom_selprom_tim_plse06_tm2 = 42, Rom_selprom_tim_plse07_tm2 = 43, Rom_selprom_tim_plse08_tm2 = 44, Rom_selprom_tim_plse09_tm2 = 45,
+    Rom_selprom_tim_plse0x_tm2 = 46, Rom_selprom_tim_plsenam0_tm2 = 47, Rom_selprom_tim_plsenam1_tm2 = 48,
+    Rom_selprom_tim_plsenam2_tm2 = 49, Rom_selprom_tim_plsenam3_tm2 = 50, Rom_selprom_tim_plsenam4_tm2 = 51,
+    Rom_selprom_tim_plsenam5_tm2 = 52, Rom_selprom_tim_plsenam6_tm2 = 53, Rom_selprom_tim_plsenam7_tm2 = 54,
+    Rom_selprom_tim_plsenam8_tm2 = 55, Rom_selprom_tim_plsenam9_tm2 = 56, Rom_selprom_tim_plskao0a_tm2 = 57,
+    Rom_selprom_tim_plskao1a_tm2 = 58, Rom_selprom_tim_plskao2a_tm2 = 59, Rom_selprom_tim_plskao3a_tm2 = 60,
+    Rom_selprom_tim_plskao4a_tm2 = 61, Rom_selprom_tim_plskao5a_tm2 = 62, Rom_selprom_tim_plskao6a_tm2 = 63,
+    Rom_selprom_tim_plskao7a_tm2 = 64, Rom_selprom_tim_plskao8a_tm2 = 65, Rom_selprom_tim_plskao9a_tm2 = 66,
+    Rom_selprom_tim_plskaoxa_tm2 = 67, Rom_selprom_tim_plskao0b_tm2 = 68, Rom_selprom_tim_plskao1b_tm2 = 69,
+    Rom_selprom_tim_plskao2b_tm2 = 70, Rom_selprom_tim_plskao3b_tm2 = 71, Rom_selprom_tim_plskao4b_tm2 = 72,
+    Rom_selprom_tim_plskao5b_tm2 = 73, Rom_selprom_tim_plskao6b_tm2 = 74, Rom_selprom_tim_plskao7b_tm2 = 75,
+    Rom_selprom_tim_plskao8b_tm2 = 76, Rom_selprom_tim_plskao9b_tm2 = 77, Rom_selprom_tim_plskaoxb_tm2 = 78,
+    Rom_selprom_tim_plselkg0_tm2 = 79, Rom_selprom____md_tim_dummy_tm2 = 80
+
+1 file: option.c
+    OPT_MENU_APPER = 0, OPT_MENU_WAIT = 1, OPT_MENU_DISAPPER = 2, OPT_MENU_DISAPPER2 = 3, OPT_MENU_DISAPPER3 = 4, OPT_GAME_SETTING = 5,
+    OPT_CONT_SETTING = 6, OPT_SCORE_RANKING = 7, OPT_BTL_RESULT = 8, OPT_SOUND_SETTING = 9, OPT_SCREEN_ADJUST = 10, OPT_MEM_CARD = 11,
+    OPT_NAME_ENTRY = 12, OPT_SCORE_RANKING2 = 13, OPT_SCORE_RANKING3 = 14
+
+1 file: option.c
+    OPT_LETTER_NONE = 0, OPT_LETTER_MENU = 1, OPT_LETTER_GA_SE = 2, OPT_LETTER_CO_SE = 3, OPT_LETTER_SC_RA = 4, OPT_LETTER_BA_RE = 5,
+    OPT_LETTER_SO_SE = 6, OPT_LETTER_SC_AD = 7, OPT_LETTER_ME_CA = 8, OPT_LETTER_NA_EN = 9, OPT_LETTER_SC_R2 = 10, OPT_LETTER_SC_R3 = 11
+
+2 files: mcard.c saveload.c
+    TTMC_NOT_ERROR = 0, TTMC_ERROR_DONOT_UNFORMAT = 1, TTMC_ERROR_DONOT_FORMAT = 2, TTMC_ERROR_UNFORMAT = 3, TTMC_ERROR_SIZEOVER = 4,
+    TTMC_ERROR_BUTNAME = 5, TTMC_ERROR_REOPEN = 6, TTMC_ERROR_NOTFIND = 7, TTMC_ERROR_OPENOVER = 8, TTMC_ERROR_BUTFD = 9,
+    TTMC_ERROR_NOTWRITEMODE = 10, TTMC_ERROR_NOTPATH = 11, TTMC_ERROR_NOTREADMODE = 12, TTMC_ERROR_NOTMAKE = 13, TTMC_ERROR_NR15CARD = 14,
+    TTMC_ERROR_PS15CARD = 15, TTMC_ERROR_BUTWRITE = 16, TTMC_ERROR_BUTCLOSE = 17, TTMC_ERROR_NOTOPEN = 18, TTMC_ERROR_MALLOC = 19,
+    TTMC_ERROR_SEEK = 20, TTMC_ERROR_GETDIR = 21, TTMC_ERROR_MKDIR = 22, TTMC_ERROR_BUTREAD = 23, TTMC_ERROR_BUTSIZE = 24,
+    TTMC_ERROR_BUTSUM_HED = 25, TTMC_ERROR_BUTSUM_ID = 26, TTMC_ERROR_BUTSUM_DATA = 27, TTMC_ERROR_BUT_FILE = 28
+
+2 files: mcardrom.c saveload.c
+    Rom_mcardrom_ico_bub01_ico = 0, Rom_mcardrom_ico_bur01_ico = 1, Rom_mcardrom_tim_memmes01_tm2 = 2, Rom_mcardrom_tim_memmes02_tm2 = 3,
+    Rom_mcardrom_tim_memmes03_tm2 = 4, Rom_mcardrom_tim_memmes04_tm2 = 5, Rom_mcardrom_tim_memmes05_tm2 = 6,
+    Rom_mcardrom_tim_memmes06_tm2 = 7, Rom_mcardrom_tim_memmes07_tm2 = 8, Rom_mcardrom_tim_memmes08_tm2 = 9,
+    Rom_mcardrom_tim_memmes09_tm2 = 10, Rom_mcardrom_tim_memmes10_tm2 = 11, Rom_mcardrom_tim_memmes11_tm2 = 12,
+    Rom_mcardrom_tim_memmes12_tm2 = 13, Rom_mcardrom_tim_memmes13_tm2 = 14, Rom_mcardrom_tim_memmes14_tm2 = 15,
+    Rom_mcardrom_tim_memmes15_tm2 = 16, Rom_mcardrom_tim_memmes16_tm2 = 17, Rom_mcardrom_tim_memmes17_tm2 = 18,
+    Rom_mcardrom_tim_memmes18_tm2 = 19, Rom_mcardrom_tim_memmes19_tm2 = 20, Rom_mcardrom_tim_memmes20_tm2 = 21,
+    Rom_mcardrom_tim_memmes21_tm2 = 22, Rom_mcardrom_tim_memmes22_tm2 = 23, Rom_mcardrom_tim_memmes23_tm2 = 24,
+    Rom_mcardrom_tim_memmes24_tm2 = 25, Rom_mcardrom_tim_memmes25_tm2 = 26, Rom_mcardrom_tim_memmes26_tm2 = 27,
+    Rom_mcardrom_tim_memmes27_tm2 = 28, Rom_mcardrom_tim_memmes28_tm2 = 29, Rom_mcardrom_tim_memmes_a_tm2 = 30,
+    Rom_mcardrom_tim_memmex05_tm2 = 31, Rom_mcardrom_tim_memmex07_tm2 = 32, Rom_mcardrom_tim_memmex24_tm2 = 33,
+    Rom_mcardrom_tim_memmes29_tm2 = 34
+
+2 files: bg.c bg00rom.c
+    Rom_bg00rom____tim_bgall004_tm2 = 0, Rom_bg00rom____tim_moku_tm2 = 1, Rom_bg00rom____tim_dummy_tm2 = 2
+
+2 files: bg.c bg01rom.c
+    Rom_bg01rom____tim_bgall001_tm2 = 0, Rom_bg01rom____tim_bgobj000_tm2 = 1, Rom_bg01rom____tim_dummy_tm2 = 2
+
+2 files: bg.c bg02rom.c
+    Rom_bg02rom____tim_bgall023_tm2 = 0, Rom_bg02rom____tim_bgobj027_tm2 = 1, Rom_bg02rom____tim_dummy_tm2 = 2
+
+2 files: bg.c bg03rom.c
+    Rom_bg03rom____tim_bgall021_tm2 = 0, Rom_bg03rom____tim_bgobj023_tm2 = 1, Rom_bg03rom____tim_dummy_tm2 = 2
+
+2 files: bg.c bg04rom.c
+    Rom_bg04rom____tim_bgall016_tm2 = 0, Rom_bg04rom____tim_bgall017_tm2 = 1, Rom_bg04rom____tim_bgobj009_tm2 = 2,
+    Rom_bg04rom____tim_dummy_tm2 = 3
+
+2 files: bg.c bg05rom.c
+    Rom_bg05rom____tim_bgall024_tm2 = 0, Rom_bg05rom____tim_dummy_tm2 = 1
+
+2 files: bg.c bg06rom.c
+    Rom_bg06rom____tim_bgall036_tm2 = 0, Rom_bg06rom____tim_dummy_tm2 = 1
+
+2 files: bg.c bg07rom.c
+    Rom_bg07rom____tim_bgall020_tm2 = 0, Rom_bg07rom____tim_bgobj018_tm2 = 1, Rom_bg07rom____tim_bgobj019_tm2 = 2,
+    Rom_bg07rom____tim_bgobj020_tm2 = 3, Rom_bg07rom____tim_bgobj021_tm2 = 4, Rom_bg07rom____tim_bgobj022_tm2 = 5,
+    Rom_bg07rom____tim_bgobj017_tm2 = 6, Rom_bg07rom____tim_dummy_tm2 = 7
+
+2 files: bg.c bg08rom.c
+    Rom_bg08rom____tim_Bgall038_tm2 = 0, Rom_bg08rom____tim_Bgall039_tm2 = 1, Rom_bg08rom____tim_Bgall040_tm2 = 2,
+    Rom_bg08rom____tim_dummy_tm2 = 3
+
+2 files: bg.c bg09rom.c
+    Rom_bg09rom____tim_bgall033_tm2 = 0, Rom_bg09rom____tim_bgall032_tm2 = 1, Rom_bg09rom____tim_dummy_tm2 = 2
+
+2 files: bg.c bg10rom.c
+    Rom_bg10rom____tim_bgall035_tm2 = 0, Rom_bg10rom____tim_dummy_tm2 = 1
+
+2 files: bg.c bg11rom.c
+    Rom_bg11rom____tim_bgall031_tm2 = 0, Rom_bg11rom____tim_bgobj028_tm2 = 1, Rom_bg11rom____tim_bgobj029_tm2 = 2,
+    Rom_bg11rom____tim_bgobj030_tm2 = 3, Rom_bg11rom____tim_bgobj031_tm2 = 4, Rom_bg11rom____tim_bgobj032_tm2 = 5,
+    Rom_bg11rom____tim_dummy_tm2 = 6
+
+2 files: bg.c bg12rom.c
+    Rom_bg12rom____tim_bgobj007_tm2 = 0, Rom_bg12rom____tim_bgobj008_tm2 = 1, Rom_bg12rom____tim_bgobj006_tm2 = 2,
+    Rom_bg12rom____tim_bgall015_tm2 = 3, Rom_bg12rom____tim_dummy_tm2 = 4
+
+2 files: bg.c bg13rom.c
+    Rom_bg13rom____tim_bgall006_tm2 = 0, Rom_bg13rom____tim_bgall007_tm2 = 1, Rom_bg13rom____tim_bgall008_tm2 = 2,
+    Rom_bg13rom____tim_dummy_tm2 = 3
+
+2 files: bg.c bg14rom.c
+    Rom_bg14rom____tim_bgall026_tm2 = 0, Rom_bg14rom____tim_bgall025_tm2 = 1, Rom_bg14rom____tim_dummy_tm2 = 2
+
+2 files: bg.c bg15rom.c
+    Rom_bg15rom____tim_bgall034_tm2 = 0, Rom_bg15rom____tim_dummy_tm2 = 1
+
+2 files: bg.c bg16rom.c
+    Rom_bg16rom____tim_bgall030_tm2 = 0, Rom_bg16rom____tim_dummy_tm2 = 1
+
+2 files: bg.c bg17rom.c
+    Rom_bg17rom____tim_bgall029_tm2 = 0, Rom_bg17rom____tim_dummy_tm2 = 1
+
+2 files: bg.c bg18rom.c
+    Rom_bg18rom____tim_bgall019_tm2 = 0, Rom_bg18rom____tim_bgobj016_tm2 = 1, Rom_bg18rom____tim_bgobj014_tm2 = 2,
+    Rom_bg18rom____tim_bgobj015_tm2 = 3, Rom_bg18rom____tim_dummy_tm2 = 4
+
+2 files: bg.c bg19rom.c
+    Rom_bg19rom____tim_bgall018_tm2 = 0, Rom_bg19rom____tim_bgobj011_tm2 = 1, Rom_bg19rom____tim_bgobj012_tm2 = 2,
+    Rom_bg19rom____tim_bgobj010_tm2 = 3, Rom_bg19rom____tim_bgobj013_tm2 = 4, Rom_bg19rom____tim_dummy_tm2 = 5
+
+2 files: bg.c bg20rom.c
+    Rom_bg20rom____tim_bgall003_tm2 = 0, Rom_bg20rom____tim_bgall002_tm2 = 1, Rom_bg20rom____tim_dummy_tm2 = 2
+
+2 files: bg.c bg21rom.c
+    Rom_bg21rom____tim_bgobj033_tm2 = 0, Rom_bg21rom____tim_bgobj034b_tm2 = 1, Rom_bg21rom____tim_bgobj035b_tm2 = 2,
+    Rom_bg21rom____tim_bgobj036b_tm2 = 3, Rom_bg21rom____tim_dummy_tm2 = 4
+
+2 files: bg.c bg22rom.c
+    Rom_bg22rom____tim_bgall011_tm2 = 0, Rom_bg22rom____tim_bgall010_tm2 = 1, Rom_bg22rom____tim_bgall009_tm2 = 2,
+    Rom_bg22rom____tim_bgobj004_tm2 = 3, Rom_bg22rom____tim_bgobj005_tm2 = 4, Rom_bg22rom____tim_dummy_tm2 = 5
+
+2 files: bg.c bg23rom.c
+    Rom_bg23rom____tim_bgobj001_tm2 = 0, Rom_bg23rom____tim_dummy_tm2 = 1
+
+2 files: bg.c bg24rom.c
+    Rom_bg24rom____tim_bgall012_tm2 = 0, Rom_bg24rom____tim_bgall013_tm2 = 1, Rom_bg24rom____tim_bgall014_tm2 = 2,
+    Rom_bg24rom____tim_dummy_tm2 = 3
+
+2 files: bg.c bg25rom.c
+    Rom_bg25rom____tim_bgall005_tm2 = 0, Rom_bg25rom____tim_bgobj002aaa_tm2 = 1, Rom_bg25rom____tim_dummy_tm2 = 2
+
+2 files: bg.c bg26rom.c
+    Rom_bg26rom____tim_bgall022_tm2 = 0, Rom_bg26rom____tim_bgobj024_tm2 = 1, Rom_bg26rom____tim_bgobj025_tm2 = 2,
+    Rom_bg26rom____tim_bgobj026_tm2 = 3, Rom_bg26rom____tim_dummy_tm2 = 4
+
+2 files: bg.c bg27rom.c
+    Rom_bg27rom____tim_bgall028_tm2 = 0, Rom_bg27rom____tim_bgall027_tm2 = 1, Rom_bg27rom____tim_dummy_tm2 = 2
+
+1 file: bg.c
+    BG_NORMAL = 0, BG_SCROLL = 1, BG_RASTER = 2, BG_GOURAU = 3
+
+1 file: bg.c
+    GM_CLOUD = 0
+
+4 files: attract.c ending.c next.c nextrom.c
+    Rom_nextrom_tim_gmfont10_tm2 = 0, Rom_nextrom_tim_flow0_tm2 = 1, Rom_nextrom_tim_flow1_tm2 = 2, Rom_nextrom_tim_naka0_tm2 = 3,
+    Rom_nextrom_tim_naka1_tm2 = 4, Rom_nextrom_tim_naka2_tm2 = 5, Rom_nextrom_tim_naka3_tm2 = 6, Rom_nextrom_tim_naka4_tm2 = 7,
+    Rom_nextrom_tim_naka5_tm2 = 8, Rom_nextrom_tim_naka6_tm2 = 9, Rom_nextrom_tim_naka7_tm2 = 10, Rom_nextrom_tim_naka8_tm2 = 11,
+    Rom_nextrom_tim_naka9_tm2 = 12, Rom_nextrom_tim_flow2_tm2 = 13, Rom_nextrom_tim_next0_tm2 = 14, Rom_nextrom_tim_next1_tm2 = 15,
+    Rom_nextrom_tim_next2_tm2 = 16, Rom_nextrom_tim_next3_tm2 = 17, Rom_nextrom_tim_next4_tm2 = 18, Rom_nextrom_tim_next5_tm2 = 19,
+    Rom_nextrom_tim_next6_tm2 = 20, Rom_nextrom_tim_next7_tm2 = 21, Rom_nextrom_tim_next8_tm2 = 22, Rom_nextrom_tim_next9_tm2 = 23,
+    Rom_nextrom_tim_nexta_tm2 = 24, Rom_nextrom_tim_nextb_tm2 = 25, Rom_nextrom_tim_nextc_tm2 = 26, Rom_nextrom_tim_nextd_tm2 = 27,
+    Rom_nextrom_tim_nexte_tm2 = 28, Rom_nextrom_tim_nextf_tm2 = 29, Rom_nextrom_tim_nextg_tm2 = 30, Rom_nextrom_tim_nexth_tm2 = 31,
+    Rom_nextrom_tim_nexti_tm2 = 32, Rom_nextrom_tim_nextj_tm2 = 33, Rom_nextrom_tim_map0_tm2 = 34, Rom_nextrom_tim_map1_tm2 = 35,
+    Rom_nextrom_tim_map2_tm2 = 36, Rom_nextrom_tim_map3_tm2 = 37, Rom_nextrom_tim_map4_tm2 = 38, Rom_nextrom_tim_map5_tm2 = 39,
+    Rom_nextrom_tim_fontmap_tm2 = 40, Rom_nextrom_tim_mapse0_tm2 = 41, Rom_nextrom_tim_mapse1_tm2 = 42, Rom_nextrom_tim_mapse2_tm2 = 43,
+    Rom_nextrom_tim_mapse3_tm2 = 44, Rom_nextrom_tim_mapse4_tm2 = 45, Rom_nextrom_tim_mapse5_tm2 = 46, Rom_nextrom_tim_mapse6_tm2 = 47,
+    Rom_nextrom_tim_mapse7_tm2 = 48, Rom_nextrom_tim_mapse8_tm2 = 49, Rom_nextrom_tim_mapse9_tm2 = 50, Rom_nextrom_tim_dummy_tm2 = 51
+
+2 files: sel.c selhrom.c
+    Rom_selhrom_______p0_tim_ch0a00_tm2 = 0, Rom_selhrom_______p0_tim_ch0a01_tm2 = 1, Rom_selhrom_______p0_tim_ch0a02_tm2 = 2,
+    Rom_selhrom_______p0_tim_ch0a03_tm2 = 3, Rom_selhrom_______p0_tim_ch0a04_tm2 = 4, Rom_selhrom_______p0_tim_ch0a05_tm2 = 5,
+    Rom_selhrom_______p0_tim_ch0a06_tm2 = 6, Rom_selhrom_______p0_tim_ch0a07_tm2 = 7, Rom_selhrom_______p0_tim_ch0g00_tm2 = 8,
+    Rom_selhrom_______p0_tim_ch0j00_tm2 = 9, Rom_selhrom_______p1_tim_ch1k01_tm2 = 10, Rom_selhrom_______p1_tim_ch1b00_tm2 = 11,
+    Rom_selhrom_______p1_tim_ch1b01_tm2 = 12, Rom_selhrom_______p1_tim_ch1b02_tm2 = 13, Rom_selhrom_______p1_tim_ch1b03_tm2 = 14,
+    Rom_selhrom_______p1_tim_ch1c00_tm2 = 15, Rom_selhrom_______p1_tim_ch1c01_tm2 = 16, Rom_selhrom_______p1_tim_ch1c02_tm2 = 17,
+    Rom_selhrom_______p2_tim_ch2a00_tm2 = 18, Rom_selhrom_______p2_tim_ch2a01_tm2 = 19, Rom_selhrom_______p2_tim_ch2a02_tm2 = 20,
+    Rom_selhrom_______p2_tim_ch2a03_tm2 = 21, Rom_selhrom_______p2_tim_ch2a04_tm2 = 22, Rom_selhrom_______p2_tim_ch2a05_tm2 = 23,
+    Rom_selhrom_______p2_tim_ch2a06_tm2 = 24, Rom_selhrom_______p2_tim_ch2a07_tm2 = 25, Rom_selhrom_______p2_tim_ch2a08_tm2 = 26,
+    Rom_selhrom_______p2_tim_ch2a09_tm2 = 27, Rom_selhrom_______p2_tim_ch2a10_tm2 = 28, Rom_selhrom_______p2_tim_ch2a11_tm2 = 29,
+    Rom_selhrom_______p2_tim_ch2a12_tm2 = 30, Rom_selhrom_______p2_tim_ch2a13_tm2 = 31, Rom_selhrom_______p2_tim_ch2a14_tm2 = 32,
+    Rom_selhrom_______p2_tim_ch2a15_tm2 = 33, Rom_selhrom_______p2_tim_ch2a16_tm2 = 34, Rom_selhrom_______p2_tim_ch2a17_tm2 = 35,
+    Rom_selhrom_______p2_tim_ch2a18_tm2 = 36, Rom_selhrom_______p2_tim_ch2g00_tm2 = 37, Rom_selhrom_______p2_tim_ch2g01_tm2 = 38,
+    Rom_selhrom_______p2_tim_ch2g02_tm2 = 39, Rom_selhrom_______p2_tim_ch2g03_tm2 = 40, Rom_selhrom_______p2_tim_ch2g04_tm2 = 41,
+    Rom_selhrom_______p2_tim_ch2g05_tm2 = 42, Rom_selhrom_______p2_tim_ch2g06_tm2 = 43, Rom_selhrom_______p2_tim_ch2g07_tm2 = 44,
+    Rom_selhrom_______p3_tim_ch3d07_tm2 = 45, Rom_selhrom_______p3_tim_ch3a00_tm2 = 46, Rom_selhrom_______p3_tim_ch3a01_tm2 = 47,
+    Rom_selhrom_______p3_tim_ch3a02_tm2 = 48, Rom_selhrom_______p3_tim_ch3a03_tm2 = 49, Rom_selhrom_______p3_tim_ch3a04_tm2 = 50,
+    Rom_selhrom_______p3_tim_ch3i00_tm2 = 51, Rom_selhrom_______p3_tim_ch3i01_tm2 = 52, Rom_selhrom_______p3_tim_ch3i02_tm2 = 53,
+    Rom_selhrom_______p3_tim_ch3i03_tm2 = 54, Rom_selhrom_______p3_tim_ch3i04_tm2 = 55, Rom_selhrom_______p3_tim_ch3i05_tm2 = 56,
+    Rom_selhrom_______p3_tim_ch3i06_tm2 = 57, Rom_selhrom_______p3_tim_ch3i07_tm2 = 58, Rom_selhrom_______p3_tim_ch3i08_tm2 = 59,
+    Rom_selhrom_______p3_tim_ch3i09_tm2 = 60, Rom_selhrom_______p4_tim_ch4c02_tm2 = 61, Rom_selhrom_______p4_tim_ch4b00_tm2 = 62,
+    Rom_selhrom_______p4_tim_ch4b01_tm2 = 63, Rom_selhrom_______p4_tim_ch4b02_tm2 = 64, Rom_selhrom_______p4_tim_ch4b03_tm2 = 65,
+    Rom_selhrom_______p4_tim_ch4b04_tm2 = 66, Rom_selhrom_______p4_tim_ch4b05_tm2 = 67, Rom_selhrom_______p4_tim_ch4b06_tm2 = 68,
+    Rom_selhrom_______p4_tim_ch4b10_tm2 = 69, Rom_selhrom_______p4_tim_ch4b11_tm2 = 70, Rom_selhrom_______p4_tim_ch4b12_tm2 = 71,
+    Rom_selhrom_______p4_tim_ch4b13_tm2 = 72, Rom_selhrom_______p4_tim_ch4b14_tm2 = 73, Rom_selhrom_______p4_tim_ch4b15_tm2 = 74,
+    Rom_selhrom_______p4_tim_ch4g00_tm2 = 75, Rom_selhrom_______p4_tim_ch4g01_tm2 = 76, Rom_selhrom_______p4_tim_ch4g02_tm2 = 77,
+    Rom_selhrom_______p4_tim_ch4g03_tm2 = 78, Rom_selhrom_______p4_tim_ch4g04_tm2 = 79, Rom_selhrom_______p4_tim_ch4g05_tm2 = 80,
+    Rom_selhrom_______p4_tim_ch4g06_tm2 = 81, Rom_selhrom_______p4_tim_ch4g07_tm2 = 82, Rom_selhrom_______p4_tim_ch4g08_tm2 = 83,
+    Rom_selhrom_______p4_tim_ch4g09_tm2 = 84, Rom_selhrom_______p4_tim_ch4g10_tm2 = 85, Rom_selhrom_______p4_tim_ch4g11_tm2 = 86,
+    Rom_selhrom_______p5_tim_ch5f09_tm2 = 87, Rom_selhrom_______p5_tim_ch5a01_tm2 = 88, Rom_selhrom_______p5_tim_ch5a02_tm2 = 89,
+    Rom_selhrom_______p5_tim_ch5a03_tm2 = 90, Rom_selhrom_______p5_tim_ch5a04_tm2 = 91, Rom_selhrom_______p5_tim_ch5a05_tm2 = 92,
+    Rom_selhrom_______p5_tim_ch5a06_tm2 = 93, Rom_selhrom_______p5_tim_ch5a07_tm2 = 94, Rom_selhrom_______p5_tim_ch5a08_tm2 = 95,
+    Rom_selhrom_______p5_tim_ch5a09_tm2 = 96, Rom_selhrom_______p5_tim_ch5a10_tm2 = 97, Rom_selhrom_______p5_tim_ch5a11_tm2 = 98,
+    Rom_selhrom_______p5_tim_ch5a12_tm2 = 99, Rom_selhrom_______p5_tim_ch5a13_tm2 = 100, Rom_selhrom_______p5_tim_ch5a14_tm2 = 101,
+    Rom_selhrom_______p5_tim_ch5a15_tm2 = 102, Rom_selhrom_______p5_tim_ch5a16_tm2 = 103, Rom_selhrom_______p5_tim_ch5a17_tm2 = 104,
+    Rom_selhrom_______p5_tim_ch5a18_tm2 = 105, Rom_selhrom_______p5_tim_ch5a19_tm2 = 106, Rom_selhrom_______p5_tim_ch5a20_tm2 = 107,
+    Rom_selhrom_______p5_tim_ch5a21_tm2 = 108, Rom_selhrom_______p5_tim_ch5a22_tm2 = 109, Rom_selhrom_______p5_tim_ch5a23_tm2 = 110,
+    Rom_selhrom_______p5_tim_ch5a24_tm2 = 111, Rom_selhrom_______p5_tim_ch5a25_tm2 = 112, Rom_selhrom_______p5_tim_ch5a26_tm2 = 113,
+    Rom_selhrom_______p5_tim_ch5g00_tm2 = 114, Rom_selhrom_______p5_tim_ch5g01_tm2 = 115, Rom_selhrom_______p5_tim_ch5g02_tm2 = 116,
+    Rom_selhrom_______p5_tim_ch5g03_tm2 = 117, Rom_selhrom_______p5_tim_ch5g04_tm2 = 118, Rom_selhrom_______p5_tim_ch5g05_tm2 = 119,
+    Rom_selhrom_______p5_tim_ch5g06_tm2 = 120, Rom_selhrom_______p5_tim_ch5g07_tm2 = 121, Rom_selhrom_______p5_tim_ch5g08_tm2 = 122,
+    Rom_selhrom_______p5_tim_ch5g09_tm2 = 123, Rom_selhrom_______p5_tim_ch5g0a_tm2 = 124, Rom_selhrom_______p6_tim_ch6k05_tm2 = 125,
+    Rom_selhrom_______p6_tim_ch6c00_tm2 = 126, Rom_selhrom_______p6_tim_ch6c01_tm2 = 127, Rom_selhrom_______p6_tim_ch6c02_tm2 = 128,
+    Rom_selhrom_______p6_tim_ch6c03_tm2 = 129, Rom_selhrom_______p6_tim_ch6c04_tm2 = 130, Rom_selhrom_______p6_tim_ch6c10_tm2 = 131,
+    Rom_selhrom_______p6_tim_ch6c11_tm2 = 132, Rom_selhrom_______p6_tim_ch6c12_tm2 = 133, Rom_selhrom_______p6_tim_ch6c13_tm2 = 134,
+    Rom_selhrom_______p6_tim_ch6c14_tm2 = 135, Rom_selhrom_______p6_tim_ch6c20_tm2 = 136, Rom_selhrom_______p6_tim_ch6c21_tm2 = 137,
+    Rom_selhrom_______p6_tim_ch6c22_tm2 = 138, Rom_selhrom_______p6_tim_ch6c23_tm2 = 139, Rom_selhrom_______p6_tim_ch6c24_tm2 = 140,
+    Rom_selhrom_______p6_tim_ch6e00_tm2 = 141, Rom_selhrom_______p6_tim_ch6e01_tm2 = 142, Rom_selhrom_______p6_tim_ch6e02_tm2 = 143,
+    Rom_selhrom_______p6_tim_ch6e03_tm2 = 144, Rom_selhrom_______p7_tim_ch7l01_tm2 = 145, Rom_selhrom_______p7_tim_ch7b01_tm2 = 146,
+    Rom_selhrom_______p7_tim_ch7b02_tm2 = 147, Rom_selhrom_______p7_tim_ch7b03_tm2 = 148, Rom_selhrom_______p7_tim_ch7b04_tm2 = 149,
+    Rom_selhrom_______p7_tim_ch7b05_tm2 = 150, Rom_selhrom_______p7_tim_ch7b06_tm2 = 151, Rom_selhrom_______p7_tim_ch7b07_tm2 = 152,
+    Rom_selhrom_______p7_tim_ch7c01_tm2 = 153, Rom_selhrom_______p7_tim_ch7c02_tm2 = 154, Rom_selhrom_______p7_tim_ch7c03_tm2 = 155,
+    Rom_selhrom_______p7_tim_ch7c04_tm2 = 156, Rom_selhrom_______p7_tim_ch7c05_tm2 = 157, Rom_selhrom_______p7_tim_ch7c06_tm2 = 158,
+    Rom_selhrom_______p7_tim_ch7c07_tm2 = 159, Rom_selhrom_______p7_tim_ch7c08_tm2 = 160, Rom_selhrom_______p7_tim_ch7c09_tm2 = 161,
+    Rom_selhrom_______p7_tim_ch7c10_tm2 = 162, Rom_selhrom_______p7_tim_ch7g01_tm2 = 163, Rom_selhrom_______p7_tim_ch7g02_tm2 = 164,
+    Rom_selhrom_______p7_tim_ch7g03_tm2 = 165, Rom_selhrom_______p7_tim_ch7g04_tm2 = 166, Rom_selhrom_______p7_tim_ch7g05_tm2 = 167,
+    Rom_selhrom_______p7_tim_ch7g06_tm2 = 168, Rom_selhrom_______p7_tim_ch7g07_tm2 = 169, Rom_selhrom_______p7_tim_ch7g08_tm2 = 170,
+    Rom_selhrom_______p7_tim_ch7g09_tm2 = 171, Rom_selhrom_______p7_tim_ch7g10_tm2 = 172, Rom_selhrom_______p7_tim_ch7g11_tm2 = 173,
+    Rom_selhrom_______p7_tim_ch7g12_tm2 = 174, Rom_selhrom_______p8_tim_ch8a01_tm2 = 175, Rom_selhrom_______p8_tim_ch8a02_tm2 = 176,
+    Rom_selhrom_______p8_tim_ch8a03_tm2 = 177, Rom_selhrom_______p8_tim_ch8a04_tm2 = 178, Rom_selhrom_______p8_tim_ch8a05_tm2 = 179,
+    Rom_selhrom_______p8_tim_ch8a06_tm2 = 180, Rom_selhrom_______p8_tim_ch8a07_tm2 = 181, Rom_selhrom_______p8_tim_ch8a08_tm2 = 182,
+    Rom_selhrom_______p8_tim_ch8a09_tm2 = 183, Rom_selhrom_______p8_tim_ch8a10_tm2 = 184, Rom_selhrom_______p8_tim_ch8a11_tm2 = 185,
+    Rom_selhrom_______p8_tim_ch8a12_tm2 = 186, Rom_selhrom_______p8_tim_ch8a13_tm2 = 187, Rom_selhrom_______p8_tim_ch8a14_tm2 = 188,
+    Rom_selhrom_______p8_tim_ch8a15_tm2 = 189, Rom_selhrom_______p8_tim_ch8a16_tm2 = 190, Rom_selhrom_______p8_tim_ch8a17_tm2 = 191,
+    Rom_selhrom_______p8_tim_ch8a18_tm2 = 192, Rom_selhrom_______p8_tim_ch8a19_tm2 = 193, Rom_selhrom_______p8_tim_ch8a20_tm2 = 194,
+    Rom_selhrom_______p8_tim_ch8a21_tm2 = 195, Rom_selhrom_______p8_tim_ch8a22_tm2 = 196, Rom_selhrom_______p8_tim_ch8g00_tm2 = 197,
+    Rom_selhrom_______p8_tim_ch8g01_tm2 = 198, Rom_selhrom_______p8_tim_ch8g02_tm2 = 199, Rom_selhrom_______p8_tim_ch8g03_tm2 = 200,
+    Rom_selhrom_______p8_tim_ch8g04_tm2 = 201, Rom_selhrom_______p8_tim_ch8g05_tm2 = 202, Rom_selhrom_______p8_tim_ch8g06_tm2 = 203,
+    Rom_selhrom_______p8_tim_ch8g07_tm2 = 204, Rom_selhrom_______p8_tim_ch8g08_tm2 = 205, Rom_selhrom_______p8_tim_ch8g09_tm2 = 206,
+    Rom_selhrom_______p8_tim_ch8g0a_tm2 = 207, Rom_selhrom_______p8_tim_ch8g0b_tm2 = 208, Rom_selhrom_______p8_tim_ch8g0c_tm2 = 209,
+    Rom_selhrom_______p8_tim_ch8g10_tm2 = 210, Rom_selhrom_______p8_tim_ch8g11_tm2 = 211, Rom_selhrom_______p8_tim_ch8g12_tm2 = 212,
+    Rom_selhrom_______p8_tim_ch8g13_tm2 = 213, Rom_selhrom_______p8_tim_ch8g14_tm2 = 214, Rom_selhrom_______p8_tim_ch8g15_tm2 = 215,
+    Rom_selhrom_______p8_tim_ch8g16_tm2 = 216, Rom_selhrom_______p9_tim_ch9a00_tm2 = 217, Rom_selhrom_______p9_tim_ch9a01_tm2 = 218,
+    Rom_selhrom_______p9_tim_ch9a02_tm2 = 219, Rom_selhrom_______p9_tim_ch9a03_tm2 = 220, Rom_selhrom_______p9_tim_ch9a04_tm2 = 221,
+    Rom_selhrom_______p9_tim_ch9a05_tm2 = 222, Rom_selhrom_______p9_tim_ch9a06_tm2 = 223, Rom_selhrom_______p9_tim_ch9a07_tm2 = 224,
+    Rom_selhrom_______p9_tim_ch9a08_tm2 = 225, Rom_selhrom_______p9_tim_ch9a09_tm2 = 226, Rom_selhrom_______p9_tim_ch9a10_tm2 = 227,
+    Rom_selhrom_______p9_tim_ch9a11_tm2 = 228, Rom_selhrom_______p9_tim_ch9g00_tm2 = 229, Rom_selhrom_______p9_tim_ch9g01_tm2 = 230,
+    Rom_selhrom_______p9_tim_ch9g02_tm2 = 231, Rom_selhrom_______p9_tim_ch9g03_tm2 = 232, Rom_selhrom_______p9_tim_ch9g04_tm2 = 233,
+    Rom_selhrom_______p9_tim_ch9g05_tm2 = 234, Rom_selhrom_______p9_tim_ch9g06_tm2 = 235, Rom_selhrom_______p9_tim_ch9g07_tm2 = 236,
+    Rom_selhrom____md_tim_dummy_tm2 = 237
+
+2 files: atrrom.c attract.c
+    Rom_atrrom_tim_taito_tm2 = 0, Rom_atrrom_tim_demoa0_tm2 = 1, Rom_atrrom_tim_demoa1_tm2 = 2, Rom_atrrom_tim_demoa2_tm2 = 3,
+    Rom_atrrom_tim_demoa3_tm2 = 4, Rom_atrrom_tim_demob0_tm2 = 5, Rom_atrrom_tim_democ0_tm2 = 6, Rom_atrrom_tim_democ1_tm2 = 7,
+    Rom_atrrom_tim_democ2_tm2 = 8, Rom_atrrom_tim_demod0_tm2 = 9, Rom_atrrom_tim_demod1_tm2 = 10, Rom_atrrom_tim_demod2_tm2 = 11,
+    Rom_atrrom_tim_demod3_tm2 = 12, Rom_atrrom_tim_demod4_tm2 = 13, Rom_atrrom_tim_demoe0_tm2 = 14, Rom_atrrom_tim_demoe1_tm2 = 15,
+    Rom_atrrom_tim_demoe2_tm2 = 16, Rom_atrrom_tim_demoe3_tm2 = 17, Rom_atrrom_tim_demoe4_tm2 = 18, Rom_atrrom_tim_demof0_tm2 = 19,
+    Rom_atrrom_tim_demof1_tm2 = 20, Rom_atrrom_tim_demog0_tm2 = 21, Rom_atrrom_tim_demoh0_tm2 = 22, Rom_atrrom_tim_demoh1_tm2 = 23,
+    Rom_atrrom_tim_demoh2_tm2 = 24, Rom_atrrom_tim_demoi0_tm2 = 25, Rom_atrrom_tim_demoi1_tm2 = 26, Rom_atrrom_tim_demoi2_tm2 = 27,
+    Rom_atrrom_tim_demoi3_tm2 = 28, Rom_atrrom_tim_demoi4_tm2 = 29, Rom_atrrom____p3_tim_ch3c00_tm2 = 30,
+    Rom_atrrom____p3_tim_ch3c01_tm2 = 31, Rom_atrrom____p3_tim_ch3c02_tm2 = 32, Rom_atrrom____p3_tim_ch3c03_tm2 = 33,
+    Rom_atrrom____p3_tim_ch3c04_tm2 = 34, Rom_atrrom____p3_tim_ch3c05_tm2 = 35, Rom_atrrom____p3_tim_ch3c06_tm2 = 36,
+    Rom_atrrom____p3_tim_ch3c07_tm2 = 37, Rom_atrrom_tim_demoj0_tm2 = 38, Rom_atrrom_tim_demoj1_tm2 = 39, Rom_atrrom_tim_demoj2_tm2 = 40,
+    Rom_atrrom_tim_demoj3_tm2 = 41, Rom_atrrom_tim_demol0_tm2 = 42, Rom_atrrom____p1_tim_ch1k05_tm2 = 43, Rom_atrrom_tim_demom0_tm2 = 44,
+    Rom_atrrom_tim_demom1_tm2 = 45, Rom_atrrom_tim_demon0_tm2 = 46, Rom_atrrom_tim_demoo0_tm2 = 47, Rom_atrrom_tim_demoo1_tm2 = 48,
+    Rom_atrrom_tim_demoo2_tm2 = 49, Rom_atrrom_tim_demoo3_tm2 = 50, Rom_atrrom_tim_demoo4_tm2 = 51, Rom_atrrom_tim_demop0_tm2 = 52,
+    Rom_atrrom_tim_demop1_tm2 = 53, Rom_atrrom_tim_demoq0_tm2 = 54, Rom_atrrom_tim_demoq1_tm2 = 55, Rom_atrrom_tim_demoq2_tm2 = 56,
+    Rom_atrrom_tim_demoq3_tm2 = 57, Rom_atrrom_tim_dummy_tm2 = 58
+
+2 files: edfnrom.c ending.c
+    Rom_edfnrom_tim_edfont00_tm2 = 0, Rom_edfnrom_tim_edfont01_tm2 = 1, Rom_edfnrom_tim_edfont02_tm2 = 2,
+    Rom_edfnrom____title_tim_tlogo02_tm2 = 3, Rom_edfnrom____attract_tim_dummy_tm2 = 4
+
+2 files: ed00rom.c ending.c
+    Rom_ed00rom____tim_eddemo0_tm2 = 0, Rom_ed00rom_______attract_tim_dummy_tm2 = 1
+
+2 files: ed01rom.c ending.c
+    Rom_ed01rom____tim_eddemo1_tm2 = 0, Rom_ed01rom_______attract_tim_dummy_tm2 = 1
+
+2 files: ed02rom.c ending.c
+    Rom_ed02rom____tim_eddemo2_tm2 = 0, Rom_ed02rom_______attract_tim_dummy_tm2 = 1
+
+2 files: ed03rom.c ending.c
+    Rom_ed03rom____tim_eddemo3_tm2 = 0, Rom_ed03rom_______attract_tim_dummy_tm2 = 1
+
+2 files: ed04rom.c ending.c
+    Rom_ed04rom____tim_eddemo4_tm2 = 0, Rom_ed04rom_______attract_tim_dummy_tm2 = 1
+
+2 files: ed05rom.c ending.c
+    Rom_ed05rom____tim_eddemo5_tm2 = 0, Rom_ed05rom_______attract_tim_dummy_tm2 = 1
+
+2 files: ed06rom.c ending.c
+    Rom_ed06rom____tim_eddemo6_tm2 = 0, Rom_ed06rom_______attract_tim_dummy_tm2 = 1
+
+2 files: ed07rom.c ending.c
+    Rom_ed07rom____tim_eddemo7_tm2 = 0, Rom_ed07rom_______attract_tim_dummy_tm2 = 1
+
+2 files: ed08rom.c ending.c
+    Rom_ed08rom____tim_eddemo8_tm2 = 0, Rom_ed08rom_______attract_tim_dummy_tm2 = 1
+
+2 files: ed09rom.c ending.c
+    Rom_ed09rom____tim_eddemo9_tm2 = 0, Rom_ed09rom_______attract_tim_dummy_tm2 = 1
+
+2 files: ed0arom.c ending.c
+    Rom_ed0arom____tim_eddemoa_tm2 = 0, Rom_ed0arom_______attract_tim_dummy_tm2 = 1
+
+2 files: ed0brom.c ending.c
+    Rom_ed0brom____tim_eddemob_tm2 = 0, Rom_ed0brom_______attract_tim_dummy_tm2 = 1
+
+2 files: ed0crom.c ending.c
+    Rom_ed0crom____tim_eddemoc_tm2 = 0, Rom_ed0crom_______attract_tim_dummy_tm2 = 1
+
+2 files: ed0drom.c ending.c
+    Rom_ed0drom____tim_eddemod_tm2 = 0, Rom_ed0drom_______attract_tim_dummy_tm2 = 1
+
+2 files: ed0erom.c ending.c
+    Rom_ed0erom____tim_eddemoe_tm2 = 0, Rom_ed0erom_______attract_tim_dummy_tm2 = 1
+
+2 files: ed0from.c ending.c
+    Rom_ed0from____tim_eddemof_tm2 = 0, Rom_ed0from_______attract_tim_dummy_tm2 = 1
+
+2 files: ed0grom.c ending.c
+    Rom_ed0grom____tim_eddemog_tm2 = 0, Rom_ed0grom_______attract_tim_dummy_tm2 = 1
+
+1 file: ending.c
+    __touten = 1, __kuten = 2, __camma = 3, __period = 4, __ten = 5, __coron = 6, __hatena = 8, __bikkuri = 9, __bou = 27, __slash = 30,
+    __nami = 32, __sq = 38, __dq = 40, __kakkom0 = 41, __kakkom1 = 42, __kakkok0 = 53, __kakkok1 = 54, __and = 84, __at = 86, __hosi = 89,
+    __onpu = 94, __1 = 96, __2 = 97, __3 = 98, __4 = 99, __5 = 100, __6 = 101, __7 = 102, __8 = 103, __9 = 104, __0 = 105, __A = 112,
+    __B = 113, __C = 114, __D = 115, __E = 116, __F = 117, __G = 118, __H = 119, __I = 120, __J = 121, __K = 122, __L = 123, __M = 124,
+    __N = 125, __O = 126, __P = 127, __Q = 128, __R = 129, __S = 130, __T = 131, __U = 132, __V = 133, __W = 134, __X = 135, __Y = 136,
+    __Z = 137, __a = 144, __b = 145, __c = 146, __d = 147, __e = 148, __f = 149, __g = 150, __h = 151, __i = 152, __j = 153, __k = 154,
+    __l = 155, __m = 156, __n = 157, __o = 158, __p = 159, __q = 160, __r = 161, __s = 162, __t = 163, __u = 164, __v = 165, __w = 166,
+    __x = 167, __y = 168, __z = 169, __XA = 256, ___A = 257, __XI = 258, ___I = 259, __XU = 260, ___U = 261, __XE = 262, ___E = 263,
+    __XO = 264, ___O = 265, __KA = 266, __GA = 267, __KI = 268, __GI = 269, __KU = 270, __GU = 271, __KE = 272, __GE = 273, __KO = 274,
+    __GO = 275, __SA = 276, __ZA = 277, __SI = 278, __ZI = 279, __SU = 280, __ZU = 281, __SE = 282, __ZE = 283, __SO = 284, __ZO = 285,
+    __TA = 286, __DA = 287, __TI = 288, __DI = 289, __XTU = 290, __TU = 291, __DU = 292, __TE = 293, __DE = 294, __TO = 295, __DO = 296,
+    __NA = 297, __NI = 298, __NU = 299, __NE = 300, __NO = 301, __HA = 302, __BA = 303, __PA = 304, __HI = 305, __BI = 306, __PI = 307,
+    __HU = 308, __BU = 309, __PU = 310, __HE = 311, __BE = 312, __PE = 313, __HO = 314, __BO = 315, __PO = 316, __MA = 317, __MI = 318,
+    __MU = 319, __ME = 320, __MO = 321, __XYA = 322, __YA = 323, __XYU = 324, __YU = 325, __XYO = 326, __YO = 327, __RA = 328, __RI = 329,
+    __RU = 330, __RE = 331, __RO = 332, __XWA = 333, __WA = 334, __WI = 335, __WE = 336, __WO = 337, __NN = 338, __xa = 352, ___a = 353,
+    __xi = 354, ___i = 355, __xu = 356, ___u = 357, __xe = 358, ___e = 359, __xo = 360, ___o = 361, __ka = 362, __ga = 363, __ki = 364,
+    __gi = 365, __ku = 366, __gu = 367, __ke = 368, __ge = 369, __ko = 370, __go = 371, __sa = 372, __za = 373, __si = 374, __zi = 375,
+    __su = 376, __zu = 377, __se = 378, __ze = 379, __so = 380, __zo = 381, __ta = 382, __da = 383, __ti = 384, __di = 385, __xtu = 386,
+    __tu = 387, __du = 388, __te = 389, __de = 390, __to = 391, __do = 392, __na = 393, __ni = 394, __nu = 395, __ne = 396, __no = 397,
+    __ha = 398, __ba = 399, __pa = 400, __hi = 401, __bi = 402, __pi = 403, __hu = 404, __bu = 405, __pu = 406, __he = 407, __be = 408,
+    __pe = 409, __ho = 410, __bo = 411, __po = 412, __ma = 413, __mi = 414, __mu = 415, __me = 416, __mo = 417, __xya = 418, __ya = 419,
+    __xyu = 420, __yu = 421, __xyo = 422, __yo = 423, __ra = 424, __ri = 425, __ru = 426, __re = 427, __ro = 428, __xwa = 429, __wa = 430,
+    __wi = 431, __we = 432, __wo = 433, __nn = 434, __va = 435, __xka = 436, __xke = 437
+
+1 file: bgrom.c
+    Rom_bgrom_tim_bgall001_tm2 = 0, Rom_bgrom_tim_bgobj000_tm2 = 1, Rom_bgrom_tim_bgobj001_tm2 = 2, Rom_bgrom_tim_bgall003_tm2 = 3,
+    Rom_bgrom_tim_bgall002_tm2 = 4, Rom_bgrom_tim_bgall004_tm2 = 5, Rom_bgrom_tim_moku_tm2 = 6, Rom_bgrom_tim_bgall005_tm2 = 7,
+    Rom_bgrom_tim_bgobj002aaa_tm2 = 8, Rom_bgrom_tim_bgall006_tm2 = 9, Rom_bgrom_tim_bgall007_tm2 = 10, Rom_bgrom_tim_bgall008_tm2 = 11,
+    Rom_bgrom_tim_bgall011_tm2 = 12, Rom_bgrom_tim_bgall010_tm2 = 13, Rom_bgrom_tim_bgall009_tm2 = 14, Rom_bgrom_tim_bgobj004_tm2 = 15,
+    Rom_bgrom_tim_bgobj005_tm2 = 16, Rom_bgrom_tim_bgall012_tm2 = 17, Rom_bgrom_tim_bgall013_tm2 = 18, Rom_bgrom_tim_bgall014_tm2 = 19,
+    Rom_bgrom_tim_bgobj007_tm2 = 20, Rom_bgrom_tim_bgobj008_tm2 = 21, Rom_bgrom_tim_bgobj006_tm2 = 22, Rom_bgrom_tim_bgall015_tm2 = 23,
+    Rom_bgrom_tim_bgall016_tm2 = 24, Rom_bgrom_tim_bgall017_tm2 = 25, Rom_bgrom_tim_bgobj009_tm2 = 26, Rom_bgrom_tim_bgall018_tm2 = 27,
+    Rom_bgrom_tim_bgobj011_tm2 = 28, Rom_bgrom_tim_bgobj012_tm2 = 29, Rom_bgrom_tim_bgobj010_tm2 = 30, Rom_bgrom_tim_bgobj013_tm2 = 31,
+    Rom_bgrom_tim_bgall019_tm2 = 32, Rom_bgrom_tim_bgobj016_tm2 = 33, Rom_bgrom_tim_bgobj014_tm2 = 34, Rom_bgrom_tim_bgobj015_tm2 = 35,
+    Rom_bgrom_tim_bgall020_tm2 = 36, Rom_bgrom_tim_bgobj018_tm2 = 37, Rom_bgrom_tim_bgobj019_tm2 = 38, Rom_bgrom_tim_bgobj020_tm2 = 39,
+    Rom_bgrom_tim_bgobj021_tm2 = 40, Rom_bgrom_tim_bgobj022_tm2 = 41, Rom_bgrom_tim_bgobj017_tm2 = 42, Rom_bgrom_tim_bgall021_tm2 = 43,
+    Rom_bgrom_tim_bgobj023_tm2 = 44, Rom_bgrom_tim_bgall022_tm2 = 45, Rom_bgrom_tim_bgobj024_tm2 = 46, Rom_bgrom_tim_bgobj025_tm2 = 47,
+    Rom_bgrom_tim_bgobj026_tm2 = 48, Rom_bgrom_tim_bgall023_tm2 = 49, Rom_bgrom_tim_bgobj027_tm2 = 50, Rom_bgrom_tim_bgall024_tm2 = 51,
+    Rom_bgrom_tim_bgall026_tm2 = 52, Rom_bgrom_tim_bgall025_tm2 = 53, Rom_bgrom_tim_bgall028_tm2 = 54, Rom_bgrom_tim_bgall027_tm2 = 55,
+    Rom_bgrom_tim_bgall029_tm2 = 56, Rom_bgrom_tim_bgall030_tm2 = 57, Rom_bgrom_tim_bgall031_tm2 = 58, Rom_bgrom_tim_bgobj028_tm2 = 59,
+    Rom_bgrom_tim_bgobj029_tm2 = 60, Rom_bgrom_tim_bgobj030_tm2 = 61, Rom_bgrom_tim_bgobj031_tm2 = 62, Rom_bgrom_tim_bgobj032_tm2 = 63,
+    Rom_bgrom_tim_bgall033_tm2 = 64, Rom_bgrom_tim_bgall032_tm2 = 65, Rom_bgrom_tim_bgall034_tm2 = 66, Rom_bgrom_tim_bgall035_tm2 = 67,
+    Rom_bgrom_tim_bgall036_tm2 = 68, Rom_bgrom_tim_bgobj033_tm2 = 69, Rom_bgrom_tim_bgobj034b_tm2 = 70, Rom_bgrom_tim_bgobj035b_tm2 = 71,
+    Rom_bgrom_tim_bgobj036b_tm2 = 72, Rom_bgrom_tim_Bgall038_tm2 = 73, Rom_bgrom_tim_Bgall039_tm2 = 74, Rom_bgrom_tim_Bgall040_tm2 = 75,
+    Rom_bgrom_tim_dummy_tm2 = 76
+
+2 files: dp-bit.c fp-bit.c
+    CLASS_SNAN = 0, CLASS_QNAN = 1, CLASS_ZERO = 2, CLASS_NUMBER = 3, CLASS_INFINITY = 4
+
+1 file: ../../../../../src/newlib/libc/stdio/vfprintf.c
+    OCT = 0, DEC = 1, HEX = 2

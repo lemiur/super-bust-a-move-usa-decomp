@@ -1,0 +1,2 @@
+type,without,size,note
+sceCdlFILE,flag,32,the older library of this release: setRomLsn and setRomLsnTop have 16 bytes less on the stack

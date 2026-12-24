@@ -1,0 +1,946 @@
+address,size,file,static,name,prototype
+0x001000C0,84,libfile.c,,ttReadFile,"u_long128 *ttReadFile(unsigned char *fileNameP, int *size)"
+0x00100118,544,libfile.c,,ttReadFile2,"u_long128 *ttReadFile2(unsigned char *fileNameP, int *size)"
+0x00100338,104,libdb.c,,ttDBTransVU1Program,void ttDBTransVU1Program(int programNo)
+0x001003A0,144,libdb.c,,ttDBPresetInfo,void ttDBPresetInfo(ttDB_INFO *infoP)
+0x00100430,152,libdb.c,static,dumpQW,void dumpQW(unsigned int *p)
+0x001004C8,612,libdb.c,,ttDBSetLightInfo,"void ttDBSetLightInfo(float (*m)[4], ttDB_INFO *infoP)"
+0x00100730,480,libdb.c,,ttDBSetCommonInfo,void ttDBSetCommonInfo(ttDB_COMMON_INFO *infoP)
+0x00100910,224,libdb.c,,ttDBSetFogParameter,"void ttDBSetFogParameter(float fMin, float fMax, float fogNear, float fogFar)"
+0x001009F0,192,libdb.c,,ttDBSetClippingParameter,"void ttDBSetClippingParameter(float xMin, float xMax, float yMin, float yMax, float zMin, float zMax)"
+0x00100AB0,64,libdb.c,,ttDBSetLightMatrix,void ttDBSetLightMatrix(float (*mtx)[4])
+0x00100AF0,64,libdb.c,,ttDBSetLightColorMatrix,void ttDBSetLightColorMatrix(float (*mtx)[4])
+0x00100B30,64,libdb.c,,ttDBSetLightPosition,void ttDBSetLightPosition(float (*mtx)[4])
+0x00100B70,112,libdb.c,,ttDBSetAmbient,void ttDBSetAmbient(float *a)
+0x00100BE0,112,libdb.c,,ttDBSetBaseColor,void ttDBSetBaseColor(float *a)
+0x00100C50,492,libdb.c,,ttDBSetPrim,"void ttDBSetPrim(u_long128 *dbP, unsigned int prim)"
+0x00100E40,520,libdb.c,,ttDBResetPrim,"void ttDBResetPrim(u_long128 *dbP, unsigned int prim)"
+0x00101048,756,libdb.c,,ttDBScale,"void ttDBScale(u_long128 *dbP, float *scale)"
+0x00101340,2128,libdb.c,,ttDBDumpInfo,void ttDBDumpInfo(u_long128 *dbP)
+0x00101B90,616,libg.c,,ttRotTransposeMatrix,"void ttRotTransposeMatrix(float (*slm)[4], float *rot, float *trs)"
+0x00101DF8,132,libg.c,,ttScaleMatrix,"void ttScaleMatrix(float (*m)[4], float *scale)"
+0x00101E80,616,libg.c,,ttRotMatrix,"void ttRotMatrix(float (*slm)[4], float *rot, float *trs)"
+0x001020E8,260,libview.c,,ttUpdateView,"void ttUpdateView(ttSCREEN *screenP, ttVIEW *viewP)"
+0x001021F0,440,libdisp.c,,ttInitDispMode,void ttInitDispMode(void)
+0x001023A8,408,libdisp.c,,ttSwapDB,void ttSwapDB(int f)
+0x00102540,364,libdisp.c,,ttChangeResolution,"void ttChangeResolution(unsigned int scrW, unsigned int scrH, unsigned int dispMode, unsigned int isInt)"
+0x001026B0,136,libdisp.c,,updateDB,void updateDB(void)
+0x00102738,80,libmem.c,,ttInitHeap,void ttInitHeap(void)
+0x00102788,452,libmem.c,,ttMalloc,void *ttMalloc(size_t size)
+0x00102950,460,libmem.c,,ttMemalign,"void *ttMemalign(int align, size_t size)"
+0x00102B20,272,libmem.c,,ttFree,void ttFree(void *memP)
+0x00102C30,352,libcon.c,static,clearPadData,void clearPadData(CONTROLLER *contP)
+0x00102D90,348,libcon.c,,ttInitPad,void ttInitPad(int padNum)
+0x00102EF0,604,libcon.c,static,pad_button_read,"int pad_button_read(int port, int slot, CONTROLLER *contP)"
+0x00103150,2544,libcon.c,,ttReadPad,void ttReadPad(void)
+0x00103B40,312,libdevice.c,,ttClearFrameBuffer,void ttClearFrameBuffer(void)
+0x00103C78,152,libdevice.c,,ttInitDevice,void ttInitDevice(void)
+0x00103D10,64,libdevice.c,,ttWaitDMA,void ttWaitDMA(void)
+0x00103D50,64,libdevice.c,,ttWaitVU1,void ttWaitVU1(void)
+0x00103D90,100,libdevice.c,,ttGetSPR,unsigned int *ttGetSPR(void)
+0x00103DF8,2192,libuseful.c,,ttMakeDBFormatStrip,"u_int *ttMakeDBFormatStrip(sceVu0FVECTOR *vertexP, sceVu0FVECTOR *normalP, sceVu0FVECTOR *colorP, sceVu0FVECTOR *stP, int *indexP, int vert_num, int flag)"
+0x00104688,2156,libuseful.c,,ttMakeDBFormatTri,"u_int *ttMakeDBFormatTri(sceVu0FVECTOR *vertexP, sceVu0FVECTOR *normalP, sceVu0FVECTOR *colorP, sceVu0FVECTOR *stP, int *indexP, int vert_num, int flag)"
+0x00104EF8,360,libuseful.c,,ttSetTextureEnv,"void ttSetTextureEnv(POLYGON_WORK *workP, int tbp, int psm, int cbp, int cpsm, int texw, int texh)"
+0x00105060,112,libuseful.c,,ttSetRGBA,"void ttSetRGBA(sceVu0IVECTOR *rgba, int r, int g, int b, int a)"
+0x001050D0,184,libuseful.c,,ttSetRGBA4,"void ttSetRGBA4(POLYGON_WORK *workP, int r, int g, int b, int a)"
+0x00105188,184,libuseful.c,,ttSetRGBA3,"void ttSetRGBA3(POLYGON_WORK *workP, int r, int g, int b, int a)"
+0x00105240,184,libuseful.c,,ttSetRGBA2,"void ttSetRGBA2(POLYGON_WORK *workP, int r, int g, int b, int a)"
+0x001052F8,92,libuseful.c,,ttSetXYZ,"void ttSetXYZ(sceVu0IVECTOR *xyz, int x, int y, int z)"
+0x00105358,208,libuseful.c,,ttSetXYZ4,"void ttSetXYZ4(POLYGON_WORK *workP, int x1, int y1, int z1, int x2, int y2, int z2, int x3, int y3, int z3, int x4, int y4, int z4)"
+0x00105428,160,libuseful.c,,ttSetUV4,"void ttSetUV4(POLYGON_WORK *workP, int u1, int v1, int u2, int v2, int u3, int v3, int u4, int v4)"
+0x001054C8,116,libuseful.c,,ttSetPrim,"void ttSetPrim(POLYGON_WORK *workP, int flag, int bit, int bitmask)"
+0x00105540,120,libuseful.c,,ttSetPolyT4,"void ttSetPolyT4(POLYGON_WORK *workP, int flag)"
+0x001055B8,116,libuseful.c,,ttSetPoly4,"void ttSetPoly4(POLYGON_WORK *workP, int flag)"
+0x00105630,120,libuseful.c,,ttSetPolyT3,"void ttSetPolyT3(POLYGON_WORK *workP, int flag)"
+0x001056A8,116,libuseful.c,,ttSetPoly3,"void ttSetPoly3(POLYGON_WORK *workP, int flag)"
+0x00105720,120,libuseful.c,,ttSetLineT,"void ttSetLineT(POLYGON_WORK *workP, int flag)"
+0x00105798,116,libuseful.c,,ttSetLine,"void ttSetLine(POLYGON_WORK *workP, int flag)"
+0x00105810,1060,libuseful.c,,ttDrawPrim,"void ttDrawPrim(POLYGON_WORK *workP, sceDmaChan *d1)"
+0x00105C38,440,libuseful.c,,ttTestTexture,"void ttTestTexture(sceDmaChan *d1, int screenx, int screeny, int tbp, int texw, int texh, int psm, int cbp)"
+0x00105DF0,652,libuseful.c,,ttMoveImage,"void ttMoveImage(sceDmaChan *d1, short sbp, short sbw, short spsm, short x, short y, short w, short h, short tbp)"
+0x00106080,200,libtim2.c,static,ttDumpTIM2_INFO,void ttDumpTIM2_INFO(ttTIM2_INFO *infoP)
+0x00106148,88,libtim2.c,,ttSendTIM2Picture,"void ttSendTIM2Picture(TIM2_PICTUREHEADER *phP, unsigned int BASE_TBP, unsigned int BASE_CBP, ttTIM2_INFO *infoP)"
+0x001061A0,1184,libtim2.c,,ttSendTIM2Picture2,"void ttSendTIM2Picture2(TIM2_PICTUREHEADER *phP, unsigned int BASE_TBP, unsigned int BASE_CBP, ttTIM2_INFO *infoP, int flag)"
+0x00106640,408,libtim2.c,,ttSendTIM2S,"int ttSendTIM2S(u_long128 *tim2P, unsigned int *tbpP, unsigned int *cbpP, ttTIM2_INFO *infoP)"
+0x001067D8,56,libtim2.c,,ttInitTexTrans,void ttInitTexTrans(void)
+0x00106810,568,libtim2.c,static,Tim2LoadImage2,"void Tim2LoadImage2(int psm, u_int tbp, int tbw, int w, int h, u_long128 *pImage)"
+0x00106A48,2820,libtim2.c,static,Tim2LoadPicture2,"unsigned int Tim2LoadPicture2(TIM2_PICTUREHEADER *ph, unsigned int tbp, unsigned int cbp)"
+0x00107550,944,libtim2.c,,ttSetTIM2TransInfo,"void ttSetTIM2TransInfo(ttTIM2_TRANS_INFO *transInfoP, unsigned int BASE_TBP, unsigned int BASE_CBP, ttTIM2_INFO *infoP)"
+0x00107900,184,libtim2.c,,ttLoadTIM2S,"int ttLoadTIM2S(unsigned char *filenameP, unsigned int *tbpP, unsigned int *cbpP, ttTIM2_INFO *infoP)"
+0x001079B8,1044,libtim2.c,,ttMakeTIM2Env,"void ttMakeTIM2Env(ttTIM2_INFO *infoP, ttTIM2_ENV *envP)"
+0x00107DD0,120,libtim2.c,,ttMakeTIM2TexEnv,"void ttMakeTIM2TexEnv(ttTIM2_INFO *infoP, sceGsTexEnv *envP)"
+0x00107E48,312,libtim2.c,,ttMakeTIM2MinEnv,"void ttMakeTIM2MinEnv(ttTIM2_INFO *infoP, ttTIM2_MIN_ENV *envP)"
+0x00107F80,1200,libtim2.c,,ttDumpTIM2PictureHeader,void ttDumpTIM2PictureHeader(TIM2_PICTUREHEADER *phP)
+0x00108430,296,libtim2.c,,ttDumpTIM2FileHeader,void ttDumpTIM2FileHeader(TIM2_FILEHEADER *fhP)
+0x00108558,56,libot.c,static,ttGetCurrentTopOT,unsigned int *ttGetCurrentTopOT(ttOT *otP)
+0x00108590,212,libot.c,,ttSwapOT,void ttSwapOT(ttOT *otP)
+0x00108668,116,libot.c,,ttSwapOTZ,void ttSwapOTZ(ttOTZ *otzP)
+0x001086E0,584,libot.c,,ttSortOTbyOTZ,"void ttSortOTbyOTZ(ttOT *otP, ttOTZ *otzP)"
+0x00108928,192,libot.c,,ttInitOT,"void ttInitOT(ttOT *otP, u_long128 *buffP, unsigned int size)"
+0x001089E8,96,libot.c,,ttInitOTZ,"void ttInitOTZ(ttOTZ *otzP, unsigned int *buffP, unsigned int size)"
+0x00108A48,200,libot.c,,ttSendOT_VIF1,"void ttSendOT_VIF1(ttOT *otP, int isSync)"
+0x00108B10,260,libot.c,,ttAdd2OT,"void ttAdd2OT(ttOT *otP, unsigned int *sourceP, unsigned int size)"
+0x00108C18,112,libot.c,,ttAdd2OTZ,"void ttAdd2OTZ(ttOTZ *otzP, unsigned int z, int cnt)"
+0x00108C88,256,libot.c,,ttAdd2OT_Direct,"void ttAdd2OT_Direct(ttOT *otP, unsigned int *sourceP, unsigned int size)"
+0x00108D88,256,libot.c,,ttAdd2OT_DirectHL,"void ttAdd2OT_DirectHL(ttOT *otP, unsigned int *sourceP, unsigned int size)"
+0x00108E88,240,libetc.c,,ttTIM2Add2OT,"void ttTIM2Add2OT(ttOT *otP, ttTIM2_TRANS_INFO *infoP, int isFlush)"
+0x00108F78,788,libetc.c,,ttDBTexBind,"void ttDBTexBind(u_long128 *dbP, ttTIM2_INFO *texInfoP)"
+0x00109A88,336,ascii.c,,initFont,"int initFont(unsigned int *bp, FONT *font, ttTIM2_INFO *info, FONTMAP *map, unsigned char *cols, int sc, int ec, int px, int py, int fx, int fy, int z)"
+0x00109BD8,64,ascii.c,,locate,"void locate(int x, int y)"
+0x00109C18,48,ascii.c,,color,void color(int col)
+0x00109C48,36,ascii.c,,initAscii,void initAscii(void)
+0x00109C70,928,ascii.c,,pstr,void pstr(unsigned char *s)
+0x0010A010,220,ascii.c,,calcFontStrlen,int calcFontStrlen(unsigned char *s)
+0x0010A0F0,380,ascii.c,,pstrD,int pstrD(ttOT *otP)
+0x0010A270,96,ascii.c,,pstrZ,"void pstrZ(unsigned char *s, int z)"
+0x0010A2D0,96,ascii.c,,useFont,FONT *useFont(FONT *font)
+0x0010A330,80,pad.c,,initPadmap,void initPadmap(void)
+0x0010A380,232,pad.c,,setPadmap,void setPadmap(int side)
+0x0010A468,232,pad.c,,setDefaultPadmap,void setDefaultPadmap(int side)
+0x0010A550,44,pad.c,,initServePad,void initServePad(void)
+0x0010A580,236,pad.c,,servePad,void servePad(void)
+0x0010A670,64,pad.c,,initSavePad,void initSavePad(unsigned int addr)
+0x0010A6B0,92,pad.c,,savePad,void savePad(void)
+0x0010A710,48,pad.c,,exitSavePad,void exitSavePad(void)
+0x0010A740,68,pad.c,,initLoadPad,void initLoadPad(unsigned int addr)
+0x0010A788,136,pad.c,,loadPad,void loadPad(void)
+0x0010A810,56,pad.c,,setServePad,"void setServePad(int request, unsigned int addr)"
+0x0010A848,116,pad.c,,initSlavePad,void initSlavePad(void)
+0x0010A8C0,224,pad.c,,slavePad,void slavePad(void)
+0x0010A9A0,92,pad.c,,setSlavePad,"void setSlavePad(int id, int rawData)"
+0x0010AA00,268,pad.c,,checkPadConnection,void checkPadConnection(void)
+0x0010AB10,84,trans.c,,initRomCtrl,"int initRomCtrl(RomFile *rf, RomCtrl **rc)"
+0x0010AB68,224,trans.c,,initRomCtrl0,"int initRomCtrl0(RomCtrl **rc, int num)"
+0x0010AC48,88,trans.c,,freeRomCtrl,"void freeRomCtrl(RomFile *rf, RomCtrl **rc)"
+0x0010ACA0,208,trans.c,,freeRomCtrl0,"void freeRomCtrl0(RomFile *rf, RomCtrl **rc, int num)"
+0x0010AD70,236,trans.c,,loadRomFile,"int loadRomFile(RomFile *rf, unsigned int *baseP, RomCtrl *rc)"
+0x0010AE60,124,trans.c,,loadRomFile1,"int loadRomFile1(RomFile *rf, int id, unsigned int *baseP, RomCtrl *rc)"
+0x0010AEE0,924,trans.c,,loadRomFile0,"int loadRomFile0(RomFile *rf, int id, unsigned int *baseP, RomCtrl *rc)"
+0x0010B280,164,trans.c,,loadTim2,"int loadTim2(char *fileName, unsigned int *baseP, ttTIM2_INFO **info)"
+0x0010B328,152,trans.c,,loadTim2Kept,"unsigned int loadTim2Kept(char *fileName, unsigned int *baseP, ttTIM2_INFO **info)"
+0x0010B3C0,216,trans.c,,loadTim20,"void loadTim20(u_long128 *dataP, unsigned int *baseP, ttTIM2_INFO *info)"
+0x0010B498,136,trans.c,,freeRomFile,int freeRomFile(RomFile *rf)
+0x0010B520,32,trans.c,,transRetryFunc,void transRetryFunc(void)
+0x0010B540,108,mother.c,,dummyTask,void dummyTask(void)
+0x0010B5B0,988,mother.c,,motherTask,void motherTask(void)
+0x0010B990,1092,mother.c,,resolutionTask,void resolutionTask(void)
+0x0010BDD8,864,mother.c,,meterTask,void meterTask(void)
+0x0010C138,1804,mother.c,,pauseTask,void pauseTask(void)
+0x0010C848,464,mother.c,,pauseTask2,void pauseTask2(void)
+0x0010CA18,80,mother.c,,frameDump,void frameDump(void)
+0x0010CA68,80,mother.c,,frameDumpFull,void frameDumpFull(void)
+0x0010CAB8,1052,mother.c,,pauseMenu,void pauseMenu(void)
+0x0010CED8,72,mother.c,,resetGame,void resetGame(void)
+0x0010CF20,44,mother.c,,exitGame,void exitGame(void)
+0x0010CF50,120,mother.c,,roundClear,void roundClear(void)
+0x0010CFC8,44,mother.c,,toggleStatusDisplay,void toggleStatusDisplay(void)
+0x0010CFF8,44,mother.c,,toggleMenuDisp,void toggleMenuDisp(void)
+0x0010D028,44,mother.c,,togglePauseShade,void togglePauseShade(void)
+0x0010D058,184,mother.c,,fileChecker,void fileChecker(void)
+0x0010D110,8480,mother.c,,fc,void fc(void)
+0x0010F230,1792,mother.c,,soundTest,void soundTest(void)
+0x0010F930,1396,mother.c,,seTest,void seTest(void)
+0x0010FEA8,1816,mother.c,,cvTest,void cvTest(void)
+0x001105C0,1288,mother.c,,actTest,void actTest(void)
+0x00110AC8,3068,mother.c,,bootCD,void bootCD(void)
+0x001116C8,284,mother.c,static,filechop,"int filechop(char *fn, char *dp, int dpsize)"
+0x001117E8,784,mother.c,,dispSmallTitle,void dispSmallTitle(void)
+0x00111AF8,80,mother.c,,setDefaultGameConfig,void setDefaultGameConfig(GameConfig *gc)
+0x00111B48,72,mother.c,,affectGameConfig,void affectGameConfig(GameConfig *gc)
+0x00111B90,172,mother.c,,affectSoundGameConfig,"void affectSoundGameConfig(GameConfig *gc, int mode)"
+0x00111C40,196,mother.c,,affectVibrateGameConfig,void affectVibrateGameConfig(GameConfig *gc)
+0x00111D08,3628,mother.c,,pauseByDisconnectTask,void pauseByDisconnectTask(void)
+0x00112B38,1924,main.c,,main,int main(void)
+0x001132C0,112,main.c,,ttMesBroken,void ttMesBroken(void)
+0x00113330,136,main.c,,ttMesMemShortage,void ttMesMemShortage(int size)
+0x001133B8,124,main.c,static,vsyncCallBackSignalSema,int vsyncCallBackSignalSema(int param)
+0x00113438,36,display.c,,setTexEnv,void setTexEnv(sceGsTexEnv *texEnvP)
+0x00113460,976,display.c,,setDefaultEnv,int setDefaultEnv(ttOT *otP)
+0x00113830,80,display.c,,ttChangeLightColor,"void ttChangeLightColor(float r, float g, float b)"
+0x00113880,1208,display.c,,initBasicEnv,void initBasicEnv(void)
+0x00113D38,192,display.c,,setCameraVector,"void setCameraVector(float *pos, float *dir, float *ydir)"
+0x00113DF8,400,display.c,,setCameraView,"void setCameraView(float *pos, float *lpos)"
+0x00113F88,380,display.c,,setCameraAngle,"void setCameraAngle(float *pos, float *angle)"
+0x00114108,128,display.c,,changeResolution,void changeResolution(int mode)
+0x00114188,92,display.c,,setSemiTrans,"int setSemiTrans(ttOT *otP, SEMI_TRANS_ENV *env, int mode)"
+0x001141E8,600,display.c,,setSemiTrans0,"int setSemiTrans0(ttOT *otP, SEMI_TRANS_ENV *env, int mode, int a)"
+0x00114440,572,display.c,,setPluralClut,"int setPluralClut(ttOT *otP, PLURAL *plu, int sbp, int dbp, int col)"
+0x00114680,468,display.c,,setScissor,"int setScissor(ttOT *otP, OneScissor *sci, int x0, int y0, int x1, int y1)"
+0x00114858,324,display.c,,setTest,"int setTest(ttOT *otP, OneTest *tst, unsigned int mode)"
+0x001149A0,660,display.c,,ttLoadImage,"int ttLoadImage(ttOT *ot, sceGsLoadImage *p, void *tp, int tSize, int dbp, int dbw, int dpsm, int dsax, int dsay, int rrw, int rrh)"
+0x00114C38,676,display.c,,adjustScissor,"unsigned short *adjustScissor(unsigned short x0, unsigned short x1, unsigned short y0, unsigned short y1)"
+0x00114EE0,52,game.c,static,ranking1,void ranking1(void)
+0x00114F18,52,game.c,static,ranking2,void ranking2(void)
+0x00114F50,292,game.c,,game,void game(void)
+0x00115078,512,game.c,,dispAccLogo,void dispAccLogo(void)
+0x00115278,512,game.c,,dispLegal,void dispLegal(void)
+0x00115478,7468,play.c,,play,void play(void)
+0x001171A8,264,play.c,,playDemo1,void playDemo1(void)
+0x001172B0,276,play.c,,playDemo2,void playDemo2(void)
+0x001173C8,1764,play.c,static,playDemo0,"void playDemo0(int demoCount, int demoTime)"
+0x00117AB0,1868,play.c,,titibu,void titibu(void)
+0x00118200,6308,play.c,static,modeSelectTest,void modeSelectTest(GameStatus *gs)
+0x00119AA8,140,play.c,static,gameover0,void gameover0(void)
+0x00119B38,164,play.c,static,initPlayFirst,void initPlayFirst(GameStatus *gs)
+0x00119BE0,668,play.c,static,initPlayFirst2,void initPlayFirst2(GameStatus *gs)
+0x00119E80,64,play.c,static,initStageFirst,void initStageFirst(GameStatus *gs)
+0x00119EC0,140,play.c,static,initStageFirst2,void initStageFirst2(GameStatus *gs)
+0x00119F50,56,play.c,static,initRoundFirst,void initRoundFirst(GameStatus *gs)
+0x00119F88,1244,play.c,static,initRoundFirst2,void initRoundFirst2(GameStatus *gs)
+0x0011A468,560,play.c,static,updateRound,void updateRound(GameStatus *gs)
+0x0011A698,120,play.c,static,checkStageExit,int checkStageExit(GameStatus *gs)
+0x0011A710,152,play.c,static,updateStage,void updateStage(GameStatus *gs)
+0x0011A7A8,88,play.c,static,checkPlayExit,int checkPlayExit(GameStatus *gs)
+0x0011A800,84,play.c,static,updatePlay,void updatePlay(GameStatus *gs)
+0x0011A858,1164,play.c,static,playRoundCommon,void playRoundCommon(GameStatus *gs)
+0x0011ACE8,208,play.c,static,setGameStatus,"void setGameStatus(GameStatus *gs, u_char *mapdata)"
+0x0011ADB8,3856,play.c,static,continueTask,void continueTask(void)
+0x0011BCC8,52,play.c,,dispContinueShade0,void dispContinueShade0(void)
+0x0011BD00,232,play.c,,dispContinueShade,void dispContinueShade(ContinueShade *cs)
+0x0011BDE8,448,play.c,static,dispRound,void dispRound(GameStatus *gs)
+0x0011BFA8,744,play.c,,setLoadCharSE,"void setLoadCharSE(int *type, int plk1, int plk2, int s, RomCtrl **rc, int *r_code)"
+0x0011C290,368,play.c,,loadCharSE,"void loadCharSE(int *type, int s, RomCtrl **rc, int *r_code)"
+0x0011C400,252,play.c,,freeCharSE,"void freeCharSE(int *type, RomCtrl **rc, int *r_code)"
+0x0011C500,332,play.c,,loadBgm,"void loadBgm(int type, int s)"
+0x0011C650,152,play.c,,freeBgm,void freeBgm(int type)
+0x0011C6E8,60,play.c,,startBgmSecond,void startBgmSecond(int type)
+0x0011C728,60,play.c,,startBgm,void startBgm(int type)
+0x0011C768,60,play.c,,startBgmInGame,void startBgmInGame(int type)
+0x0011C7A8,96,play.c,static,startBgm0,"void startBgm0(int type, int s)"
+0x0011C808,68,play.c,,stopBgm,void stopBgm(int type)
+0x0011C850,56,play.c,,pauseBgm,void pauseBgm(void)
+0x0011C888,56,play.c,,restartBgm,void restartBgm(void)
+0x0011C8C0,76,play.c,,hurryupBgm,void hurryupBgm(void)
+0x0011C910,64,play.c,,hurrydownBgm,void hurrydownBgm(void)
+0x0011C950,48,play.c,,initKrand,void initKrand(short newSeed)
+0x0011C980,112,play.c,,krand,short krand(void)
+0x0011C9F0,56,play.c,,playDelayFunc,void playDelayFunc(void)
+0x0011CA28,40,play.c,,nowLoading,void nowLoading(void)
+0x0011CA50,1260,play.c,,nowLoadingTask,void nowLoadingTask(int param)
+0x0011CF40,340,play.c,static,calcBgmKind,"void calcBgmKind(int *code, int exc)"
+0x0011D098,144,play.c,static,initControlBgmTempo,void initControlBgmTempo(void)
+0x0011D128,376,play.c,static,controlBgmTempo,void controlBgmTempo(void)
+0x0011D2A0,252,play.c,static,initTaisenResult,void initTaisenResult(void)
+0x0011D3A0,368,play.c,static,setTaisenResult,void setTaisenResult(void)
+0x0011D510,40,play.c,static,initCheckSoftReset,void initCheckSoftReset(void)
+0x0011D538,204,play.c,static,checkSoftReset,void checkSoftReset(void)
+0x0011D608,32,bubble.c,,dummy,void dummy(void)
+0x0011D628,5424,bubble.c,,initBubbleWork,"void initBubbleWork(BUBBLEWORK *bw, FIELD *field, int type, u_char *mapdata)"
+0x0011EB58,60,bubble.c,,freeBubbleWork,void freeBubbleWork(BUBBLEWORK *bw)
+0x0011EB98,1560,bubble.c,,goBubbleWork,void goBubbleWork(BUBBLEWORK *bw)
+0x0011F1B0,2236,bubble.c,,dispBubbleWork,void dispBubbleWork(BUBBLEWORK *bw)
+0x0011FA70,468,bubble.c,,initBubble,"void initBubble(BUBBLE *bp, FIELD *field, int xp, int yp, int type)"
+0x0011FC48,152,bubble.c,,initMBubbleWork,"void initMBubbleWork(MBUBBLEWORK *mbw, FIELD *field)"
+0x0011FCE0,56,bubble.c,,initMBubble,void initMBubble(MBUBBLE *mb)
+0x0011FD18,2872,bubble.c,,goMBubbleWork,void goMBubbleWork(MBUBBLEWORK *mbw)
+0x00120850,136,bubble.c,,disposeActiveMBubble,void disposeActiveMBubble(MBUBBLEWORK *mbw)
+0x001208D8,3348,bubble.c,,dispMBubbleWork,void dispMBubbleWork(MBUBBLEWORK *mbw)
+0x001215F0,164,bubble.c,,checkBubbleWork,"void checkBubbleWork(FIELD *field, MBUBBLEWORK *mbw, BUBBLEWORK *bw)"
+0x00121698,6528,bubble.c,,checkBubbleWork0,"HITINFO *checkBubbleWork0(FIELD *field, MBUBBLE *mb, BUBBLEWORK *bw, unsigned int fg)"
+0x00123018,7288,bubble.c,,checkBubbleToSolid,"void checkBubbleToSolid(MBUBBLE *mb, SOLIDWORK *sw, HITINFO *hi, int *hq, int noef)"
+0x00124C90,4244,bubble.c,,checkBubbleToBubble,"void checkBubbleToBubble(MBUBBLE *mb, BUBBLEWORK *bw, HITINFO *hi, int *hq)"
+0x00125D28,400,bubble.c,,checkBubbleFirst,"void checkBubbleFirst(MBUBBLE *mb, HITINFO *hi, int *hq)"
+0x00125EB8,44,bubble.c,,initBubbleChain,void initBubbleChain(FIELD *field)
+0x00125EE8,420,bubble.c,,checkBubble,"void checkBubble(FIELD *field, BUBBLEWORK *bw)"
+0x00126090,4076,bubble.c,,checkBubbleChain,"void checkBubbleChain(FIELD *field, BUBBLEWORK *bw)"
+0x00127080,4124,bubble.c,,checkBubbleRainbow,"void checkBubbleRainbow(FIELD *field, BUBBLEWORK *bw, int mode)"
+0x001280A0,2872,bubble.c,,checkChainReaction,"int checkChainReaction(FIELD *field, MBUBBLEWORK *mbw)"
+0x00128BD8,292,bubble.c,,checkBubbleSurface,"int checkBubbleSurface(FIELD *field, BUBBLEWORK *bw)"
+0x00128D00,268,bubble.c,,checkBubbleKind,int checkBubbleKind(BUBBLEWORK *bw)
+0x00128E10,3284,bubble.c,,checkBubbleSolid,"void checkBubbleSolid(FIELD *field, BUBBLEWORK *bw)"
+0x00129AE8,4912,bubble.c,,checkBubbleLarge,"int checkBubbleLarge(FIELD *field, BUBBLEWORK *bw, int x, int y)"
+0x0012AE18,728,bubble.c,,workLargeBubble,"void workLargeBubble(FIELD *field, BUBBLEWORK *bw, int id)"
+0x0012B0F0,4668,bubble.c,,checkBubbleStar,"int checkBubbleStar(FIELD *field, BUBBLEWORK *bw, int x, int y)"
+0x0012C330,1500,bubble.c,,checkBubbleChain0,"int checkBubbleChain0(FIELD *field, BUBBLEWORK *bw, int x, int y, int type)"
+0x0012C910,1092,bubble.c,,checkSolidChain0,"void checkSolidChain0(FIELD *field, BUBBLEWORK *bw, int x, int y, int fakeFg)"
+0x0012CD58,1628,bubble.c,,checkBubbleEmpty0,"void checkBubbleEmpty0(FIELD *field, BUBBLEWORK *bw, int x, int y, int *result)"
+0x0012D3B8,232,bubble.c,,checkChainReactionSub,"int checkChainReactionSub(FIELD *field, BUBBLEWORK *bw, CCRWORK *cw)"
+0x0012D4A0,1656,bubble.c,,checkChainReactionSub0,"void checkChainReactionSub0(FIELD *field, BUBBLEWORK *bw, int x, int y, int *result_q, CCRWORK *cw)"
+0x0012DB18,1400,bubble.c,,checkChainReactionSub1,"int checkChainReactionSub1(FIELD *field, BUBBLEWORK *bw, int x, int y, int type, CCRWORK *cw)"
+0x0012E090,1652,bubble.c,,calcAroundEmptyID,"int calcAroundEmptyID(FIELD *field, BUBBLEWORK *bw, int x, int y)"
+0x0012E708,1296,bubble.c,,checkSolidAlone,"int checkSolidAlone(FIELD *field, BUBBLEWORK *bw, int x, int y)"
+0x0012EC18,1000,bubble.c,,checkSolidAlone0,"void checkSolidAlone0(FIELD *field, BUBBLEWORK *bw, int x, int y)"
+0x0012F000,3028,bubble.c,,checkBubbleShotStar,"void checkBubbleShotStar(FIELD *field, BUBBLEWORK *bw)"
+0x0012FBD8,168,bubble.c,,newShotMBubble,"void newShotMBubble(FIELD *field, int type, int xp, int yp, int deg)"
+0x0012FC80,196,bubble.c,,newShotMBubble0,"void newShotMBubble0(FIELD *field, MBUBBLE *mb, int type, int xp, int yp, int deg)"
+0x0012FD48,124,bubble.c,,newFallMBubble,"void newFallMBubble(FIELD *field, BUBBLE *bp, int gap)"
+0x0012FDC8,304,bubble.c,,newFallMBubble0,"void newFallMBubble0(FIELD *field, MBUBBLE *mb, BUBBLE *bp, int gap)"
+0x0012FEF8,116,bubble.c,,newMirageMBubble,"void newMirageMBubble(FIELD *field, BUBBLE *bp)"
+0x0012FF70,172,bubble.c,,newMirageMBubble0,"void newMirageMBubble0(FIELD *field, MBUBBLE *mb, BUBBLE *bp)"
+0x00130020,116,bubble.c,,newREraseMBubble,"void newREraseMBubble(FIELD *field, BUBBLE *bp)"
+0x00130098,172,bubble.c,,newREraseMBubble0,"void newREraseMBubble0(FIELD *field, MBUBBLE *mb, BUBBLE *bp)"
+0x00130148,132,bubble.c,,newExplMBubble,"void newExplMBubble(FIELD *field, int type, int xp, int yp)"
+0x001301D0,188,bubble.c,,newExplMBubble0,"void newExplMBubble0(FIELD *field, MBUBBLE *mb, int type, int xp, int yp)"
+0x00130290,132,bubble.c,,newCdeathMBubble,"void newCdeathMBubble(FIELD *field, int xp, int yp, int bcid)"
+0x00130318,136,bubble.c,,newCdeathMBubble0,"void newCdeathMBubble0(FIELD *field, MBUBBLE *mb, int xp, int yp, int bcid)"
+0x001303A0,124,bubble.c,,newAttackMBubble,"void newAttackMBubble(FIELD *field, int x, int type)"
+0x00130420,316,bubble.c,,newAttackMBubble0,"void newAttackMBubble0(FIELD *field, MBUBBLE *mb, int x, int type)"
+0x00130560,116,bubble.c,,newTearMBubble,"void newTearMBubble(FIELD *field, BUBBLE *bp)"
+0x001305D8,188,bubble.c,,newTearMBubble0,"void newTearMBubble0(FIELD *field, MBUBBLE *mb, BUBBLE *bp)"
+0x00130698,152,bubble.c,,allocMBubble,MBUBBLE *allocMBubble(MBUBBLEWORK *mbw)
+0x00130730,104,bubble.c,,dispOneBubble,"void dispOneBubble(BUBBLE *bp, FIELD *field, int xp, int yp, int zp)"
+0x00130798,104,bubble.c,,dispOneBubbleInNow,"void dispOneBubbleInNow(BUBBLE *bp, FIELD *field, int xp, int yp, int zp)"
+0x00130800,572,bubble.c,,dispOneBubbleWithLaser,"void dispOneBubbleWithLaser(BUBBLE *bp, FIELD *field, int xp, int yp, int zp, int deg, int zp2)"
+0x00130A40,2092,bubble.c,,dispOneBubble0,"void dispOneBubble0(BUBBLE *bp, FIELD *field, int xp, int yp, int zp, ttOT *otP, int alpha, int nowfg)"
+0x00131270,1500,bubble.c,,dispOneReflectBlock,"void dispOneReflectBlock(BUBBLE *bp, FIELD *field, int xp, int yp, int zp)"
+0x00131850,2356,bubble.c,,dispOneDumper,"void dispOneDumper(BUBBLE *bp, FIELD *field, int xp, int yp, int zp)"
+0x00132188,4252,bubble.c,,dispOneBigBubble,"void dispOneBigBubble(BUBBLE *bp, FIELD *field, int xp, int yp, int zp)"
+0x00133228,820,bubble.c,,dispSitenMouth,"void dispSitenMouth(BUBBLE *bp, struct FIELD *field, int xp, int yp, int zp)"
+0x00133560,408,bubble.c,,findNearEmptyBubble,"BUBBLE *findNearEmptyBubble(FIELD *field, BUBBLEWORK *bw, int xp, int yp, int *x, int *y)"
+0x001336F8,1584,bubble.c,,findNearEmptyBubble2,"BUBBLE *findNearEmptyBubble2(FIELD *field, BUBBLEWORK *bw, int xp, int yp, int fx, int fy, int *x, int *y)"
+0x00133D28,1004,bubble.c,,findNearEmptyBubbleSub,"int findNearEmptyBubbleSub(FIELD *field, BUBBLEWORK *bw, int x, int y, int *tx, int *ty, int dir)"
+0x00134118,344,bubble.c,,loadBubbleRom,"void loadBubbleRom(RomCtrl **rc, int ballSet)"
+0x00134270,176,bubble.c,,freeBubbleRom,"void freeBubbleRom(RomCtrl **rc, int ballSet)"
+0x00134320,76,bubble.c,,brand,int brand(int d)
+0x00134370,300,bubble.c,,brand2,"int brand2(int d, int df)"
+0x001344A0,148,bubble.c,,bcount,int bcount(int d)
+0x00134538,1324,bubble.c,,fallBubbleWork,"int fallBubbleWork(BUBBLEWORK *bw, unsigned char *s)"
+0x00134A68,428,bubble.c,,checkBottom,int checkBottom(BUBBLEWORK *bw)
+0x00134C18,340,bubble.c,,tearReflectBlockAtBottom,void tearReflectBlockAtBottom(BUBBLEWORK *bw)
+0x00134D70,324,bubble.c,,grayBubbleWork,"int grayBubbleWork(BUBBLEWORK *bw, int sy, int ey)"
+0x00134EB8,276,bubble.c,,checkBottomBubbleLine,int checkBottomBubbleLine(BUBBLEWORK *bw)
+0x00134FD0,188,bubble.c,,checkClearBubble,int checkClearBubble(BUBBLEWORK *bw)
+0x00135090,132,bubble.c,,calcFallScore,int calcFallScore(int num)
+0x00135118,244,bubble.c,,fallBubble,"int fallBubble(FIELD *field, BUBBLE *bp, int timing)"
+0x00135210,892,bubble.c,,registReflectHit,void registReflectHit(BUBBLEWORK *bw)
+0x00135590,700,bubble.c,,registDumperHit,void registDumperHit(BUBBLEWORK *bw)
+0x00135850,464,bubble.c,,putbw,void putbw(BUBBLEWORK *bw)
+0x00135A20,156,bubble.c,,releaseWaitingBubbles,void releaseWaitingBubbles(MBUBBLEWORK *mbw)
+0x00135AC0,1020,bubble.c,,getBubbleStatus,"char *getBubbleStatus(FIELD *field, BUBBLEWORK *bw, int x, int y)"
+0x00135EC0,500,bubble.c,,dispAttackEffect,"void dispAttackEffect(BUBBLE *bp, FIELD *field, int xp, int yp, int zp)"
+0x001360B8,80,bubble.c,static,cpb,"void cpb(BUBBLE *tbp, BUBBLE *fbp, int mode)"
+0x00136108,1596,player.c,,initPlayer,"void initPlayer(PL *pl, FIELD *field, int side, u_char *mapdata, int waitFg)"
+0x00136748,60,player.c,,freePlayer,void freePlayer(PL *pl)
+0x00136788,2524,player.c,,goPlayer,void goPlayer(PL *pl)
+0x00137168,3084,player.c,static,goPlayerBase,void goPlayerBase(PL *pl)
+0x00137D78,48356,player.c,,dispPlayer,void dispPlayer(PL *pl)
+0x00143A60,868,player.c,static,calcPlayerPos,void calcPlayerPos(PL *pl)
+0x00143DC8,396,player.c,static,setPlAnim,"void setPlAnim(PL *pl, int who, int type)"
+0x00143F58,608,player.c,static,reqPlAnim,"void reqPlAnim(PL *pl, int who, int type)"
+0x001441B8,3516,player.c,,dispPointer,void dispPointer(PL *pl)
+0x00144F78,1176,player.c,static,calcLastTickClock,void calcLastTickClock(PL *pl)
+0x00145410,76,player.c,,initNextBubbleCome,void initNextBubbleCome(PL *pl)
+0x00145460,228,player.c,,checkNextBubbleCome,int checkNextBubbleCome(PL *pl)
+0x00145548,1024,player.c,,dispPlayerMirage,"void dispPlayerMirage(PL *pl, PLMIRAGE *mi)"
+0x00145948,148,player.c,,getPlayerMirage,"int getPlayerMirage(PL *pl, PLMIRAGE *mi)"
+0x001459E0,352,player.c,,setPlayerMirage,"void setPlayerMirage(PLMIRAGE *mi, ttKSPRITE *spr, int rom, int xp, int yp, int inv, int alphaSpeed)"
+0x00145B40,380,player.c,,calcNextBubble,"int calcNextBubble(PL *pl, u_char *mapdata, int count)"
+0x00145CC0,484,player.c,,dispPlayerStage,void dispPlayerStage(PL *pl)
+0x00145EA8,196,player.c,,disposeNowBubble,void disposeNowBubble(PL *pl)
+0x00145F70,48,player.c,,approveNowBubble,void approveNowBubble(PL *pl)
+0x00145FA0,388,player.c,,dispScore,void dispScore(PL *pl)
+0x00146128,108,player.c,,addScore,"void addScore(PL *pl, int score)"
+0x00146198,1556,player.c,,dispDamage,void dispDamage(PL *pl)
+0x001467B0,664,player.c,,addDamage,"void addDamage(PL *pl, int damage)"
+0x00146A48,64,player.c,,winPlayer,void winPlayer(PL *pl)
+0x00146A88,64,player.c,,losePlayer,void losePlayer(PL *pl)
+0x00146AC8,224,player.c,,attackPlayerAction,"void attackPlayerAction(PL *pl, int damage)"
+0x00146BA8,208,player.c,,addFallScore,"void addFallScore(PL *pl, int num, int circumstance)"
+0x00146C78,1636,player.c,,dispShotLeftTime,void dispShotLeftTime(PL *pl)
+0x001472E0,276,player.c,,setPlBaseMove,"void setPlBaseMove(PL *pl, int count)"
+0x001473F8,1364,player.c,,dispPlDir,void dispPlDir(PL *pl)
+0x00147950,128,player.c,static,ipow,"int ipow(int base, int d)"
+0x001479D0,96,player.c,static,transPlTex,"int transPlTex(ttOT *otP, PL *pl, int code, ttTIM2_INFO *info, sceGsLoadImage *li)"
+0x00147A30,1460,player.c,static,transPlTex0,"int transPlTex0(ttOT *otP, PL *pl, int code, ttTIM2_INFO *info, sceGsLoadImage *li, int mode, unsigned int *cb)"
+0x00147FE8,616,player.c,static,defaultAnimation,"void defaultAnimation(PL *pl, PLDISP *pld, PlayerDetailTbl *ptbl, int i)"
+0x00148250,108,player.c,static,initHeartWork,void initHeartWork(PLHEART *h)
+0x001482C0,1548,player.c,static,goHeartWork,"void goHeartWork(PL *pl, PLHEART *h)"
+0x001488D0,268,player.c,static,setHeartWork,"void setHeartWork(PL *pl, PLHEART *h, int xp, int yp, int sp, int sz, int r, int dr, int life)"
+0x001489E0,144,player.c,static,getEmptyHeartWork,PLHEART *getEmptyHeartWork(PLHEART *h)
+0x00148A70,564,player.c,static,initKatzeDeath,"void initKatzeDeath(PLHEART *h, int xp, int yp, int inv)"
+0x00148CA8,864,player.c,static,goKatzeDeath,"void goKatzeDeath(PL *pl, PLHEART *h, int prims, int zp, int inv)"
+0x00149008,108,player.c,,initConfetti,void initConfetti(PLHEART *h)
+0x00149078,2348,player.c,,goConfetti,"void goConfetti(PL *pl, PLHEART *h, int z)"
+0x001499A8,404,player.c,,setConfetti,"void setConfetti(PL *pl, PLHEART *h, int xp, int yp, int xsp, int ysp, int ground)"
+0x00149B40,144,player.c,static,getEmptyConfetti,PLHEART *getEmptyConfetti(PLHEART *h)
+0x00149BD0,544,player.c,static,controlStayClock,void controlStayClock(PL *pl)
+0x00149DF0,9916,player.c,static,plAppearTask,void plAppearTask(int param)
+0x0014C4B0,148,player.c,static,appearSubSpr,"void appearSubSpr(PL *pl, PLDISP *pld, PlayerAnmDt *ap, ttOT *otP, ttKSPRITE *spr, ttTIM2_INFO *info, ttTIM2_ENV *env, sceGsLoadImage *li, int x, int y, int zo, int noxinv)"
+0x0014C548,632,player.c,static,appearSubSprI,"void appearSubSprI(PL *pl, PLDISP *pld, PlayerAnmDt *ap, ttOT *otP, ttKSPRITE *spr, ttTIM2_INFO *info, ttTIM2_ENV *env, sceGsLoadImage *li, int x, int y, int zo, int inv, int noxinv)"
+0x0014C7C0,312,player.c,,initPlayerRomCtrl,void initPlayerRomCtrl(int *bp)
+0x0014C8F8,720,player.c,,newPlayerRomCtrl,int newPlayerRomCtrl(int type)
+0x0014CBC8,120,player.c,,freePlayerRomCtrl,void freePlayerRomCtrl(int i)
+0x0014CC40,384,player.c,static,setAttackSE,"void setAttackSE(PL *pl, int code)"
+0x0014CDC0,884,field.c,,initField,"void initField(int id, FIELD *field, int mode, int type, int side, u_char *mapdata, int frameeSet)"
+0x0014D138,388,field.c,,goField,void goField(FIELD *field)
+0x0014D2C0,5660,field.c,,manageField,void manageField(FIELD *field)
+0x0014E8E0,64,field.c,,freeField,void freeField(FIELD *field)
+0x0014E920,1412,field.c,,registFieldHit,void registFieldHit(FIELD *field)
+0x0014EEA8,1720,field.c,static,dispFieldShade,void dispFieldShade(FIELD *field)
+0x0014F560,100,field.c,,getFieldCondition,int getFieldCondition(FIELD *field)
+0x0014F5C8,552,field.c,,setFieldShadeMask,"void setFieldShadeMask(ttOT *otP, ttOTZ *otzP, int mask, int pre, int id)"
+0x0014F7F0,44,solid.c,,initSolidWork,void initSolidWork(SOLIDWORK *sw)
+0x0014F820,100,solid.c,,registSolid,"void registSolid(SOLIDWORK *sw, int type, int lim, int min, int max)"
+0x0014F888,232,solid.c,,registSolid0,"void registSolid0(SOLIDWORK *sw, int type, int lim, int min, int max, int fid, int bid, int rid)"
+0x0014F970,124,framee.c,,initFramee,"void initFramee(FrameControl *fc, FRAMEE *framee, FIELD *field)"
+0x0014F9F0,292,framee.c,,loadFrameeRom,"void loadFrameeRom(FrameControl *fc, int mode, int zone)"
+0x0014FB18,92,framee.c,,freeFrameeRom,void freeFrameeRom(FrameControl *fc)
+0x0014FB78,264,framee.c,,loadHFrameeRom,"void loadHFrameeRom(FrameControl *fc, int htype)"
+0x0014FC80,92,framee.c,,freeHFrameeRom,void freeHFrameeRom(FrameControl *fc)
+0x0014FCE0,80,framee.c,,dispFramee,"void dispFramee(FrameControl *fc, FRAMEE *framee)"
+0x0014FD30,124,framee.c,static,initFrame08,void initFrame08(FRAMEE *framee)
+0x0014FDB0,700,framee.c,static,goFrame08,void goFrame08(FRAMEE *framee)
+0x00150070,124,framee.c,static,initFrame12,void initFrame12(FRAMEE *framee)
+0x001500F0,1276,framee.c,static,goFrame12,void goFrame12(FRAMEE *framee)
+0x001505F0,160,framee.c,static,initFrame13,void initFrame13(FRAMEE *framee)
+0x00150690,1776,framee.c,static,goFrame13,void goFrame13(FRAMEE *framee)
+0x00150D80,128,framee.c,static,initFrame15,void initFrame15(FRAMEE *framee)
+0x00150E00,1428,framee.c,static,goFrame15,void goFrame15(FRAMEE *framee)
+0x00151398,68,framee.c,static,initFrame21,void initFrame21(FRAMEE *framee)
+0x001513E0,1196,framee.c,static,goFrame21,void goFrame21(FRAMEE *framee)
+0x00151890,36,framee.c,static,initFrameCommon,void initFrameCommon(FRAMEE *framee)
+0x001518B8,652,framee.c,static,goFrameCommon,void goFrameCommon(FRAMEE *framee)
+0x00151B48,36,framee.c,static,initHFrameCommon0,void initHFrameCommon0(FRAMEE *framee)
+0x00151B70,592,framee.c,static,goHFrameCommon0,void goHFrameCommon0(FRAMEE *framee)
+0x00151DC0,160,framee.c,static,initHFrameCommon,void initHFrameCommon(FRAMEE *framee)
+0x00151E60,1596,framee.c,static,goHFrameCommon,void goHFrameCommon(FRAMEE *framee)
+0x001524A0,64,framee.c,static,initHFrame00,void initHFrame00(FRAMEE *framee)
+0x001524E0,712,framee.c,static,goHFrame00,void goHFrame00(FRAMEE *framee)
+0x001527A8,56,framee.c,static,initHFrame0x,void initHFrame0x(FRAMEE *framee)
+0x001527E0,56,framee.c,static,goHFrame0x,void goHFrame0x(FRAMEE *framee)
+0x00152818,36,framee.c,static,initVFrameCommon,void initVFrameCommon(FRAMEE *framee)
+0x00152840,612,framee.c,static,goVFrameCommon,void goVFrameCommon(FRAMEE *framee)
+0x00152AA8,132,framee.c,static,initFrameRoll,void initFrameRoll(FRAMEE *framee)
+0x00152B30,2588,framee.c,static,goFrameRoll,void goFrameRoll(FRAMEE *framee)
+0x00153550,1184,framee.c,static,dispDeadLine,void dispDeadLine(FRAMEE *framee)
+0x001539F0,128,framee.c,static,ipow,"int ipow(int base, int d)"
+0x00153A70,1212,framee.c,static,transFrameTex,"int transFrameTex(ttOT *otP, RomCtrl *rc, int code, ttTIM2_INFO *info, sceGsLoadImage *li)"
+0x00153F30,244,framee.c,static,calcUseFrame,int calcUseFrame(void)
+0x00154028,1228,map.c,,getMapData,"u_char *getMapData(int umode, int mode, int submode, int zone, int round)"
+0x001544F8,228,map.c,,getMaxZone,"int getMaxZone(int mode, int submode)"
+0x001545E0,140,map.c,,getMaxRound,"int getMaxRound(int mode, int submode)"
+0x00154670,52,map.c,,calcMapdata_FT,u_char *calcMapdata_FT(u_char *mapdata)
+0x001546A8,364,map.c,,calcMapdata_BDT,u_char *calcMapdata_BDT(u_char *mapdata)
+0x00154818,104,map.c,,calcMapdata_PMDT,u_char *calcMapdata_PMDT(u_char *mapdata)
+0x00154880,156,map.c,,calcMapdata_RDT,u_char *calcMapdata_RDT(u_char *mapdata)
+0x00154920,128,map.c,,calcMapdata_DDT,u_char *calcMapdata_DDT(u_char *mapdata)
+0x001549A0,904,map.c,,calcNextBubbleByMapdata,"int calcNextBubbleByMapdata(u_char *mapdata, int count)"
+0x00154D28,208,gamedisp.c,,initGameDisp,void initGameDisp(void)
+0x00154DF8,88,gamedisp.c,,exitGameDisp,void exitGameDisp(void)
+0x00154E50,392,gamedisp.c,,gameDispTask,void gameDispTask(void)
+0x00154FD8,288,gamedisp.c,,setGameDispStat,"void setGameDispStat(int id, int stat)"
+0x001550F8,36,gamedisp.c,static,initVsBoard,void initVsBoard(GameDisp *gd)
+0x00155120,684,gamedisp.c,static,goVsBoard,void goVsBoard(GameDisp *gd)
+0x001553D0,36,gamedisp.c,static,initVsCount,void initVsCount(GameDisp *gd)
+0x001553F8,11120,gamedisp.c,static,goVsCount,void goVsCount(GameDisp *gd)
+0x00157F68,236,act.c,,initActuatorTask,void initActuatorTask(void)
+0x00158058,156,act.c,,stopAllActuator,void stopAllActuator(int aid)
+0x001580F8,216,act.c,,stopActuatorBySerial,"void stopActuatorBySerial(int aid, unsigned int serial)"
+0x001581D0,216,act.c,,stopActuatorByCom,"void stopActuatorByCom(int aid, unsigned char com)"
+0x001582A8,124,act.c,,setActuatorPauseMode,"void setActuatorPauseMode(int aid, int mode, int level)"
+0x00158328,84,act.c,,getActuatorPauseMode,unsigned int getActuatorPauseMode(int aid)
+0x00158380,124,act.c,,setActuatorMuteMode,"void setActuatorMuteMode(int aid, int mode, int level)"
+0x00158400,84,act.c,,getActuatorMuteMode,unsigned int getActuatorMuteMode(int aid)
+0x00158458,284,act.c,,actuatorTask,void actuatorTask(void)
+0x00158578,1200,act.c,static,goActuatorWave,"void goActuatorWave(ActuatorControl *ac, WaveControl *wc)"
+0x00158A28,288,act.c,static,synthActuatorWave,void synthActuatorWave(ActuatorControl *ac)
+0x00158B48,152,act.c,static,setActuatorWave,void setActuatorWave(ActuatorControl *ac)
+0x00158BE0,96,act.c,,setActuator,"unsigned int setActuator(int aid, unsigned char com)"
+0x00158C40,368,act.c,,setActuatorWithSync,"unsigned int setActuatorWithSync(int aid, unsigned char com, unsigned char *in, unsigned char *out)"
+0x00158DB0,148,act.c,static,findEmptyWave,unsigned int findEmptyWave(WaveControl *wc)
+0x00158E48,308,scc.c,,initSCC,"int initSCC(SCC *scc, SCCTbl *stbl)"
+0x00158F80,488,scc.c,,checkSCC,"int checkSCC(SCC *scc, unsigned int k)"
+0x00159168,60,scc.c,,exitSCC,void exitSCC(SCC *scc)
+0x001591A8,432,sound_fx.c,,se_start,void se_start(void)
+0x00159358,244,sound_fx.c,,se_end,void se_end(void)
+0x00159450,996,sound_fx.c,,se_malloc,"void se_malloc(int no, SOUND_TYPE *snd_p, int (*sa)[6], RomCtrl *rc)"
+0x00159838,76,sound_fx.c,,se_free,void se_free(SOUND_TYPE *snd_p)
+0x00159888,168,sound_fx.c,,se_reverb_kind,"void se_reverb_kind(int core, int kind, int delay, int back)"
+0x00159930,96,sound_fx.c,,se_reverb_depth,"void se_reverb_depth(int core, int left, int right)"
+0x00159990,84,sound_fx.c,,se_reverb_on,void se_reverb_on(int core)
+0x001599E8,84,sound_fx.c,,se_reverb_off,void se_reverb_off(int core)
+0x00159A40,132,sound_fx.c,,se_vol,"void se_vol(int core, int left, int right)"
+0x00159AC8,704,sound_fx.c,,se_on,"int se_on(int core, int no, int reverb, SOUND_TYPE *snd_p, int code)"
+0x00159D88,92,sound_fx.c,,se_off,"void se_off(int core, int voice)"
+0x00159DE8,92,sound_fx.c,,se_off_all,void se_off_all(int core)
+0x00159E48,280,sound_fx.c,,file_read_iop,int file_read_iop(u_char *f_name)
+0x00159F60,432,sound_fx.c,,file_trans_iop,"int file_trans_iop(unsigned int addr, unsigned int size)"
+0x0015A110,240,sound_fx.c,,seq_malloc,"void seq_malloc(int no, SEQ_CONTROL *seq_p, SOUND_TYPE *snd_p, RomCtrl *rc)"
+0x0015A200,88,sound_fx.c,,seq_free,void seq_free(SEQ_CONTROL *seq_p)
+0x0015A258,216,sound_fx.c,,seq_on,"void seq_on(int no, int rept, SeqCtrl *ctrl, SEQ_CONTROL *seq_p)"
+0x0015A330,112,sound_fx.c,,seq_tempo,"void seq_tempo(SeqCtrl *ctrl, int tempo, int time)"
+0x0015A3A0,64,sound_fx.c,,seq_pause,void seq_pause(SeqCtrl *ctrl)
+0x0015A3E0,64,sound_fx.c,,seq_restart,void seq_restart(SeqCtrl *ctrl)
+0x0015A420,228,sound_fx.c,,seq_volume,"void seq_volume(SeqCtrl *ctrl, int volume, int time)"
+0x0015A508,500,sound_fx.c,,sequenceTask,void sequenceTask(int param)
+0x0015A700,108,sound_fx.c,,initSeOnTbl,void initSeOnTbl(void)
+0x0015A770,60,sound_fx.c,,soundMono,void soundMono(void)
+0x0015A7B0,60,sound_fx.c,,soundStereo,void soundStereo(void)
+0x0015A7F0,124,effect.c,,loadEffectRom,"void loadEffectRom(int id, unsigned int *bp)"
+0x0015A870,168,effect.c,,initEffect,void initEffect(void)
+0x0015A918,236,effect.c,,setEffectWork,EFFECT *setEffectWork(int effectNo)
+0x0015AA08,216,effect.c,,startEffect,"EFFECT *startEffect(int effectNo, sXY *pos)"
+0x0015AAE0,340,effect.c,,effectTask,void effectTask(void)
+0x0015AC38,156,effect.c,,effectAllEnd,void effectAllEnd(void)
+0x0015ACD8,56,effect.c,,getEffectZ,int getEffectZ(EFFECT *pEffect)
+0x0015AD10,72,effect.c,,setEffectZ,"int setEffectZ(EFFECT *pEffect, unsigned int z)"
+0x0015AD58,84,effect.c,,offsetEffectZ,"int offsetEffectZ(EFFECT *pEffect, int OffZ)"
+0x0015ADB0,116,effect.c,,offsetEffectPos,"int offsetEffectPos(EFFECT *pEffect, sXY *offSet)"
+0x0015AE28,32,effect.c,,effectTest,void effectTest(void)
+0x0015AE48,216,effect.c,static,CS40,int CS40(int i)
+0x0015AF20,216,effect.c,static,SN40,int SN40(int i)
+0x0015AFF8,1596,effect.c,,initEffExp01,EFFECT *initEffExp01(EFFECT *pThis)
+0x0015B638,4576,effect.c,,effExp01,int effExp01(EFFECT *pThis)
+0x0015C818,128,effect.c,,startShade,"EFFECT *startShade(sXY *pos1, sXY *pos2)"
+0x0015C898,108,effect.c,,initEffShad01,EFFECT *initEffShad01(EFFECT *pThis)
+0x0015C908,316,effect.c,,initEffShad02,"void initEffShad02(EFFECT *pThis, sXY *pos1, sXY *pos2)"
+0x0015CA48,128,effect.c,,setShadCol,"void setShadCol(EFFECT *pEffect, int rgb0)"
+0x0015CAC8,1480,effect.c,,effShad01,int effShad01(EFFECT *pThis)
+0x0015D090,772,effect.c,,initEffDeth01,EFFECT *initEffDeth01(EFFECT *pThis)
+0x0015D398,384,effect.c,,effDeth01,int effDeth01(EFFECT *pThis)
+0x0015D518,608,effect.c,,initEffTenP01,EFFECT *initEffTenP01(EFFECT *pThis)
+0x0015D778,824,effect.c,,effTenP01,int effTenP01(EFFECT *pThis)
+0x0015DAB0,1028,effect.c,,initEffPint01,EFFECT *initEffPint01(EFFECT *pThis)
+0x0015DEB8,816,effect.c,,effPint01,int effPint01(EFFECT *pThis)
+0x0015E1E8,308,effect.c,,initEffBExp01,EFFECT *initEffBExp01(EFFECT *pThis)
+0x0015E320,660,effect.c,,effBExp01,int effBExp01(EFFECT *pThis)
+0x0015E5B8,880,effect.c,,initEffBPrt01,EFFECT *initEffBPrt01(EFFECT *pThis)
+0x0015E928,1128,effect.c,,effBPrtSub,"int effBPrtSub(EFFECT *pThis, ttOT *otP)"
+0x0015ED90,2632,effect.c,,effBPrt01,int effBPrt01(EFFECT *pThis)
+0x0015F7D8,196,effect.c,,chkBritDown,int chkBritDown(EFFECT *pThis)
+0x0015F8A0,160,effect.c,,startBright,"EFFECT *startBright(int effNo, sXY *pos, FIELD *pField)"
+0x0015F940,296,effect.c,,initEffBrit01,EFFECT *initEffBrit01(EFFECT *pThis)
+0x0015FA68,624,effect.c,,effBrit01,int effBrit01(EFFECT *pThis)
+0x0015FCD8,360,effect.c,,initEffBrit02,EFFECT *initEffBrit02(EFFECT *pThis)
+0x0015FE40,1148,effect.c,,effBrit02,int effBrit02(EFFECT *pThis)
+0x001602C0,952,effect.c,,initEffFire01,EFFECT *initEffFire01(EFFECT *pThis)
+0x00160678,1452,effect.c,,effFire01,int effFire01(EFFECT *pThis)
+0x00160C28,432,effect.c,,brayAngle,"int brayAngle(sXY pos1, sXY pos2)"
+0x00160DD8,240,effect.c,,startBRay,"EFFECT *startBRay(sXY *startPos, sXY *endPos)"
+0x00160EC8,1108,effect.c,,initEffBRay01,EFFECT *initEffBRay01(EFFECT *pThis)
+0x00161320,1240,effect.c,,effBRaySub,"int effBRaySub(EFFECT *pThis, ttOT *otP, int alpha)"
+0x001617F8,4880,effect.c,,effBRay01,int effBRay01(EFFECT *pThis)
+0x00162B08,316,effect.c,,initEffBRay02,EFFECT *initEffBRay02(EFFECT *pThis)
+0x00162C48,464,effect.c,,effBRay02,int effBRay02(EFFECT *pThis)
+0x00162E18,648,effect.c,,initEffRain01,EFFECT *initEffRain01(EFFECT *pThis)
+0x001630A0,1696,effect.c,,effRain01,int effRain01(EFFECT *pThis)
+0x00163740,204,effect.c,,startKrkg,"EFFECT *startKrkg(sXY *pos, int damage)"
+0x00163810,784,effect.c,,initEffKrkg01,EFFECT *initEffKrkg01(EFFECT *pThis)
+0x00163B20,1860,effect.c,,effKrkg01,int effKrkg01(EFFECT *pThis)
+0x00164268,652,effect.c,,initEffSmok01,EFFECT *initEffSmok01(EFFECT *pThis)
+0x001644F8,832,effect.c,,effSmok01,int effSmok01(EFFECT *pThis)
+0x00164838,96,effect.c,,dispCross,"void dispCross(EFFECT *pThis, sXY *pos)"
+0x00164898,860,effect.c,,initEffCros01,EFFECT *initEffCros01(EFFECT *pThis)
+0x00164BF8,892,effect.c,,effCros01,int effCros01(EFFECT *pThis)
+0x00164F78,348,effect.c,,initEffBrit03,EFFECT *initEffBrit03(EFFECT *pThis)
+0x001650D8,488,effect.c,,effBrit03,int effBrit03(EFFECT *pThis)
+0x001652C0,52,efftbl.c,static,initEffectDummy,EFFECT *initEffectDummy(EFFECT *pThis)
+0x001652F8,48,efftbl.c,static,effectDummy,int effectDummy(EFFECT *pThis)
+0x00165328,228,title.c,,initTitleFont,void initTitleFont(unsigned int *lpBase)
+0x00165410,84,title.c,,loadTitle2,void loadTitle2(void)
+0x00165468,76,title.c,,freeTitle2,void freeTitle2(void)
+0x001654B8,128,title.c,static,ipow,"int ipow(int base, int d)"
+0x00165538,1268,title.c,,transTitleTex0,"int transTitleTex0(ttOT *otP, RomCtrl *rc, int code, ttTIM2_INFO *info, sceGsLoadImage *li, int mode)"
+0x00165A30,108,title.c,,transTitleTex,"int transTitleTex(ttOT *otP, RomCtrl *rc, int code, ttTIM2_INFO *info, sceGsLoadImage *li)"
+0x00165AA0,584,title.c,,dispSeacretFactor,void dispSeacretFactor(int clock)
+0x00165CE8,56,title.c,,dispTitle,void dispTitle(void)
+0x00165D20,4980,title.c,,dispTitle0,void dispTitle0(void)
+0x00167098,10108,title.c,,dispTitle1,void dispTitle1(void)
+0x00169818,2532,title.c,,allclear,void allclear(void)
+0x0016A200,80,title.c,,startAllclear,void startAllclear(void)
+0x0016A250,4788,title.c,,gameover,void gameover(void)
+0x0016B508,1112,title.c,,titleL,void titleL(void)
+0x0016B960,1044,title.c,,modeSelectL,void modeSelectL(void)
+0x0016BD78,5996,title.c,,modeSelect,void modeSelect(GameStatus *gs)
+0x0016D4E8,104,cpu.c,,initCPU,CPU_WORK *initCPU(PL *player)
+0x0016D550,368,cpu.c,static,mode_init,void mode_init(CPU_WORK *cpu)
+0x0016D6C0,148,cpu.c,static,giveup_set,void giveup_set(CPU_WORK *cpu)
+0x0016D758,376,cpu.c,static,giveup_check,void giveup_check(CPU_WORK *cpu)
+0x0016D8D0,120,cpu.c,static,giveup_init,int giveup_init(CPU_WORK *cpu)
+0x0016D948,164,cpu.c,static,same_set,void same_set(CPU_WORK *cpu)
+0x0016D9F0,516,cpu.c,static,same_check,int same_check(CPU_WORK *cpu)
+0x0016DBF8,116,cpu.c,static,same_init,int same_init(CPU_WORK *cpu)
+0x0016DC70,556,cpu.c,static,angle_offset,void angle_offset(CPU_WORK *cpu)
+0x0016DEA0,56,cpu.c,,star_check,int star_check(CPU_WORK *cpu)
+0x0016DED8,1312,cpu.c,static,mode_search_hit,int mode_search_hit(CPU_WORK *cpu)
+0x0016E3F8,764,cpu.c,,cpu_main,void cpu_main(CPU_WORK *cpu)
+0x0016E6F8,208,cpu.c,static,move_shooter,void move_shooter(CPU_WORK *cpu)
+0x0016E7C8,696,option.c,,dispBubIcon,"int dispBubIcon(ttOT *otp, SPRITEu *sp, int bx, int by, int z, int a, int xSize, int ySize)"
+0x0016EA80,240,option.c,,dispButtonIconCC,"int dispButtonIconCC(ttOT *otp, SPRITEu *sp, int x, int y, int z, int a, int button)"
+0x0016EB70,892,option.c,,dispButtonIcon,"int dispButtonIcon(ttOT *otp, SPRITEu *sp, int xPos, int yPos, int z, int a, int button)"
+0x0016EEF0,624,option.c,,dispCharIcon,"int dispCharIcon(ttOT *otp, SPRITEu *sp, int xPos, int yPos, int z, int a, int charNo)"
+0x0016F160,76,option.c,,padConnectCheck,int padConnectCheck(CONTROLLER *pCont)
+0x0016F1B0,104,option.c,,optBgmStartTask,void optBgmStartTask(int bgmNo)
+0x0016F218,80,option.c,,optBgmStopTask,void optBgmStopTask(int bgmNo)
+0x0016F268,156,option.c,,optBgmStart2Task,void optBgmStart2Task(int bgmNo2)
+0x0016F308,188,option.c,,optCvStartTask,void optCvStartTask(int code)
+0x0016F3C8,320,option.c,,getGameMode,int getGameMode(void)
+0x0016F508,316,option.c,,getRankingData,RegistedScore *getRankingData(int flag)
+0x0016F648,100,option.c,,getScore,int getScore(void)
+0x0016F6B0,200,option.c,,getRanking,int getRanking(void)
+0x0016F778,188,option.c,,nameChk,int nameChk(char *chk)
+0x0016F838,55744,option.c,,optCtrlTask,void optCtrlTask(int flag)
+0x0017D1F8,76,option.c,,startOpt,void startOpt(void)
+0x0017D248,1276,option.c,,startNameEntry,void startNameEntry(void)
+0x0017D748,180,option.c,,startRanking,void startRanking(int mode)
+0x0017D800,184,saveload.c,,MCardTest,TTMCardCardData *MCardTest(void)
+0x0017D8B8,268,saveload.c,,MCardExistDir,int MCardExistDir(char *name)
+0x0017D9C8,456,saveload.c,,MCardExistFile,int MCardExistFile(char *name)
+0x0017DB90,216,saveload.c,,MCardMkdir,int MCardMkdir(char *dirName)
+0x0017DC68,64,saveload.c,,setDataBuffer,"void setDataBuffer(char *ptr, int size)"
+0x0017DCA8,52,saveload.c,,clearDataBuffer,void clearDataBuffer(int coid)
+0x0017DCE0,256,saveload.c,,MCardWriteWS,int MCardWriteWS(int status)
+0x0017DDE0,248,saveload.c,,MCardReadWS,int MCardReadWS(void)
+0x0017DED8,248,saveload.c,,MCardWriteNS,int MCardWriteNS(char *name)
+0x0017DFD0,216,saveload.c,,MCformat,int MCformat(void)
+0x0017E0A8,664,saveload.c,,MCardSave,int MCardSave(void)
+0x0017E340,596,saveload.c,,getPadYesNoTask,void getPadYesNoTask(int pad)
+0x0017E598,88,saveload.c,,startPadYesNo,"void startPadYesNo(int pad, int defdir)"
+0x0017E5F0,248,saveload.c,,getPadCancelTask,void getPadCancelTask(int pad)
+0x0017E6E8,84,saveload.c,,startGetPadCancel,void startGetPadCancel(int pad)
+0x0017E740,36,saveload.c,,stopGetPadCancel,void stopGetPadCancel(void)
+0x0017E768,260,saveload.c,,getPadButtonTask,void getPadButtonTask(int pad)
+0x0017E870,84,saveload.c,,startGetPadButton,void startGetPadButton(int pad)
+0x0017E8C8,36,saveload.c,,stopGetPadButton,void stopGetPadButton(void)
+0x0017E8F0,628,saveload.c,,dispYesNo,"void dispYesNo(int x, int y, int w)"
+0x0017EB68,1292,saveload.c,,dispNum,"void dispNum(int x, int y, int num, int buf)"
+0x0017F078,908,saveload.c,,dispMessageTask,void dispMessageTask(int mes)
+0x0017F408,104,saveload.c,,startMessage,void startMessage(int mes)
+0x0017F470,36,saveload.c,,stopMessage,void stopMessage(void)
+0x0017F498,1704,saveload.c,,autoLoadTask,void autoLoadTask(void)
+0x0017FB40,156,saveload.c,,autoLoad,void autoLoad(void)
+0x0017FBE0,1636,saveload.c,,manualLoadTask,void manualLoadTask(void)
+0x00180248,84,saveload.c,,manualLoad,void manualLoad(void)
+0x001802A0,4000,saveload.c,,saveTask,void saveTask(void)
+0x00181240,84,saveload.c,,saveCard2,void saveCard2(void)
+0x00181298,80,saveload.c,,saveCard,void saveCard(void)
+0x001812E8,216,mcard.c,static,chkPortSlot,"int chkPortSlot(int port, int slot)"
+0x001813C0,60,mcard.c,,initMCardHeap,void initMCardHeap(void)
+0x00181400,132,mcard.c,,freeMCardHeap,void freeMCardHeap(void)
+0x00181488,320,mcard.c,static,setErrorTypeMcOpen,void setErrorTypeMcOpen(TTMCardSys *mp)
+0x001815C8,316,mcard.c,static,setErrorTypeMcWrite,void setErrorTypeMcWrite(TTMCardSys *mp)
+0x00181708,316,mcard.c,static,setErrorTypeMcRead,void setErrorTypeMcRead(TTMCardSys *mp)
+0x00181848,200,mcard.c,static,setErrorTypeMcSeek,void setErrorTypeMcSeek(TTMCardSys *mp)
+0x00181910,200,mcard.c,static,setErrorTypeMcGetDir,void setErrorTypeMcGetDir(TTMCardSys *mp)
+0x001819D8,200,mcard.c,static,setErrorTypeMcClose,void setErrorTypeMcClose(TTMCardSys *mp)
+0x00181AA0,268,mcard.c,static,setErrorTypeMcMkdir,void setErrorTypeMcMkdir(TTMCardSys *mp)
+0x00181BB0,476,mcard.c,,ttMCardInit,int ttMCardInit(int mtap)
+0x00181D90,60,mcard.c,,initCardDataMCard,void initCardDataMCard(TTMCardCardData *dp)
+0x00181DD0,64,mcard.c,,ttMCardErrorType,int ttMCardErrorType(void)
+0x00181E10,344,mcard.c,,ttMCardChkCardData,"int ttMCardChkCardData(int port, int slot)"
+0x00181F68,340,mcard.c,static,ttMCardChkCardDataCallBack,int ttMCardChkCardDataCallBack(TTMCardSys *mp)
+0x001820C0,264,mcard.c,,ttMCardSync,int ttMCardSync(void)
+0x001821C8,64,mcard.c,,ttMCardGetResultParam,int ttMCardGetResultParam(void)
+0x00182208,104,mcard.c,,ttMCardGetCardData,"TTMCardCardData *ttMCardGetCardData(int port, int slot)"
+0x00182270,236,mcard.c,,ttMCardUnFormat,"int ttMCardUnFormat(int port, int slot)"
+0x00182360,112,mcard.c,static,ttMCardUnFormatCallBack,int ttMCardUnFormatCallBack(TTMCardSys *mp)
+0x001823D0,304,mcard.c,,ttMCardFormat,"int ttMCardFormat(int port, int slot)"
+0x00182500,212,mcard.c,static,ttMCardFormatCallBack,int ttMCardFormatCallBack(TTMCardSys *mp)
+0x001825D8,244,mcard.c,,ttMCardMkdir,"int ttMCardMkdir(int port, int slot, char *dirName)"
+0x001826D0,96,mcard.c,static,ttMCardMkdirCallBack,int ttMCardMkdirCallBack(TTMCardSys *mp)
+0x00182730,268,mcard.c,,ttMCardGetDir,"int ttMCardGetDir(int port, int slot, char *dirName, sceMcTblGetDir *getDirTbl, int flg, int max)"
+0x00182840,96,mcard.c,static,ttMCardGetDirCallBack,int ttMCardGetDirCallBack(TTMCardSys *mp)
+0x001828A0,660,mcard.c,,ttMCardCreateFile,"int ttMCardCreateFile(int port, int slot, char *fileName, void *data, int size)"
+0x00182B38,260,mcard.c,static,ttMCardCFOpenCallBack,int ttMCardCFOpenCallBack(TTMCardSys *mp)
+0x00182C40,228,mcard.c,static,ttMCardCFWriteCallBack,int ttMCardCFWriteCallBack(TTMCardSys *mp)
+0x00182D28,96,mcard.c,static,ttMCardCFCloseCallBack,int ttMCardCFCloseCallBack(TTMCardSys *mp)
+0x00182D88,592,mcard.c,,ttMCardReadFile,"int ttMCardReadFile(int port, int slot, char *fileName, void *data, int size)"
+0x00182FD8,372,mcard.c,static,ttMCardRFGetDirCallBack,int ttMCardRFGetDirCallBack(TTMCardSys *mp)
+0x00183150,260,mcard.c,static,ttMCardRFOpenCallBack,int ttMCardRFOpenCallBack(TTMCardSys *mp)
+0x00183258,228,mcard.c,static,ttMCardRFReadCallBack,int ttMCardRFReadCallBack(TTMCardSys *mp)
+0x00183340,96,mcard.c,static,ttMCardRFCloseCallBack,int ttMCardRFCloseCallBack(TTMCardSys *mp)
+0x001833A0,268,mcard.c,,setSumData,"int setSumData(void *data, int dataSize, void *sum)"
+0x001834B0,944,mcard.c,,ttMCardSumWriteFile,"int ttMCardSumWriteFile(int port, int slot, char *fileName, void *data, int size, int status)"
+0x00183860,608,mcard.c,static,ttMCardSumWFGetDirCallBack,int ttMCardSumWFGetDirCallBack(TTMCardSys *mp)
+0x00183AC0,696,mcard.c,static,ttMCardSumWFOpenCreateCallBack,int ttMCardSumWFOpenCreateCallBack(TTMCardSys *mp)
+0x00183D78,696,mcard.c,static,ttMCardSumWRSeekCreateCallBack,int ttMCardSumWRSeekCreateCallBack(TTMCardSys *mp)
+0x00184030,228,mcard.c,static,ttMCardSumWFWriteCallBack,int ttMCardSumWFWriteCallBack(TTMCardSys *mp)
+0x00184118,96,mcard.c,static,ttMCardSumWFCloseCallBack,int ttMCardSumWFCloseCallBack(TTMCardSys *mp)
+0x00184178,96,mcard.c,static,ttMCardSumWFErrorCloseCallBack,int ttMCardSumWFErrorCloseCallBack(TTMCardSys *mp)
+0x001841D8,260,mcard.c,static,ttMCardSumWFOpenRewriteCallBack,int ttMCardSumWFOpenRewriteCallBack(TTMCardSys *mp)
+0x001842E0,788,mcard.c,static,ttMCardSumWFReadRewriteCallBack,int ttMCardSumWFReadRewriteCallBack(TTMCardSys *mp)
+0x001845F8,244,mcard.c,static,ttMCardSumWRSeekRewriteCallBack,int ttMCardSumWRSeekRewriteCallBack(TTMCardSys *mp)
+0x001846F0,260,mcard.c,static,ttMCardSumWFDataWriteRewriteCallBack,int ttMCardSumWFDataWriteRewriteCallBack(TTMCardSys *mp)
+0x001847F8,244,mcard.c,static,ttMCardSumWRIDSeekRewriteCallBack,int ttMCardSumWRIDSeekRewriteCallBack(TTMCardSys *mp)
+0x001848F0,228,mcard.c,static,ttMCardSumWFIDWriteRewriteCallBack,int ttMCardSumWFIDWriteRewriteCallBack(TTMCardSys *mp)
+0x001849D8,592,mcard.c,,ttMCardSumReadFile,"int ttMCardSumReadFile(int port, int slot, char *fileName, void *data, int size)"
+0x00184C28,332,mcard.c,static,ttMCardSumRFGetDirCallBack,int ttMCardSumRFGetDirCallBack(TTMCardSys *mp)
+0x00184D78,276,mcard.c,static,ttMCardSumRFOpenCallBack,int ttMCardSumRFOpenCallBack(TTMCardSys *mp)
+0x00184E90,228,mcard.c,static,ttMCardSumRFReadCallBack,int ttMCardSumRFReadCallBack(TTMCardSys *mp)
+0x00184F78,924,mcard.c,static,ttMCardSumRFCloseCallBack,int ttMCardSumRFCloseCallBack(TTMCardSys *mp)
+0x00185318,612,mcard.c,,ttMCardSetMcIcon,"void ttMCardSetMcIcon(sceMcIconSys *sys, u_int transRate, int *bgcolor, float *lightdir, float *lightcolor, float *ambient, char *titleName, u_short offsLF, char **iconNames)"
+0x00185580,212,mcard.c,,getFreeBlockMemoryCard,"int getFreeBlockMemoryCard(int fileNum, int *sizeTbl)"
+0x00185658,340,mcard.c,,ttMCardMakeDataFile,"int ttMCardMakeDataFile(int port, int slot, sceMcIconSys *sys, char *dirName)"
+0x001857B0,268,mcard.c,static,ttMCardMDGetDirCallBack,int ttMCardMDGetDirCallBack(TTMCardSys *mp)
+0x001858C0,276,mcard.c,static,ttMCardMDMkdirCallBack,int ttMCardMDMkdirCallBack(TTMCardSys *mp)
+0x001859D8,256,mcard.c,static,ttMCardMDOpenCallBack,int ttMCardMDOpenCallBack(TTMCardSys *mp)
+0x00185AD8,228,mcard.c,static,ttMCardMDWriteCallBack,int ttMCardMDWriteCallBack(TTMCardSys *mp)
+0x00185BC0,96,mcard.c,static,ttMCardMDCloseCallBack,int ttMCardMDCloseCallBack(TTMCardSys *mp)
+0x00185C20,104,mcard.c,,ttMCardGetSumFileSize,int ttMCardGetSumFileSize(int size)
+0x00185C88,148,pmenu.c,,initPauseMenu,void initPauseMenu(void)
+0x00185D20,1428,pmenu.c,,dispPauseMenu,void dispPauseMenu(int cause)
+0x001862B8,2112,pmenu.c,,pmenuTask,void pmenuTask(int cause)
+0x00186AF8,152,ksprite.c,static,ttMakeVerKSprite,"void ttMakeVerKSprite(int xSize, int ySize)"
+0x00186B90,188,ksprite.c,static,ttAddVerKSprite,"void ttAddVerKSprite(int x, int y, int z)"
+0x00186C50,644,ksprite.c,static,ttMakeVerKRSprite,"void ttMakeVerKRSprite(ttKRSPRITE *spr, int x, int y, int z, int r, int ofx, int ofy, int xs, int ys)"
+0x00186ED8,788,ksprite.c,static,ttMakePacketKSprite,"void ttMakePacketKSprite(ttKSPRITE *spr, int inv)"
+0x001871F0,1220,ksprite.c,static,ttMakePacketKRSprite,"void ttMakePacketKRSprite(ttKRSPRITE *spr, int inv)"
+0x001876B8,116,ksprite.c,,ttPutKSprite,"int ttPutKSprite(ttOT *otP, ttKSPRITE *ksprite, int x, int y, int z, ttTIM2_ENV *tim2EnvP)"
+0x00187730,352,ksprite.c,,ttPutKSprite2,"int ttPutKSprite2(ttOT *otP, ttKSPRITE *ksprite, int x, int y, int z, ttTIM2_ENV *tim2EnvP, int inv)"
+0x00187890,140,ksprite.c,,ttPutKRSprite,"int ttPutKRSprite(ttOT *otP, ttKRSPRITE *spr, int x, int y, int z, int r, int ofx, int ofy, ttTIM2_ENV *tim2EnvP)"
+0x00187920,332,ksprite.c,,ttPutKRSprite2,"int ttPutKRSprite2(ttOT *otP, ttKRSPRITE *spr, int x, int y, int z, int r, int ofx, int ofy, ttTIM2_ENV *tim2EnvP, int inv)"
+0x00187A70,816,ksprite.c,,ttPutMonoSprite,"int ttPutMonoSprite(ttOT *otP, ttKMONOPLANE *planeP, unsigned int color, int x, int y, int z, int xSize, int ySize, int prim)"
+0x00187DA0,732,ksprite.c,,ttPutMonoLine,"int ttPutMonoLine(ttOT *otP, ttKMONOLINE *planeP, int x, int y, int z, int x1, int y1, int z1, int r, int g, int b)"
+0x00188080,84,object.c,,ttInitObject,"void ttInitObject(u_long128 *modelP, ttTIM2_INFO *info)"
+0x001880D8,84,object.c,,ttSetTransObject,"void ttSetTransObject(ttOBJECT *objectP, float x, float y, float z)"
+0x00188130,84,object.c,,ttSetRotObject,"void ttSetRotObject(ttOBJECT *objectP, float x, float y, float z)"
+0x00188188,84,object.c,,ttSetScaleObject,"void ttSetScaleObject(ttOBJECT *objectP, float x, float y, float z)"
+0x001881E0,60,object.c,,ttCleanObject,void ttCleanObject(ttOBJECT *objectP)
+0x00188220,392,object.c,,ttCalcObjectMtx,"void ttCalcObjectMtx(ttOBJECT *objectP, sceVu0FMATRIX *world)"
+0x001883A8,368,object.c,,ttPutObject,void ttPutObject(ttOBJECT *objectP)
+0x00188518,1568,object.c,,ttPutLightObject,void ttPutLightObject(void)
+0x00188B38,92,object.c,,ttRotLightObject,void ttRotLightObject(float *rot)
+0x00188B98,72,object.c,,ttPutSimpleObject,void ttPutSimpleObject(ttOBJECT *objectP)
+0x00188BE0,276,object.c,,ttTrans360ToPI,float ttTrans360ToPI(float dosuu)
+0x00188CF8,532,bg.c,,RotVectorZ,"void RotVectorZ(sceVu0IVECTOR *pos, sceVu0IVECTOR *vec, sceVu0IVECTOR *ofs, int deg, int n)"
+0x00188F10,400,bg.c,,GetGradation,"unsigned int GetGradation(int time, FADETBL *tbl)"
+0x001890A0,308,bg.c,,InitRaster,"void InitRaster(void *p, int h, int prim)"
+0x001891D8,768,bg.c,,DispRasterSin,"void DispRasterSin(void *p, int u, int v, int x, int y, int z, int w, int h, int ox, int oy, int freq, int fSize, int amp)"
+0x001894D8,2372,bg.c,,DispRipple,"void DispRipple(void *w, int px, int py, int pz, int max, int div, int radius, int width, short *pTbl, short *cTbl, unsigned int cBase, int cRange)"
+0x00189E20,44,bg.c,,PauseBG,void PauseBG(int flag)
+0x00189E50,3188,bg.c,,InitBG,"int InitBG(int id, unsigned int *bp)"
+0x0018AAC8,124,bg.c,,FreeBG,void FreeBG(void)
+0x0018AB48,1104,bg.c,static,setTexEnvBG,"int setTexEnvBG(ttOT *otp, BGTEXENV *env, int tr)"
+0x0018AF98,200,bg.c,,DispBG,void DispBG(void)
+0x0018B060,620,bg.c,static,normalBG,void normalBG(void)
+0x0018B2D0,508,bg.c,static,gourauBG,void gourauBG(void)
+0x0018B4D0,1392,bg.c,static,scrollBG,void scrollBG(void)
+0x0018BA40,32,bg.c,static,debugScrollGM,void debugScrollGM(void)
+0x0018BA60,132,bg.c,static,rasterBG,void rasterBG(void)
+0x0018BAE8,1828,bg.c,static,constellationGM,void constellationGM(void)
+0x0018C210,260,bg.c,static,initConstellationGM,void initConstellationGM(void)
+0x0018C318,1636,bg.c,static,blueskyGM,void blueskyGM(void)
+0x0018C980,512,bg.c,static,initBlueskyGM,void initBlueskyGM(void)
+0x0018CB80,744,bg.c,static,forkGM,void forkGM(void)
+0x0018CE68,444,bg.c,static,initForkGM,void initForkGM(void)
+0x0018D028,2604,bg.c,static,smokeGM,void smokeGM(void)
+0x0018DA58,488,bg.c,static,initSmokeGM,void initSmokeGM(void)
+0x0018DC40,2080,bg.c,static,qixGM,void qixGM(void)
+0x0018E460,300,bg.c,static,initQixGM,void initQixGM(void)
+0x0018E590,340,bg.c,static,rippleGM,void rippleGM(void)
+0x0018E6E8,520,bg.c,static,initRippleGM,void initRippleGM(void)
+0x0018E8F0,40,bg.c,static,monoGM,void monoGM(void)
+0x0018E918,44,bg.c,static,initMonoGM,void initMonoGM(void)
+0x0018E948,1032,bg.c,static,fogGM,void fogGM(void)
+0x0018ED50,332,bg.c,static,initFogGM,void initFogGM(void)
+0x0018EEA0,712,bg.c,static,forestGM,void forestGM(void)
+0x0018F168,340,bg.c,static,initForestGM,void initForestGM(void)
+0x0018F2C0,1020,bg.c,static,buildGM,void buildGM(void)
+0x0018F6C0,408,bg.c,static,initBuildGM,void initBuildGM(void)
+0x0018F858,1484,bg.c,static,rotateGM,void rotateGM(void)
+0x0018FE28,276,bg.c,static,initRotateGM,void initRotateGM(void)
+0x0018FF40,1580,bg.c,static,allstarGM,void allstarGM(void)
+0x00190570,420,bg.c,static,initAllstarGM,void initAllstarGM(void)
+0x00190718,1336,bg.c,static,tripicGM,void tripicGM(void)
+0x00190C50,612,bg.c,static,initTripicGM,void initTripicGM(void)
+0x00190EB8,1720,bg.c,static,nazcaGM,void nazcaGM(void)
+0x00191570,1084,bg.c,static,initNazcaGM,void initNazcaGM(void)
+0x001919B0,2712,bg.c,static,coinGM,void coinGM(void)
+0x00192448,1112,bg.c,static,initCoinGM,void initCoinGM(void)
+0x001928A0,2072,bg.c,static,keyboardGM,void keyboardGM(void)
+0x001930B8,524,bg.c,static,initKeyboardGM,void initKeyboardGM(void)
+0x001932C8,3800,bg.c,static,rocketGM,void rocketGM(void)
+0x001941A0,636,bg.c,static,initRocketGM,void initRocketGM(void)
+0x00194420,3144,bg.c,static,solarGM,void solarGM(void)
+0x00195068,744,bg.c,static,initSolarGM,void initSolarGM(void)
+0x00195350,2976,bg.c,static,gearGM,void gearGM(void)
+0x00195EF0,876,bg.c,static,initGearGM,void initGearGM(void)
+0x00196260,1844,bg.c,static,orbitGM,void orbitGM(void)
+0x00196998,672,bg.c,static,initOrbitGM,void initOrbitGM(void)
+0x00196C38,2068,bg.c,static,moeGM,void moeGM(void)
+0x00197450,668,bg.c,static,initMoeGM,void initMoeGM(void)
+0x001976F0,988,bg.c,static,stampGM,void stampGM(void)
+0x00197AD0,316,bg.c,static,initStampGM,void initStampGM(void)
+0x00197C10,620,bg.c,static,flowerGM,void flowerGM(void)
+0x00197E80,604,bg.c,static,initFlowerGM,void initFlowerGM(void)
+0x001980E0,1228,bg.c,static,heelGM,void heelGM(void)
+0x001985B0,360,bg.c,static,initHeelGM,void initHeelGM(void)
+0x00198718,152,bg.c,static,colorGM,void colorGM(void)
+0x001987B0,52,bg.c,static,initColorGM,void initColorGM(void)
+0x001987E8,2076,bg.c,static,chakkunGM,void chakkunGM(void)
+0x00199008,584,bg.c,static,initChakkunGM,void initChakkunGM(void)
+0x00199250,616,bg.c,static,polkaGM,void polkaGM(void)
+0x001994B8,456,bg.c,static,initPolkaGM,void initPolkaGM(void)
+0x00199680,200,t_math.c,,sini,int sini(int deg)
+0x00199748,44,dumptag.c,,printDmaTag,"void printDmaTag(sceDmaChan *ch, void *pTag, char *file)"
+0x00199778,1396,next.c,,DispCircle,"int DispCircle(ttOT *ot, u_long128 *buf, int div, int x, int y, int z, int r, unsigned int c, int ab, int otz)"
+0x00199CF0,1540,next.c,,LoadTexture,"int LoadTexture(TEXTRENV *tt, RomFile *pr, int n, char **buf)"
+0x0019A2F8,996,next.c,,SetTexture,"int SetTexture(ttOT *otp, TEXTRENV *env, int otz, int tr)"
+0x0019A6E0,628,next.c,,PutRSPRITE,"int PutRSPRITE(ttOT *otp, RSPRITEu *p, int x, int y, int z, int a, int deg, int ox, int oy, int w, int h)"
+0x0019A958,820,next.c,,PutFont32,"int PutFont32(ttOT *otp, SPRITEu *sp, int code, int x, int y, int z, int a)"
+0x0019AC90,212,next.c,,PrintFont32,"int PrintFont32(ttOT *otp, SPRITEu *sp, unsigned char *str, int x, int y, int z, int a)"
+0x0019AD68,864,next.c,,RefugeFrame,void RefugeFrame(ttOT *otp)
+0x0019B0C8,2992,next.c,,DivideScreen,int DivideScreen(void)
+0x0019BC78,456,next.c,,InitZone,void InitZone(void)
+0x0019BE40,460,next.c,,InitZonemap,void InitZonemap(void)
+0x0019C010,624,next.c,,MaskZone,int MaskZone(void)
+0x0019C280,8444,next.c,,PutZone,void PutZone(void)
+0x0019E380,428,next.c,static,putResult,"SPRITEu *putResult(ttOT *otp, SPRITEu *sp, STRING *str, int z, int hit)"
+0x0019E530,768,next.c,,InitTextureZoneSelect,"int InitTextureZoneSelect(int bp, char **buf)"
+0x0019E830,748,next.c,,InitTextureNextDemo,"int InitTextureNextDemo(int bp, char **buf)"
+0x0019EB20,96,next.c,,InitNextEnemy,void InitNextEnemy(void)
+0x0019EB80,912,next.c,,InitNextTexture,void InitNextTexture(void)
+0x0019EF10,76,next.c,static,clearBgmLoadTask,void clearBgmLoadTask(void)
+0x0019EF60,8708,next.c,static,clearDemo,void clearDemo(void)
+0x001A1168,1824,next.c,,ZoneSelect,void ZoneSelect(void)
+0x001A1888,4128,next.c,,NextEnemy,void NextEnemy(void)
+0x001A28A8,176,next.c,,ChangeEnemyColor,void ChangeEnemyColor(void)
+0x001A2958,76,next.c,,InitNext,void InitNext(void)
+0x001A29A8,112,next.c,static,nextDemoCtrlTask,void nextDemoCtrlTask(void)
+0x001A2A18,412,next.c,,InitNextDemo,void InitNextDemo(PL *p)
+0x001A2BB8,104,next.c,,StartNextDemo,void StartNextDemo(PL *p)
+0x001A2C20,144,sel.c,static,startBgmTask,void startBgmTask(void)
+0x001A2CB0,116,sel.c,,StartSelBgm,void StartSelBgm(int bgm)
+0x001A2D28,112,sel.c,,StopSelBgm,void StopSelBgm(void)
+0x001A2D98,1920,sel.c,,InitSelTexture,void InitSelTexture(void)
+0x001A3518,624,sel.c,static,color32x32,"int color32x32(ttOT *otp, int id, int flag)"
+0x001A3788,1548,sel.c,,DispPadTutorial,"int DispPadTutorial(ttOT *otp, SPRITEu *sp, int type, int x, int y, int z, int otz, int a)"
+0x001A3D98,3536,sel.c,,DispModeTutorial,"int DispModeTutorial(SPRITEu *sp, int type, int x, int y, int z, int a, int dir)"
+0x001A4B68,1092,sel.c,static,dispPcNumber,"int dispPcNumber(ttOT *otp, SPRITEu *sp, int x, int y, int z, int a, int pn)"
+0x001A4FB0,3588,sel.c,static,dispMdCursor,"int dispMdCursor(ttOT *otp, SPRITEu *sp, int type, int x, int y, int z, int a, int pnum, int cnt)"
+0x001A5DB8,6400,sel.c,static,dispNamePanel,"int dispNamePanel(ttOT *otp, SPRITEu *sp, NYORO *wp, int x, int y, int z, int size, int flag)"
+0x001A76B8,904,sel.c,static,dispModeName,"int dispModeName(ttOT *otp, SPRITEu *sp, int type, int x, int y, int z, int a, int cnt)"
+0x001A7A40,1228,sel.c,static,dispModeBG,void dispModeBG(ttOT *otp)
+0x001A7F10,284,sel.c,static,initDispModeBG,void initDispModeBG(void)
+0x001A8030,1540,sel.c,static,putTornado,"int putTornado(ttOT *otp, RSPRITEu *rp, int bx, int by, int z, int a, int deg, int flag)"
+0x001A8638,2984,sel.c,static,dispBub,"int dispBub(ttOT *otp, SPRITEu *sp, int bx, int by, int z, int a, int dir)"
+0x001A91E0,2680,sel.c,static,dispModeSelect,"SPRITEu *dispModeSelect(SPRITEu *spTop, NYORO *np, int mdn, int decide)"
+0x001A9C58,1812,sel.c,static,selMode,int selMode(void)
+0x001AA370,936,sel.c,static,dispCharBG,int dispCharBG(ttOT *otp)
+0x001AA718,1420,sel.c,static,initDispCharBG,void initDispCharBG(void)
+0x001AACA8,1336,sel.c,static,putAttackBub,"int putAttackBub(ttOT *otp, SPRITEu *sp, ATKDAT *at, int px, int py, int pz, int pl)"
+0x001AB1E0,3636,sel.c,static,dispAttack,"int dispAttack(ttOT *otp, SPRITEu *sp)"
+0x001AC018,3148,sel.c,static,dispPcCursor,"int dispPcCursor(ttOT *otp, RSPRITEu *rp, SPRITEu *sp)"
+0x001ACC68,2272,sel.c,static,dispBase,"int dispBase(ttOT *otp, SPRITEu *sp, int z)"
+0x001AD548,2488,sel.c,static,dispPcIcon,"int dispPcIcon(ttOT *otp, SPRITEu *sp)"
+0x001ADF00,2236,sel.c,static,dispHandicap,"int dispHandicap(ttOT *otp, SPRITEu *sp)"
+0x001AE7C0,2368,sel.c,static,dispFaceIcon,"int dispFaceIcon(ttOT *otp, SPRITEu *sp, int pn, int flag)"
+0x001AF100,608,sel.c,,ChangePlAnm,"void ChangePlAnm(int pn, int flag)"
+0x001AF360,100,sel.c,,SetCharacterColor,"void SetCharacterColor(int pn, int id, int col)"
+0x001AF3C8,3264,sel.c,,PutCharacter,"int PutCharacter(ttOT *otp, SPRITEu *sp, int id, int pn, int x, int y, int z, int a, int alt)"
+0x001B0088,564,sel.c,,ExecTomYumConfetti,"void ExecTomYumConfetti(int pn, int x, int y, int z)"
+0x001B02C0,2776,sel.c,static,dispCharacter,"int dispCharacter(ttOT *otp, SPRITEu *sp)"
+0x001B0D98,1632,sel.c,static,dispTitle,"int dispTitle(ttOT *otp, SPRITEu *sp, int z)"
+0x001B13F8,5980,sel.c,static,selChar,int selChar(void)
+0x001B2B58,984,sel.c,static,selectCtrlTask,void selectCtrlTask(void)
+0x001B2F30,112,sel.c,,StartSelect,void StartSelect(int flag)
+0x001B2FA0,412,sel.c,,PaintColor,"int PaintColor(ttOT *otp, int z, unsigned int col)"
+0x001B3140,10524,sel.c,,readyGoTask,void readyGoTask(void)
+0x001B5A60,3916,sel.c,,wonLostTask,void wonLostTask(void)
+0x001B69B0,472,attract.c,static,readAttractTextureTask,void readAttractTextureTask(void)
+0x001B6B88,56,attract.c,static,checkStandbyTexture,int checkStandbyTexture(TEXTRENV *tp)
+0x001B6BC0,468,attract.c,static,moveAnm,"PLANM *moveAnm(PLANM *an, int *pat, int *cnt, int *loop)"
+0x001B6D98,1664,attract.c,static,putUniverse,"int putUniverse(ttOT *otp, SPRITEu *sp, u_long128 *tb, unsigned long gt, unsigned long pr, int z)"
+0x001B7418,2772,attract.c,static,dispSignature,"int dispSignature(ttOT *otp, TEXTRENV *tpTop, SPRITEu *spTop, unsigned long gt, unsigned long pr)"
+0x001B7EF0,2688,attract.c,static,dispFungila,"int dispFungila(ttOT *otp, TEXTRENV *tpTop, SPRITEu *spTop, unsigned long gt, unsigned long pr)"
+0x001B8970,1948,attract.c,static,dispPinky,"int dispPinky(ttOT *otp, TEXTRENV *tpTop, SPRITEu *spTop, unsigned long gt, unsigned long pr)"
+0x001B9110,952,attract.c,static,dispScroll,"int dispScroll(ttOT *otp, TEXTRENV *tp, SPRITEu *spTop, unsigned long gt, unsigned long pr, int spd, int wait)"
+0x001B94C8,1220,attract.c,static,dispPukadon,"int dispPukadon(ttOT *otp, TEXTRENV *tpTop, SPRITEu *spTop, unsigned long gt, unsigned long pr)"
+0x001B9990,1948,attract.c,static,dispWolo,"int dispWolo(ttOT *otp, TEXTRENV *tpTop, SPRITEu *spTop, RSPRITEu *rpTop, unsigned long gt, unsigned long pr)"
+0x001BA130,1624,attract.c,static,dispMissT,"int dispMissT(ttOT *otp, TEXTRENV *tpTop, SPRITEu *spTop, unsigned long gt, unsigned long pr)"
+0x001BA788,2848,attract.c,static,dispMogEar,"int dispMogEar(ttOT *otp, TEXTRENV *tpTop, SPRITEu *spTop, RSPRITEu *rpTop, unsigned long gt, unsigned long pr)"
+0x001BB2A8,1672,attract.c,static,dispMogRun,"int dispMogRun(ttOT *otp, TEXTRENV *tpTop, RSPRITEu *rpTop, unsigned long gt, unsigned long pr)"
+0x001BB930,5324,attract.c,static,dispStandbyRocket,"int dispStandbyRocket(ttOT *otp, TEXTRENV *tpTop, SPRITEu *spTop, RSPRITEu *rpTop, unsigned long gt, unsigned long pr)"
+0x001BCE00,1404,attract.c,static,dispStandbyOk,"int dispStandbyOk(ttOT *otp, TEXTRENV *tpTop, SPRITEu *spTop, unsigned long gt, unsigned long pr)"
+0x001BD380,3452,attract.c,static,dispLiftupRocket,"int dispLiftupRocket(ttOT *otp, TEXTRENV *tpTop, SPRITEu *spTop, RSPRITEu *rpTop, unsigned long gt, unsigned long pr)"
+0x001BE100,1316,attract.c,static,dispEscapeEarth,"int dispEscapeEarth(ttOT *otp, TEXTRENV *tpTop, SPRITEu *spTop, RSPRITEu *rpTop, unsigned long gt, unsigned long pr)"
+0x001BE628,2028,attract.c,static,dispMr_A,"int dispMr_A(ttOT *otp, TEXTRENV *tpTop, SPRITEu *spTop, unsigned long gt, unsigned long pr)"
+0x001BEE18,4004,attract.c,static,dispClush,"int dispClush(ttOT *otp, TEXTRENV *tpTop, SPRITEu *spTop, RSPRITEu *rpTop, unsigned long gt, unsigned long pr)"
+0x001BFDC0,3308,attract.c,static,dispTomYum,"int dispTomYum(ttOT *otp, TEXTRENV *tpTop, SPRITEu *spTop, unsigned long gt, unsigned long pr)"
+0x001C0AB0,7640,attract.c,static,dispBubTitle,"int dispBubTitle(ttOT *otp, TEXTRENV *tpTop, SPRITEu *spTop, unsigned long gt, unsigned long pr)"
+0x001C2888,2140,attract.c,static,attractDemo,void attractDemo(void)
+0x001C30E8,420,attract.c,static,attractCtrlTask,void attractCtrlTask(void)
+0x001C3290,340,attract.c,,StartAttract,void StartAttract(void)
+0x001C33E8,1104,ending.c,static,initEndTexture,int initEndTexture(void)
+0x001C3838,828,ending.c,static,putFontED,"int putFontED(ttOT *otp, TEXTRENV *tf, SPRITEu *sp, unsigned long gt, unsigned long pr, int x, int y, int z, int otz, int a, int code, int width)"
+0x001C3B78,3876,ending.c,static,dispEnding,"int dispEnding(ttOT *otp, TEXTRENV *tf, TEXTRENV *tp, SPRITEu *sp, unsigned long gt, unsigned long pr, int z, int edCnt)"
+0x001C4AA0,500,ending.c,static,endingBgDispTask,void endingBgDispTask(void)
+0x001C4C98,1500,ending.c,static,endingDemo,void endingDemo(void)
+0x001C5278,108,ending.c,static,endingCtrlTask,void endingCtrlTask(void)
+0x001C52E8,404,ending.c,,StartEnding,void StartEnding(void)
+0x001C5480,88,romread.c,,RomMalloc,void *RomMalloc(int size)
+0x001C54D8,64,romread.c,,RomFree,void RomFree(void *p)
+0x001C5518,384,romread.c,static,getRomSectors,RomSectors *getRomSectors(RomSectors *sp)
+0x001C5698,188,romread.c,,setRomLsnTop,"int setRomLsnTop(RomFile *rp, RomSectors *romsecPtr)"
+0x001C5758,240,romread.c,,setRomLsn,"int setRomLsn(RomFile *rp, int offset, RomSectors *romsecPtr)"
+0x001C5848,56,romread.c,,initRomread,void initRomread(void)
+0x001C5880,644,romread.c,static,unfoldCmp,"void unfoldCmp(void *in, void *out, size_t insize)"
+0x001C5B08,160,romread.c,static,readCmp2,"void *readCmp2(void *in, void *out, size_t insize)"
+0x001C5BA8,168,romread.c,static,chkSectorsNOCMData,"int chkSectorsNOCMData(RomFile *rp, unsigned int offset)"
+0x001C5C50,220,romread.c,,initRacFile,void initRacFile(RomFile *rp)
+0x001C5D30,396,romread.c,,openRacFile,OpenRacFileStatus openRacFile(RomFile *rp)
+0x001C5EC0,228,romread.c,,getRacFileSize,"size_t getRacFileSize(RomFile *rp, int offset)"
+0x001C5FA8,92,romread.c,,closeRacFile,void closeRacFile(RomFile *rp)
+0x001C6008,144,romread.c,static,readKeepFile,"void *readKeepFile(RomFile *rp, unsigned int offset, size_t *sizePtr)"
+0x001C6098,364,romread.c,static,readKeepFileDirect,"void *readKeepFileDirect(RomFile *rp, unsigned int offset, size_t *sizePtr, RomSectors *romsecPtr)"
+0x001C6208,288,romread.c,static,readKeepFileDirectSoonNOCM,"void *readKeepFileDirectSoonNOCM(RomFile *rp, unsigned int offset, void *buf, size_t *sizePtr, RomSectors *romsecPtr)"
+0x001C6328,148,romread.c,,freeRacFile,"void freeRacFile(RomFile *rp, unsigned int offset)"
+0x001C63C0,116,romread.c,,freeAllRacFile,void freeAllRacFile(RomFile *rp)
+0x001C6438,616,romread.c,,readRacFile,"void *readRacFile(RomFile *rp, unsigned int offset, size_t *sizePtr)"
+0x001C66A0,344,romread.c,,readRacFile2,"void *readRacFile2(RomFile *rp, unsigned int offset, void *out, size_t *sizePtr)"
+0x001C67F8,636,romread.c,,readRacFileDirect,"void *readRacFileDirect(RomFile *rp, unsigned int offset, size_t *sizePtr)"
+0x001C6A78,388,romread.c,,readRacFile2Direct,"void *readRacFile2Direct(RomFile *rp, unsigned int offset, void *out, size_t *sizePtr)"
+0x001C6C00,180,romread.c,,getRacFileAddress,"void *getRacFileAddress(RomFile *rp, unsigned int offset, size_t *sizePtr)"
+0x001C6CB8,180,romread.c,,fastRacSeek,"int fastRacSeek(RomFile *rp, int offset)"
+0x001C6D70,172,romread.c,static,idleFileAccess,int idleFileAccess(FileAccessSys *dp)
+0x001C6E20,540,romread.c,static,racOpenFileAccess,int racOpenFileAccess(FileAccessSys *dp)
+0x001C7040,304,romread.c,static,readRacFileAccess,int readRacFileAccess(FileAccessSys *dp)
+0x001C7170,284,romread.c,static,readRac2FileAccess,int readRac2FileAccess(FileAccessSys *dp)
+0x001C7290,368,romread.c,static,readAllRac2FileAccess,int readAllRac2FileAccess(FileAccessSys *dp)
+0x001C7400,304,romread.c,static,readRacDirectFileAccess,int readRacDirectFileAccess(FileAccessSys *dp)
+0x001C7530,284,romread.c,static,readRac2DirectFileAccess,int readRac2DirectFileAccess(FileAccessSys *dp)
+0x001C7650,368,romread.c,static,readAllRac2DirectFileAccess,int readAllRac2DirectFileAccess(FileAccessSys *dp)
+0x001C77C0,208,romread.c,,readRacFileNoWait,"int readRacFileNoWait(RomFile *rp, int offset, void **outPtr, u_int request)"
+0x001C7890,208,romread.c,,readRacFileDirectNoWait,"int readRacFileDirectNoWait(RomFile *rp, int offset, void **outPtr, u_int request)"
+0x001C7960,208,romread.c,,readRacFile2NoWait,"int readRacFile2NoWait(RomFile *rp, int offset, void *out, u_int request)"
+0x001C7A30,200,romread.c,,readAllRacFile2NoWait,"int readAllRacFile2NoWait(RomFile *rp, void **out, u_int request)"
+0x001C7AF8,208,romread.c,,readRacFile2DirectNoWait,"int readRacFile2DirectNoWait(RomFile *rp, int offset, void *out, u_int request)"
+0x001C7BC8,200,romread.c,,readAllRacFile2DirectNoWait,"int readAllRacFile2DirectNoWait(RomFile *rp, void **out, u_int request)"
+0x001C7C90,92,romread.c,static,addRomreadProccessNoWait,"void addRomreadProccessNoWait(FileAccessSys *dp, int (*func)())"
+0x001C7CF0,232,romread.c,,openRacFileNoWait,"OpenRacFileStatus openRacFileNoWait(RomFile *rp, u_int request)"
+0x001C7DD8,192,romread.c,static,initRomreadNoWait,void initRomreadNoWait(void)
+0x001C7E98,156,romread.c,,chkNoWaitFileAccess,u_int chkNoWaitFileAccess(void)
+0x001C7F38,264,romread.c,static,goCmpThread,int goCmpThread(FileAccessSys *dp)
+0x001C8040,68,romread.c,,initAboutCounterFileAccess,void initAboutCounterFileAccess(void)
+0x001C8088,212,romread.c,,getAboutCounterFileAccess,u_int getAboutCounterFileAccess(void)
+0x001C8160,164,romread.c,static,cmpThreadMain,void cmpThreadMain(void *p)
+0x001C8208,72,romread.c,static,initRefineSceOpen,void initRefineSceOpen(void)
+0x001C8250,124,romread.c,,refineSceClose,int refineSceClose(int fd)
+0x001C82D0,140,romread.c,,refineSceLseek,"int refineSceLseek(int fd, int offset, int where)"
+0x001C8360,132,romread.c,,refineSceOpen,"int refineSceOpen(char *finename, int mode)"
+0x001C83E8,140,romread.c,,refineSceRead,"int refineSceRead(int fd, void *buffer, int size)"
+0x001C8478,140,romread.c,,refineSceWrite,"int refineSceWrite(int fd, void *buffer, int size)"
+0x001C8508,64,romread.c,static,getdata,int getdata(CMP3Data *cp)
+0x001C8548,108,romread.c,static,putdata,"int putdata(CMP3Data *cp, int put)"
+0x001C85B8,288,cdsearch.c,,ttCdSearchFile,"int ttCdSearchFile(sceCdlFILE *filePtr, char *name)"
+0x001C86D8,116,malc.c,,setMemoryLeakChkArea,void setMemoryLeakChkArea(MalcInfo *info)
+0x001C8750,296,malc.c,,chkMemoryLeak,void chkMemoryLeak(MalcSys *sys)
+0x001C8878,260,malc.c,,initMalc,"int initMalc(MalcSys *sys, void *target, size_t size)"
+0x001C8980,180,malc.c,static,listPrint,void listPrint(MalcSys *sys)
+0x001C8A38,768,malc.c,,getAlighmentMalc,"void *getAlighmentMalc(MalcSys *sys, size_t size, size_t alBit)"
+0x001C8D38,192,malc.c,static,addNextFreeBlock,int addNextFreeBlock(MalcInfo *info)
+0x001C8DF8,264,malc.c,,freeMalc,"int freeMalc(MalcSys *sys, void *malcMem)"
+0x001C8F00,432,malc.c,,drawMalcStatus,"void drawMalcStatus(MalcSys *sys, MalcStatus *ms)"
+0x001C90B0,228,malc.c,,searchMalcUsed,"void *searchMalcUsed(MalcSys *sys, void *np)"
+0x001C9198,408,snapshot.c,static,checkFrameBufferSize,"int checkFrameBufferSize(int size_x, int size_y)"
+0x001C9330,2216,snapshot.c,static,makeBmpData,"int makeBmpData(char *readWorkP, int size_x, int size_y, char **bmpWorkPP, int adjustDB)"
+0x001C9BD8,800,snapshot.c,,ttSnapShot,"void ttSnapShot(int bit, int size_x, int size_y, int frame, int adjustDB)"
+0x001C9EF8,452,tim2.c,,Tim2CheckFileHeaer,int Tim2CheckFileHeaer(void *pTim2)
+0x001CA0C0,252,tim2.c,,Tim2GetPictureHeader,"TIM2_PICTUREHEADER *Tim2GetPictureHeader(void *p, int imgno)"
+0x001CA1C0,84,tim2.c,,Tim2IsClut2,int Tim2IsClut2(TIM2_PICTUREHEADER *ph)
+0x001CA218,336,tim2.c,,Tim2GetUserSpace,"void *Tim2GetUserSpace(TIM2_PICTUREHEADER *ph, int *pSize)"
+0x001CA368,248,tim2.c,,Tim2GetUserData,"void *Tim2GetUserData(TIM2_PICTUREHEADER *ph, int *pSize)"
+0x001CA460,264,tim2.c,,Tim2GetComment,char *Tim2GetComment(TIM2_PICTUREHEADER *ph)
+0x001CA568,256,tim2.c,,Tim2GetImage,"void *Tim2GetImage(TIM2_PICTUREHEADER *ph, int mipmap)"
+0x001CA668,112,tim2.c,,Tim2GetClut,void *Tim2GetClut(TIM2_PICTUREHEADER *ph)
+0x001CA6D8,2708,tim2.c,,Tim2LoadPicture,"unsigned int Tim2LoadPicture(TIM2_PICTUREHEADER *ph, unsigned int tbp, unsigned int cbp)"
+0x001CB170,512,tim2.c,static,Tim2LoadImage,"void Tim2LoadImage(int psm, u_int tbp, int tbw, int w, int h, u_long128 *pImage)"
+0x001CB370,220,tim2.c,,Tim2CalcBufWidth,"int Tim2CalcBufWidth(int psm, int w)"
+0x001CB450,152,tim2.c,static,xlogn,int xlogn(unsigned int d)
+0x001CB4E8,128,tim2.c,static,ipow,"int ipow(int base, int d)"
+0x001CB568,1100,tim2.c,,Tim2CalcBufSize,"int Tim2CalcBufSize(int psm, int w, int h)"
+0x001CB9B8,284,tim2.c,,FlushTextureCache,void FlushTextureCache(void)
+0x001CBAD8,176,tim2.c,,GetLog2,int GetLog2(unsigned int n)
+0x001CBB88,848,tim2.c,,ttSendTIM2,"void ttSendTIM2(u_long128 *textureP, unsigned int BASE_TBP, unsigned int BASE_CBP, ttTIM2_INFO *infoP)"
+0x001CBED8,368,tim2.c,,ttApplyBasePointer,"void ttApplyBasePointer(TIM2_PICTUREHEADER *phP, unsigned int *tbpP, unsigned int *cbpP)"
+0x001CC048,192,tim2.c,,ttLoadTIM2,"void ttLoadTIM2(unsigned char *filenameP, unsigned int *tbpP, unsigned int *cbpP, ttTIM2_INFO *infoP)"
