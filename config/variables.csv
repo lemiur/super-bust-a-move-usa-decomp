@@ -1370,7 +1370,7 @@ address,size,file,static,name,declaration
 0x00551060,148,bgm03rom.c,,RF_bgm03rom,RomFile RF_bgm03rom[1]
 0x005510F8,60,bgm04rom.c,static,romList_bgm04rom,RomList romList_bgm04rom[3]
 0x00551138,148,bgm04rom.c,,RF_bgm04rom,RomFile RF_bgm04rom[1]
-0x005511D0,60,bgm05rom.c,static,romList_bgm05rom,RomList romList_bgm05rom[3]
+0x005511D0,80,bgm05rom.c,static,romList_bgm05rom,RomList romList_bgm05rom[4]
 0x00551220,148,bgm05rom.c,,RF_bgm05rom,RomFile RF_bgm05rom[1]
 0x005512B8,60,bgm06rom.c,static,romList_bgm06rom,RomList romList_bgm06rom[3]
 0x005512F8,148,bgm06rom.c,,RF_bgm06rom,RomFile RF_bgm06rom[1]

@@ -3586,7 +3586,7 @@ address,size,name
 0x00551060,148,RF_bgm03rom
 0x005510F8,60,romList_bgm04rom
 0x00551138,148,RF_bgm04rom
-0x005511D0,60,romList_bgm05rom
+0x005511D0,80,romList_bgm05rom
 0x00551220,148,RF_bgm05rom
 0x005512B8,60,romList_bgm06rom
 0x005512F8,148,RF_bgm06rom

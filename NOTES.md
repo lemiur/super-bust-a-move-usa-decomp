@@ -38,12 +38,18 @@ The American one is the older of the two: its title says 2000 in place of 2002, 
 - **ttReadPad** also clears phase and rterm_id when another kind of pad was plugged in.
 - **sndcom.c:** the bank `taitos` stands before `base16`, not at the end (`config/renumbered.csv`).
 - **sceCdlFILE** is 32 bytes, without `flag` (`config/retyped.csv`), and the program loads IOPRP202.IMG, not IOPRP250.IMG: older libraries.
+- **bgm05rom.c** has a fourth file, 74 bytes like the third. Its name isn't known: the Korean release has three.
 - 39 of the lists of files on the disc (`*rom.c`, sndcom.c) and the map of the disc (cdsearch.c) have other numbers, BECtbl (bubble.c) another order.
 
 ## Carried over
 
 - The exceptions of the Korean source (SAVE_RA in six functions, `do { } while (0)` in two, the assembly of ttWaitDMA and ttWaitVU1, our macros, the forms that only the bytes explain) are used here for the same functions, whose
   instructions are the same.
+
+## Sizes
+
+A borrowed debug record brings the Korean size of a table. Where this release has more, the rest stands behind the variable, and `compare.py` doesn't see it. `python tools/gaps.py` prints what stands there: 16 places, all of them
+short texts (321), and each of them is in the compiled files, too. It found the fourth file of bgm05rom.c, which the first version of this source left out. The counts in all 154 `RF_` tables agree with their lists.
 
 ## Not checked
 

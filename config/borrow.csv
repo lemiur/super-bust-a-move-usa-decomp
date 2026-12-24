@@ -5,3 +5,4 @@ named,plain,size,note
 0x00572708,0,952,edRoll: 119 lines in place of 65. It ends with a line without a text
 0x0056ECE8,0,116,dispMesTbl: 29 messages in place of 33
 0x0056ED70,0,116,dispMesFile: 29 messages in place of 33
+0x00554050,0,80,romList_bgm05rom: 4 files in place of 3 (the count is in RF_bgm05rom)
